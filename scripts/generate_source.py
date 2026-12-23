@@ -50,7 +50,7 @@ def http_get(url):
         return json.loads(resp.read().decode("utf-8"))
 
 
-def fetch_releases(repo, per_page=20):
+def fetch_releases(repo, per_page=100):
     url = f"{API}/repos/{repo}/releases?per_page={per_page}"
     try:
         return http_get(url)
@@ -135,6 +135,7 @@ def collect_versions(app_cfg, releases, existing_versions):
 
     versions = []
     seen = set()
+    info = {}
     for rel in releases:
         if skip_pre and (rel.get("prerelease") or rel.get("draft")):
             continue

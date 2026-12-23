@@ -8,5 +8,246 @@
     "tintColor": "#3B82F6",
     "featuredApps": []
   },
-  "apps": []
+  "apps": [
+    {
+      "repo": "rileytestut/Delta",
+      "assetPattern": "Delta_1_6.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "com.rileytestut.Delta",
+      "name": "Delta",
+      "developerName": "Riley Testut",
+      "subtitle": "多机种游戏模拟器（N64 / DS / GBA 等）",
+      "category": "games",
+      "minOSVersion": "14.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "Provenance-Emu/Provenance",
+      "assetPattern": "Provenance-*-iOS.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "name": "Provenance",
+      "developerName": "Provenance-Emu",
+      "subtitle": "复古游戏模拟器，支持多平台主机",
+      "category": "games",
+      "minOSVersion": "16.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "hrydgard/ppsspp",
+      "assetPattern": "*.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "name": "PPSSPP",
+      "developerName": "hrydgard",
+      "subtitle": "PSP 游戏机模拟器",
+      "category": "games",
+      "minOSVersion": "15.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "PojavLauncherTeam/PojavLauncher_iOS",
+      "assetPattern": "*.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "net.kdt.pojavlauncher",
+      "name": "PojavLauncher",
+      "developerName": "PojavLauncherTeam",
+      "subtitle": "在 iPhone 上运行 Minecraft: Java 版",
+      "category": "games",
+      "minOSVersion": "12.2",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "jevonlipsey/pico-ios",
+      "assetPattern": "pocket8.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "com.jevon.pocket8",
+      "name": "Pocket8",
+      "developerName": "jevonlipsey",
+      "subtitle": "复古掌机 / 街机模拟器",
+      "category": "games",
+      "minOSVersion": "15.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "utmapp/UTM",
+      "assetPattern": "UTM.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "com.utmapp.UTM",
+      "name": "UTM",
+      "developerName": "utmapp",
+      "subtitle": "在 iPhone 上运行 x86 / ARM 虚拟机",
+      "category": "utilities",
+      "minOSVersion": "15.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "LiveContainer/LiveContainer",
+      "assetPattern": "LiveContainer.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "name": "LiveContainer",
+      "developerName": "LiveContainer",
+      "subtitle": "在设备内运行未签名 IPA 的容器",
+      "category": "utilities",
+      "minOSVersion": "15.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "SideStore/SideStore",
+      "assetPattern": "*.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "name": "SideStore",
+      "developerName": "SideStore",
+      "subtitle": "无线侧载安装与签名工具",
+      "category": "utilities",
+      "minOSVersion": "15.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "altstoreio/AltStore",
+      "assetPattern": "*.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "name": "AltStore Classic",
+      "developerName": "Riley & Shane",
+      "subtitle": "AltStore 经典版，配合 AltServer 侧载",
+      "category": "utilities",
+      "minOSVersion": "17.4",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "Aidoku/Aidoku",
+      "assetPattern": "*.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "name": "Aidoku",
+      "developerName": "Skitty",
+      "subtitle": "开源漫画阅读器",
+      "category": "utilities",
+      "minOSVersion": "15.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "Paperback-iOS/app",
+      "assetPattern": "*.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "name": "Paperback",
+      "developerName": "Paperback-iOS",
+      "subtitle": "开源电子书 / 漫画阅读器",
+      "category": "utilities",
+      "minOSVersion": "13.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "team-spotube/spotube",
+      "assetPattern": "*.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "name": "Spotube",
+      "developerName": "team-spotube",
+      "subtitle": "开源音乐流媒体播放器",
+      "category": "utilities",
+      "minOSVersion": "15.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "XITRIX/iTorrent",
+      "assetPattern": "*.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "name": "iTorrent",
+      "developerName": "XITRIX",
+      "subtitle": "BT 磁力下载客户端",
+      "category": "utilities",
+      "minOSVersion": "16.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "thebaselab/codeapp",
+      "assetPattern": "*.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "name": "Code App",
+      "developerName": "thebaselab",
+      "subtitle": "移动端 VS Code 风格代码编辑器",
+      "category": "utilities",
+      "minOSVersion": "16.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    },
+    {
+      "repo": "minh-ton/reynard-browser",
+      "assetPattern": "Reynard.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "name": "Reynard Browser",
+      "developerName": "minh-ton",
+      "subtitle": "隐私向移动端浏览器",
+      "category": "utilities",
+      "minOSVersion": "13.0",
+      "permissions": { "entitlements": [], "privacy": {} }
+    }
+  ]
 }
