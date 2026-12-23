@@ -16,14 +16,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "com.rileytestut.Delta",
       "name": "Delta",
       "developerName": "Riley Testut",
       "subtitle": "多机种游戏模拟器（N64 / DS / GBA 等）",
       "category": "games",
       "minOSVersion": "14.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "Provenance-Emu/Provenance",
@@ -32,14 +34,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "org.provenance-emu.provenance",
       "name": "Provenance",
       "developerName": "Provenance-Emu",
       "subtitle": "复古游戏模拟器，支持多平台主机",
       "category": "games",
       "minOSVersion": "16.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "hrydgard/ppsspp",
@@ -48,14 +52,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "org.ppsspp.ppsspp",
       "name": "PPSSPP",
       "developerName": "hrydgard",
       "subtitle": "PSP 游戏机模拟器",
       "category": "games",
       "minOSVersion": "15.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "PojavLauncherTeam/PojavLauncher_iOS",
@@ -64,14 +70,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "net.kdt.pojavlauncher",
       "name": "PojavLauncher",
       "developerName": "PojavLauncherTeam",
       "subtitle": "在 iPhone 上运行 Minecraft: Java 版",
       "category": "games",
       "minOSVersion": "12.2",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "jevonlipsey/pico-ios",
@@ -80,14 +88,268 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "com.jevon.pocket8",
       "name": "Pocket8",
       "developerName": "jevonlipsey",
       "subtitle": "复古掌机 / 街机模拟器",
       "category": "games",
       "minOSVersion": "15.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "0xjohnnydev/Applesauce",
+      "assetPattern": "Applesauce-iOS-unsigned.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "io.github.johnny901901901.applesauce",
+      "name": "Applesauce",
+      "developerName": "0xjohnnydev",
+      "subtitle": "早期 iOS 游戏模拟器（touchHLE 分支）",
+      "category": "games",
+      "minOSVersion": "15.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "ARMSX2/ARMSX2",
+      "assetPattern": "*.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "com.armsx2.ios",
+      "name": "ARMSX2",
+      "developerName": "ARMSX2",
+      "subtitle": "PS2 主机模拟器",
+      "category": "games",
+      "minOSVersion": "17.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "OatmealDome/dolphin-ios",
+      "assetPattern": "Non-Jailbroken.ipa",
+      "stripPrerelease": false,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "name": "DolphiniOS",
+      "developerName": "OatmealDome",
+      "subtitle": "Wii / GameCube 模拟器",
+      "category": "games",
+      "minOSVersion": "14.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "MaftyManicEMU/DukeX",
+      "assetPattern": "DukeX.v1.0.2.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "com.mafty.dukex",
+      "name": "DukeX",
+      "developerName": "MaftyManicEMU",
+      "subtitle": "初代 Xbox 模拟器",
+      "category": "games",
+      "minOSVersion": "16.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "TwilitRealm/dusklight",
+      "assetPattern": "Dusklight-v2.0.4-ios-arm64.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "dev.twilitrealm.dusk",
+      "name": "Dusklight",
+      "developerName": "TwilitRealm",
+      "subtitle": "《黄昏公主》开源重制版",
+      "category": "games",
+      "minOSVersion": "14.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "yabdelsa2862-lab/EmuPC",
+      "assetPattern": "EmuPC-2.1.3.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "io.github.emupc.EmuPC",
+      "name": "EmuPC",
+      "developerName": "yabdelsa2862-lab",
+      "subtitle": "iPhone 运行 Windows 电脑游戏",
+      "category": "games",
+      "minOSVersion": "17.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "Absenti/iBuilder",
+      "assetPattern": "iBuilder-0.2.6.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "dev.ibuilder.app",
+      "name": "iBuilder",
+      "developerName": "Absenti",
+      "subtitle": "Switch 游戏原生转换运行器",
+      "category": "games",
+      "minOSVersion": "26.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "intraducine/iridium",
+      "assetPattern": "Iridium-unsigned.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "software.iridium",
+      "name": "Iridium",
+      "developerName": "intraducine",
+      "subtitle": "多平台游戏模拟器前端",
+      "category": "games",
+      "minOSVersion": "18.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "willfaust/Madeira",
+      "assetPattern": "Madeira-0.2.0.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "com.willfaust.madeora",
+      "name": "Madeira",
+      "developerName": "willfaust",
+      "subtitle": "iPhone 运行 Windows PC 游戏",
+      "category": "games",
+      "minOSVersion": "17.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "Manic-EMU/ManicEMU",
+      "assetPattern": "ManicEMU.v2.1.0.SideloadJIT.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "name": "ManicEMU",
+      "developerName": "Manic-EMU",
+      "subtitle": "全能复古游戏模拟器",
+      "category": "games",
+      "minOSVersion": "15.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "999sian/melee-pc",
+      "assetPattern": "Melee-iOS-arm64.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "dev.melee.melee-pc.KMT3995P5V",
+      "name": "Melee-PC",
+      "developerName": "999sian",
+      "subtitle": "任天堂明星大乱斗 Melee 移植版",
+      "category": "games",
+      "minOSVersion": "14.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "playportdev/playport",
+      "assetPattern": "Playport-0.5.0.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "dev.playport.app",
+      "name": "Playport",
+      "developerName": "playportdev",
+      "subtitle": "iPhone 原生运行 Windows 游戏",
+      "category": "games",
+      "minOSVersion": "26.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "xmiguel911x/PSX3IOS",
+      "assetPattern": "PSX3IOS-beta.0.2.7-unsigned.ipa",
+      "stripPrerelease": false,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "com.miguel.psx3ios",
+      "name": "PSX3IOS",
+      "developerName": "xmiguel911x",
+      "subtitle": "PS3 主机模拟器",
+      "category": "games",
+      "minOSVersion": "15.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "repo": "TarbleFR/RewindBox",
+      "assetPattern": "RewindBox-0.0.12.ipa",
+      "stripPrerelease": true,
+      "maxVersions": 1,
+      "maxHistory": 0,
+      "readInfoPlist": false,
+      "bundleIdentifier": "com.neogamelab.neostation",
+      "name": "RewindBox",
+      "developerName": "TarbleFR",
+      "subtitle": "多机种游戏库与模拟器前端",
+      "category": "games",
+      "minOSVersion": "18.0",
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "utmapp/UTM",
@@ -96,14 +358,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "com.utmapp.UTM",
       "name": "UTM",
       "developerName": "utmapp",
       "subtitle": "在 iPhone 上运行 x86 / ARM 虚拟机",
       "category": "utilities",
       "minOSVersion": "15.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "LiveContainer/LiveContainer",
@@ -112,14 +376,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "com.kdt.livecontainer",
       "name": "LiveContainer",
       "developerName": "LiveContainer",
       "subtitle": "在设备内运行未签名 IPA 的容器",
       "category": "utilities",
       "minOSVersion": "15.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "SideStore/SideStore",
@@ -128,14 +394,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "com.SideStore.SideStore",
       "name": "SideStore",
       "developerName": "SideStore",
       "subtitle": "无线侧载安装与签名工具",
       "category": "utilities",
       "minOSVersion": "15.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "altstoreio/AltStore",
@@ -144,14 +412,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "com.rileytestut.AltStore",
       "name": "AltStore Classic",
       "developerName": "Riley & Shane",
       "subtitle": "AltStore 经典版，配合 AltServer 侧载",
       "category": "utilities",
       "minOSVersion": "17.4",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "Aidoku/Aidoku",
@@ -160,14 +430,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "app.aidoku.Aidoku",
       "name": "Aidoku",
       "developerName": "Skitty",
       "subtitle": "开源漫画阅读器",
       "category": "utilities",
       "minOSVersion": "15.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "Paperback-iOS/app",
@@ -176,14 +448,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
       "name": "Paperback",
       "developerName": "Paperback-iOS",
       "subtitle": "开源电子书 / 漫画阅读器",
       "category": "utilities",
       "minOSVersion": "13.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "team-spotube/spotube",
@@ -192,14 +466,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "name": "Spotube",
       "developerName": "team-spotube",
       "subtitle": "开源音乐流媒体播放器",
       "category": "utilities",
       "minOSVersion": "15.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "XITRIX/iTorrent",
@@ -208,14 +484,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "name": "iTorrent",
       "developerName": "XITRIX",
       "subtitle": "BT 磁力下载客户端",
       "category": "utilities",
       "minOSVersion": "16.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "thebaselab/codeapp",
@@ -224,14 +502,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "thebaselab.VS-Code",
       "name": "Code App",
       "developerName": "thebaselab",
       "subtitle": "移动端 VS Code 风格代码编辑器",
       "category": "utilities",
       "minOSVersion": "16.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "repo": "minh-ton/reynard-browser",
@@ -240,14 +520,16 @@
       "maxVersions": 1,
       "maxHistory": 0,
       "readInfoPlist": false,
-
       "bundleIdentifier": "com.minh-ton.Reynard",
       "name": "Reynard Browser",
       "developerName": "minh-ton",
       "subtitle": "隐私向移动端浏览器",
       "category": "utilities",
       "minOSVersion": "13.0",
-      "permissions": { "entitlements": [], "privacy": {} }
+      "permissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ]
 }
