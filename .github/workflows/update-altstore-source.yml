@@ -1,0 +1,55 @@
+name: Update AltStore Source
+
+on:
+  # 定时检查 Releases（UTC 时间，每天 03:00）
+  schedule:
+    - cron: "0 3 * * *"
+  # 允许在 Actions 页面手动触发
+  workflow_dispatch:
+  # 修改清单或脚本后立即跑一次
+  push:
+    branches: [main, master]
+    paths:
+      - manifest.json
+      - scripts/**
+      - .github/workflows/**
+
+# 允许工作流向仓库推送 apps.json
+permissions:
+  contents: write
+
+concurrency:
+  group: update-altstore-source
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate source JSON
+        env:
+          # GITHUB_TOKEN 由 GitHub 自动提供，无需在 Secrets 里配置
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MANIFEST: manifest.json
+          OUTPUT: apps.json
+        run: python scripts/generate_source.py
+
+      - name: Commit updated source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update AltStore source [skip ci]"
+            git push
+          fi

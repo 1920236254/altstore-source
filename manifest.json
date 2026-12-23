@@ -1,0 +1,12 @@
+{
+  "source": {
+    "name": "My AltStore Source",
+    "identifier": "com.1920236254.altstore-source",
+    "subtitle": "Open-source iOS apps tracked from GitHub Releases",
+    "description": "This source is generated automatically by .github/workflows/update-altstore-source.yml.",
+    "website": "https://github.com/1920236254/altstore-source",
+    "tintColor": "#3B82F6",
+    "featuredApps": []
+  },
+  "apps": []
+}
