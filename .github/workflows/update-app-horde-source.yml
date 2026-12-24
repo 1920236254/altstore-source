@@ -1,0 +1,51 @@
+name: Update APP_HORDE Source
+
+on:
+  # 站点每周一刷新，错峰在周一 12:37 UTC（20:37 北京时间）重建
+  schedule:
+    - cron: "37 12 * * 1"
+  # 允许在 Actions 页面手动触发
+  workflow_dispatch:
+  # 修改生成脚本或工作流后立即跑一次
+  push:
+    branches: [main, master]
+    paths:
+      - scripts/app_horde_source.py
+      - .github/workflows/update-app-horde-source.yml
+
+# 允许工作流向仓库推送生成的源 JSON
+permissions:
+  contents: write
+
+concurrency:
+  group: update-app-horde-source
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate APP_HORDE source
+        env:
+          HORDE_OUT: app-horde
+        run: python scripts/app_horde_source.py
+
+      - name: Commit updated source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app-horde/source.json app-horde/source-compact.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update APP_HORDE source [skip ci]"
+            git push
+          fi
