@@ -116,26 +116,36 @@ def collect_versions(app):
 
 def fetch_data():
     """从站点公开数据接口拉取 meta.json 与 cats/*.json（已存在则用缓存）"""
-    import urllib.request
+    import urllib.request, urllib.error, time
     os.makedirs(os.path.join(SRC, "cats"), exist_ok=True)
 
-    def get(rel, path):
+    def get(rel, path, optional=False):
         if os.path.exists(path) and os.path.getsize(path) > 0:
-            return
-        req = urllib.request.Request(
-            f"{SITE}/data/{rel}",
-            headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-                                   "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36",
-                     "Accept": "application/json,*/*"},
-        )
-        with urllib.request.urlopen(req, timeout=120) as r:
-            open(path, "wb").write(r.read())
-        print("fetched", rel)
+            return True
+        last = None
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(
+                    f"{SITE}/data/{rel}",
+                    headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                                           "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36",
+                             "Accept": "application/json,*/*"},
+                )
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    open(path, "wb").write(r.read())
+                print("fetched", rel)
+                return True
+            except Exception as e:
+                last = e
+                time.sleep(3 * (attempt + 1))
+        print(f"WARN: fetch {rel} failed: {last}")
+        return optional
 
-    get("meta.json", os.path.join(SRC, "meta.json"))
+    if not get("meta.json", os.path.join(SRC, "meta.json")):
+        raise SystemExit("meta.json 拉取失败，中止生成")
     meta = json.load(open(os.path.join(SRC, "meta.json")))
     for sector, file in meta["catfiles"].items():
-        get(file, os.path.join(SRC, file))
+        get(file, os.path.join(SRC, file), optional=True)
     return meta
 
 
@@ -143,7 +153,10 @@ def main():
     meta = fetch_data()
     raw = []
     for f in sorted(glob.glob(os.path.join(SRC, "cats", "*.json"))):
-        raw += json.load(open(f))
+        try:
+            raw += json.load(open(f))
+        except Exception as e:
+            print(f"WARN: skip bad category file {f}: {e}")
 
     used_ids, apps, skipped = set(), [], 0
 
@@ -156,7 +169,7 @@ def main():
         bundles = [b for b in (a.get("bundle") or []) if b]
         bundle_id = bundles[0] if bundles else "com.apphorde." + slug(a.get("name"))
         base, n = bundle_id, 1
-        while bundle_id.lower() in used_ids:  # 保证 bundleIdentifier 唯一
+        while bundle_id.lower() in used_ids:
             n += 1
             bundle_id = f"{base}.alt{n}"
         used_ids.add(bundle_id.lower())
@@ -193,7 +206,6 @@ def main():
             app["subtitle"] = (app["subtitle"] + " · risk flagged")[:120]
         apps.append(app)
 
-    # featuredApps: 从数据里挑几个热门（按构建数）
     def bid_of(name):
         for a in raw:
             if a.get("name") == name and a.get("bundle"):
@@ -262,4 +274,11 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import traceback
+    try:
+        main()
+    except SystemExit:
+        raise
+    except Exception:
+        traceback.print_exc()
+        raise
