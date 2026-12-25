@@ -1,0 +1,69 @@
+name: Update Chunked Sources
+
+on:
+  # 每周二 13:12 UTC（21:12 北京时间）重建，晚于 APP_HORDE 周一的刷新
+  schedule:
+    - cron: "12 13 * * 2"
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - scripts/split_sources.py
+      - scripts/build_rjy_source.py
+      - .github/workflows/update-chunked-sources.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-chunked-sources
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build rjy combined source
+        env:
+          RJY_OUT: rjy
+        run: python scripts/build_rjy_source.py
+
+      - name: Ensure APP_HORDE compact source exists
+        run: |
+          if [ ! -s app-horde/source-compact.json ]; then
+            curl -fsSL "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/app-horde/source-compact.json" \
+              -o app-horde/source-compact.json
+          fi
+
+      - name: Split sources into <=50-app chunks
+        env:
+          RJY_SOURCE: rjy/source.json
+          HORDE_SOURCE: app-horde/source-compact.json
+          OUT_DIR: chunks
+        run: python scripts/split_sources.py
+
+      - name: Commit chunked sources
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git add chunks rjy/source.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: rebuild chunked sources [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
