@@ -1,0 +1,3196 @@
+{
+  "generatedAt": "2026-12-25T00:42:38+00:00",
+  "chunkSize": 50,
+  "totalApps": 18833,
+  "totalChunks": 384,
+  "sources": [
+    {
+      "key": "rjy",
+      "label": "秒签软件源",
+      "iconURL": "http://106.54.213.116:8888/down/6xzT2s8FZCl4.png",
+      "totalApps": 3087,
+      "totalChunks": 63,
+      "categories": [
+        {
+          "category": "entertainment",
+          "label": "娱乐",
+          "count": 60,
+          "chunks": [
+            {
+              "name": "秒签 · 娱乐 1/2",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.entertainment.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/entertainment-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fentertainment-01.json",
+              "count": 50,
+              "file": "rjy/entertainment-01.json"
+            },
+            {
+              "name": "秒签 · 娱乐 2/2",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.entertainment.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/entertainment-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fentertainment-02.json",
+              "count": 10,
+              "file": "rjy/entertainment-02.json"
+            }
+          ]
+        },
+        {
+          "category": "games",
+          "label": "游戏",
+          "count": 2188,
+          "chunks": [
+            {
+              "name": "秒签 · 游戏 1/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-01.json",
+              "count": 50,
+              "file": "rjy/games-01.json"
+            },
+            {
+              "name": "秒签 · 游戏 2/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-02.json",
+              "count": 50,
+              "file": "rjy/games-02.json"
+            },
+            {
+              "name": "秒签 · 游戏 3/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-03.json",
+              "count": 50,
+              "file": "rjy/games-03.json"
+            },
+            {
+              "name": "秒签 · 游戏 4/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-04.json",
+              "count": 50,
+              "file": "rjy/games-04.json"
+            },
+            {
+              "name": "秒签 · 游戏 5/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-05.json",
+              "count": 50,
+              "file": "rjy/games-05.json"
+            },
+            {
+              "name": "秒签 · 游戏 6/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-06.json",
+              "count": 50,
+              "file": "rjy/games-06.json"
+            },
+            {
+              "name": "秒签 · 游戏 7/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-07.json",
+              "count": 50,
+              "file": "rjy/games-07.json"
+            },
+            {
+              "name": "秒签 · 游戏 8/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.8",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-08.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-08.json",
+              "count": 50,
+              "file": "rjy/games-08.json"
+            },
+            {
+              "name": "秒签 · 游戏 9/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.9",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-09.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-09.json",
+              "count": 50,
+              "file": "rjy/games-09.json"
+            },
+            {
+              "name": "秒签 · 游戏 10/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.10",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-10.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-10.json",
+              "count": 50,
+              "file": "rjy/games-10.json"
+            },
+            {
+              "name": "秒签 · 游戏 11/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.11",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-11.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-11.json",
+              "count": 50,
+              "file": "rjy/games-11.json"
+            },
+            {
+              "name": "秒签 · 游戏 12/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.12",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-12.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-12.json",
+              "count": 50,
+              "file": "rjy/games-12.json"
+            },
+            {
+              "name": "秒签 · 游戏 13/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.13",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-13.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-13.json",
+              "count": 50,
+              "file": "rjy/games-13.json"
+            },
+            {
+              "name": "秒签 · 游戏 14/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.14",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-14.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-14.json",
+              "count": 50,
+              "file": "rjy/games-14.json"
+            },
+            {
+              "name": "秒签 · 游戏 15/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.15",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-15.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-15.json",
+              "count": 50,
+              "file": "rjy/games-15.json"
+            },
+            {
+              "name": "秒签 · 游戏 16/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.16",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-16.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-16.json",
+              "count": 50,
+              "file": "rjy/games-16.json"
+            },
+            {
+              "name": "秒签 · 游戏 17/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.17",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-17.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-17.json",
+              "count": 50,
+              "file": "rjy/games-17.json"
+            },
+            {
+              "name": "秒签 · 游戏 18/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.18",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-18.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-18.json",
+              "count": 50,
+              "file": "rjy/games-18.json"
+            },
+            {
+              "name": "秒签 · 游戏 19/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.19",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-19.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-19.json",
+              "count": 50,
+              "file": "rjy/games-19.json"
+            },
+            {
+              "name": "秒签 · 游戏 20/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.20",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-20.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-20.json",
+              "count": 50,
+              "file": "rjy/games-20.json"
+            },
+            {
+              "name": "秒签 · 游戏 21/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.21",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-21.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-21.json",
+              "count": 50,
+              "file": "rjy/games-21.json"
+            },
+            {
+              "name": "秒签 · 游戏 22/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.22",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-22.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-22.json",
+              "count": 50,
+              "file": "rjy/games-22.json"
+            },
+            {
+              "name": "秒签 · 游戏 23/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.23",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-23.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-23.json",
+              "count": 50,
+              "file": "rjy/games-23.json"
+            },
+            {
+              "name": "秒签 · 游戏 24/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.24",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-24.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-24.json",
+              "count": 50,
+              "file": "rjy/games-24.json"
+            },
+            {
+              "name": "秒签 · 游戏 25/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.25",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-25.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-25.json",
+              "count": 50,
+              "file": "rjy/games-25.json"
+            },
+            {
+              "name": "秒签 · 游戏 26/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.26",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-26.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-26.json",
+              "count": 50,
+              "file": "rjy/games-26.json"
+            },
+            {
+              "name": "秒签 · 游戏 27/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.27",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-27.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-27.json",
+              "count": 50,
+              "file": "rjy/games-27.json"
+            },
+            {
+              "name": "秒签 · 游戏 28/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.28",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-28.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-28.json",
+              "count": 50,
+              "file": "rjy/games-28.json"
+            },
+            {
+              "name": "秒签 · 游戏 29/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.29",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-29.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-29.json",
+              "count": 50,
+              "file": "rjy/games-29.json"
+            },
+            {
+              "name": "秒签 · 游戏 30/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.30",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-30.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-30.json",
+              "count": 50,
+              "file": "rjy/games-30.json"
+            },
+            {
+              "name": "秒签 · 游戏 31/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.31",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-31.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-31.json",
+              "count": 50,
+              "file": "rjy/games-31.json"
+            },
+            {
+              "name": "秒签 · 游戏 32/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.32",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-32.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-32.json",
+              "count": 50,
+              "file": "rjy/games-32.json"
+            },
+            {
+              "name": "秒签 · 游戏 33/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.33",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-33.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-33.json",
+              "count": 50,
+              "file": "rjy/games-33.json"
+            },
+            {
+              "name": "秒签 · 游戏 34/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.34",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-34.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-34.json",
+              "count": 50,
+              "file": "rjy/games-34.json"
+            },
+            {
+              "name": "秒签 · 游戏 35/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.35",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-35.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-35.json",
+              "count": 50,
+              "file": "rjy/games-35.json"
+            },
+            {
+              "name": "秒签 · 游戏 36/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.36",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-36.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-36.json",
+              "count": 50,
+              "file": "rjy/games-36.json"
+            },
+            {
+              "name": "秒签 · 游戏 37/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.37",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-37.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-37.json",
+              "count": 50,
+              "file": "rjy/games-37.json"
+            },
+            {
+              "name": "秒签 · 游戏 38/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.38",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-38.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-38.json",
+              "count": 50,
+              "file": "rjy/games-38.json"
+            },
+            {
+              "name": "秒签 · 游戏 39/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.39",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-39.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-39.json",
+              "count": 50,
+              "file": "rjy/games-39.json"
+            },
+            {
+              "name": "秒签 · 游戏 40/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.40",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-40.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-40.json",
+              "count": 50,
+              "file": "rjy/games-40.json"
+            },
+            {
+              "name": "秒签 · 游戏 41/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.41",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-41.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-41.json",
+              "count": 50,
+              "file": "rjy/games-41.json"
+            },
+            {
+              "name": "秒签 · 游戏 42/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.42",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-42.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-42.json",
+              "count": 50,
+              "file": "rjy/games-42.json"
+            },
+            {
+              "name": "秒签 · 游戏 43/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.43",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-43.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-43.json",
+              "count": 50,
+              "file": "rjy/games-43.json"
+            },
+            {
+              "name": "秒签 · 游戏 44/44",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.44",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-44.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-44.json",
+              "count": 38,
+              "file": "rjy/games-44.json"
+            }
+          ]
+        },
+        {
+          "category": "utilities",
+          "label": "工具",
+          "count": 839,
+          "chunks": [
+            {
+              "name": "秒签 · 工具 1/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-01.json",
+              "count": 50,
+              "file": "rjy/utilities-01.json"
+            },
+            {
+              "name": "秒签 · 工具 2/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-02.json",
+              "count": 50,
+              "file": "rjy/utilities-02.json"
+            },
+            {
+              "name": "秒签 · 工具 3/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-03.json",
+              "count": 50,
+              "file": "rjy/utilities-03.json"
+            },
+            {
+              "name": "秒签 · 工具 4/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-04.json",
+              "count": 50,
+              "file": "rjy/utilities-04.json"
+            },
+            {
+              "name": "秒签 · 工具 5/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-05.json",
+              "count": 50,
+              "file": "rjy/utilities-05.json"
+            },
+            {
+              "name": "秒签 · 工具 6/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-06.json",
+              "count": 50,
+              "file": "rjy/utilities-06.json"
+            },
+            {
+              "name": "秒签 · 工具 7/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-07.json",
+              "count": 50,
+              "file": "rjy/utilities-07.json"
+            },
+            {
+              "name": "秒签 · 工具 8/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.8",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-08.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-08.json",
+              "count": 50,
+              "file": "rjy/utilities-08.json"
+            },
+            {
+              "name": "秒签 · 工具 9/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.9",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-09.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-09.json",
+              "count": 50,
+              "file": "rjy/utilities-09.json"
+            },
+            {
+              "name": "秒签 · 工具 10/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.10",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-10.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-10.json",
+              "count": 50,
+              "file": "rjy/utilities-10.json"
+            },
+            {
+              "name": "秒签 · 工具 11/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.11",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-11.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-11.json",
+              "count": 50,
+              "file": "rjy/utilities-11.json"
+            },
+            {
+              "name": "秒签 · 工具 12/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.12",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-12.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-12.json",
+              "count": 50,
+              "file": "rjy/utilities-12.json"
+            },
+            {
+              "name": "秒签 · 工具 13/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.13",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-13.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-13.json",
+              "count": 50,
+              "file": "rjy/utilities-13.json"
+            },
+            {
+              "name": "秒签 · 工具 14/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.14",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-14.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-14.json",
+              "count": 50,
+              "file": "rjy/utilities-14.json"
+            },
+            {
+              "name": "秒签 · 工具 15/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.15",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-15.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-15.json",
+              "count": 50,
+              "file": "rjy/utilities-15.json"
+            },
+            {
+              "name": "秒签 · 工具 16/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.16",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-16.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-16.json",
+              "count": 50,
+              "file": "rjy/utilities-16.json"
+            },
+            {
+              "name": "秒签 · 工具 17/17",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.17",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-17.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-17.json",
+              "count": 39,
+              "file": "rjy/utilities-17.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "horde",
+      "label": "APP_HORDE COMPACT",
+      "iconURL": "https://crtghoul.github.io/app-horde/og.jpg",
+      "totalApps": 15746,
+      "totalChunks": 321,
+      "categories": [
+        {
+          "category": "education",
+          "label": "教育",
+          "count": 345,
+          "chunks": [
+            {
+              "name": "HORDE · 教育 1/7",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.education.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/education-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Feducation-01.json",
+              "count": 50,
+              "file": "horde/education-01.json"
+            },
+            {
+              "name": "HORDE · 教育 2/7",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.education.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/education-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Feducation-02.json",
+              "count": 50,
+              "file": "horde/education-02.json"
+            },
+            {
+              "name": "HORDE · 教育 3/7",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.education.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/education-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Feducation-03.json",
+              "count": 50,
+              "file": "horde/education-03.json"
+            },
+            {
+              "name": "HORDE · 教育 4/7",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.education.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/education-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Feducation-04.json",
+              "count": 50,
+              "file": "horde/education-04.json"
+            },
+            {
+              "name": "HORDE · 教育 5/7",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.education.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/education-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Feducation-05.json",
+              "count": 50,
+              "file": "horde/education-05.json"
+            },
+            {
+              "name": "HORDE · 教育 6/7",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.education.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/education-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Feducation-06.json",
+              "count": 50,
+              "file": "horde/education-06.json"
+            },
+            {
+              "name": "HORDE · 教育 7/7",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.education.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/education-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Feducation-07.json",
+              "count": 45,
+              "file": "horde/education-07.json"
+            }
+          ]
+        },
+        {
+          "category": "entertainment",
+          "label": "娱乐",
+          "count": 222,
+          "chunks": [
+            {
+              "name": "HORDE · 娱乐 1/5",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.entertainment.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/entertainment-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fentertainment-01.json",
+              "count": 50,
+              "file": "horde/entertainment-01.json"
+            },
+            {
+              "name": "HORDE · 娱乐 2/5",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.entertainment.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/entertainment-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fentertainment-02.json",
+              "count": 50,
+              "file": "horde/entertainment-02.json"
+            },
+            {
+              "name": "HORDE · 娱乐 3/5",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.entertainment.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/entertainment-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fentertainment-03.json",
+              "count": 50,
+              "file": "horde/entertainment-03.json"
+            },
+            {
+              "name": "HORDE · 娱乐 4/5",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.entertainment.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/entertainment-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fentertainment-04.json",
+              "count": 50,
+              "file": "horde/entertainment-04.json"
+            },
+            {
+              "name": "HORDE · 娱乐 5/5",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.entertainment.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/entertainment-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fentertainment-05.json",
+              "count": 22,
+              "file": "horde/entertainment-05.json"
+            }
+          ]
+        },
+        {
+          "category": "finance",
+          "label": "财务",
+          "count": 86,
+          "chunks": [
+            {
+              "name": "HORDE · 财务 1/2",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.finance.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/finance-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Ffinance-01.json",
+              "count": 50,
+              "file": "horde/finance-01.json"
+            },
+            {
+              "name": "HORDE · 财务 2/2",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.finance.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/finance-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Ffinance-02.json",
+              "count": 36,
+              "file": "horde/finance-02.json"
+            }
+          ]
+        },
+        {
+          "category": "games",
+          "label": "游戏",
+          "count": 3152,
+          "chunks": [
+            {
+              "name": "HORDE · 游戏 1/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-01.json",
+              "count": 50,
+              "file": "horde/games-01.json"
+            },
+            {
+              "name": "HORDE · 游戏 2/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-02.json",
+              "count": 50,
+              "file": "horde/games-02.json"
+            },
+            {
+              "name": "HORDE · 游戏 3/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-03.json",
+              "count": 50,
+              "file": "horde/games-03.json"
+            },
+            {
+              "name": "HORDE · 游戏 4/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-04.json",
+              "count": 50,
+              "file": "horde/games-04.json"
+            },
+            {
+              "name": "HORDE · 游戏 5/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-05.json",
+              "count": 50,
+              "file": "horde/games-05.json"
+            },
+            {
+              "name": "HORDE · 游戏 6/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-06.json",
+              "count": 50,
+              "file": "horde/games-06.json"
+            },
+            {
+              "name": "HORDE · 游戏 7/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-07.json",
+              "count": 50,
+              "file": "horde/games-07.json"
+            },
+            {
+              "name": "HORDE · 游戏 8/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.8",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-08.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-08.json",
+              "count": 50,
+              "file": "horde/games-08.json"
+            },
+            {
+              "name": "HORDE · 游戏 9/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.9",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-09.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-09.json",
+              "count": 50,
+              "file": "horde/games-09.json"
+            },
+            {
+              "name": "HORDE · 游戏 10/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.10",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-10.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-10.json",
+              "count": 50,
+              "file": "horde/games-10.json"
+            },
+            {
+              "name": "HORDE · 游戏 11/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.11",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-11.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-11.json",
+              "count": 50,
+              "file": "horde/games-11.json"
+            },
+            {
+              "name": "HORDE · 游戏 12/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.12",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-12.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-12.json",
+              "count": 50,
+              "file": "horde/games-12.json"
+            },
+            {
+              "name": "HORDE · 游戏 13/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.13",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-13.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-13.json",
+              "count": 50,
+              "file": "horde/games-13.json"
+            },
+            {
+              "name": "HORDE · 游戏 14/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.14",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-14.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-14.json",
+              "count": 50,
+              "file": "horde/games-14.json"
+            },
+            {
+              "name": "HORDE · 游戏 15/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.15",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-15.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-15.json",
+              "count": 50,
+              "file": "horde/games-15.json"
+            },
+            {
+              "name": "HORDE · 游戏 16/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.16",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-16.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-16.json",
+              "count": 50,
+              "file": "horde/games-16.json"
+            },
+            {
+              "name": "HORDE · 游戏 17/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.17",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-17.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-17.json",
+              "count": 50,
+              "file": "horde/games-17.json"
+            },
+            {
+              "name": "HORDE · 游戏 18/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.18",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-18.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-18.json",
+              "count": 50,
+              "file": "horde/games-18.json"
+            },
+            {
+              "name": "HORDE · 游戏 19/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.19",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-19.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-19.json",
+              "count": 50,
+              "file": "horde/games-19.json"
+            },
+            {
+              "name": "HORDE · 游戏 20/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.20",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-20.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-20.json",
+              "count": 50,
+              "file": "horde/games-20.json"
+            },
+            {
+              "name": "HORDE · 游戏 21/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.21",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-21.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-21.json",
+              "count": 50,
+              "file": "horde/games-21.json"
+            },
+            {
+              "name": "HORDE · 游戏 22/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.22",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-22.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-22.json",
+              "count": 50,
+              "file": "horde/games-22.json"
+            },
+            {
+              "name": "HORDE · 游戏 23/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.23",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-23.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-23.json",
+              "count": 50,
+              "file": "horde/games-23.json"
+            },
+            {
+              "name": "HORDE · 游戏 24/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.24",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-24.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-24.json",
+              "count": 50,
+              "file": "horde/games-24.json"
+            },
+            {
+              "name": "HORDE · 游戏 25/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.25",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-25.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-25.json",
+              "count": 50,
+              "file": "horde/games-25.json"
+            },
+            {
+              "name": "HORDE · 游戏 26/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.26",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-26.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-26.json",
+              "count": 50,
+              "file": "horde/games-26.json"
+            },
+            {
+              "name": "HORDE · 游戏 27/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.27",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-27.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-27.json",
+              "count": 50,
+              "file": "horde/games-27.json"
+            },
+            {
+              "name": "HORDE · 游戏 28/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.28",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-28.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-28.json",
+              "count": 50,
+              "file": "horde/games-28.json"
+            },
+            {
+              "name": "HORDE · 游戏 29/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.29",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-29.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-29.json",
+              "count": 50,
+              "file": "horde/games-29.json"
+            },
+            {
+              "name": "HORDE · 游戏 30/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.30",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-30.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-30.json",
+              "count": 50,
+              "file": "horde/games-30.json"
+            },
+            {
+              "name": "HORDE · 游戏 31/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.31",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-31.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-31.json",
+              "count": 50,
+              "file": "horde/games-31.json"
+            },
+            {
+              "name": "HORDE · 游戏 32/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.32",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-32.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-32.json",
+              "count": 50,
+              "file": "horde/games-32.json"
+            },
+            {
+              "name": "HORDE · 游戏 33/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.33",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-33.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-33.json",
+              "count": 50,
+              "file": "horde/games-33.json"
+            },
+            {
+              "name": "HORDE · 游戏 34/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.34",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-34.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-34.json",
+              "count": 50,
+              "file": "horde/games-34.json"
+            },
+            {
+              "name": "HORDE · 游戏 35/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.35",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-35.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-35.json",
+              "count": 50,
+              "file": "horde/games-35.json"
+            },
+            {
+              "name": "HORDE · 游戏 36/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.36",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-36.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-36.json",
+              "count": 50,
+              "file": "horde/games-36.json"
+            },
+            {
+              "name": "HORDE · 游戏 37/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.37",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-37.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-37.json",
+              "count": 50,
+              "file": "horde/games-37.json"
+            },
+            {
+              "name": "HORDE · 游戏 38/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.38",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-38.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-38.json",
+              "count": 50,
+              "file": "horde/games-38.json"
+            },
+            {
+              "name": "HORDE · 游戏 39/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.39",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-39.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-39.json",
+              "count": 50,
+              "file": "horde/games-39.json"
+            },
+            {
+              "name": "HORDE · 游戏 40/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.40",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-40.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-40.json",
+              "count": 50,
+              "file": "horde/games-40.json"
+            },
+            {
+              "name": "HORDE · 游戏 41/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.41",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-41.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-41.json",
+              "count": 50,
+              "file": "horde/games-41.json"
+            },
+            {
+              "name": "HORDE · 游戏 42/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.42",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-42.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-42.json",
+              "count": 50,
+              "file": "horde/games-42.json"
+            },
+            {
+              "name": "HORDE · 游戏 43/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.43",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-43.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-43.json",
+              "count": 50,
+              "file": "horde/games-43.json"
+            },
+            {
+              "name": "HORDE · 游戏 44/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.44",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-44.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-44.json",
+              "count": 50,
+              "file": "horde/games-44.json"
+            },
+            {
+              "name": "HORDE · 游戏 45/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.45",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-45.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-45.json",
+              "count": 50,
+              "file": "horde/games-45.json"
+            },
+            {
+              "name": "HORDE · 游戏 46/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.46",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-46.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-46.json",
+              "count": 50,
+              "file": "horde/games-46.json"
+            },
+            {
+              "name": "HORDE · 游戏 47/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.47",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-47.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-47.json",
+              "count": 50,
+              "file": "horde/games-47.json"
+            },
+            {
+              "name": "HORDE · 游戏 48/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.48",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-48.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-48.json",
+              "count": 50,
+              "file": "horde/games-48.json"
+            },
+            {
+              "name": "HORDE · 游戏 49/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.49",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-49.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-49.json",
+              "count": 50,
+              "file": "horde/games-49.json"
+            },
+            {
+              "name": "HORDE · 游戏 50/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.50",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-50.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-50.json",
+              "count": 50,
+              "file": "horde/games-50.json"
+            },
+            {
+              "name": "HORDE · 游戏 51/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.51",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-51.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-51.json",
+              "count": 50,
+              "file": "horde/games-51.json"
+            },
+            {
+              "name": "HORDE · 游戏 52/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.52",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-52.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-52.json",
+              "count": 50,
+              "file": "horde/games-52.json"
+            },
+            {
+              "name": "HORDE · 游戏 53/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.53",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-53.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-53.json",
+              "count": 50,
+              "file": "horde/games-53.json"
+            },
+            {
+              "name": "HORDE · 游戏 54/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.54",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-54.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-54.json",
+              "count": 50,
+              "file": "horde/games-54.json"
+            },
+            {
+              "name": "HORDE · 游戏 55/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.55",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-55.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-55.json",
+              "count": 50,
+              "file": "horde/games-55.json"
+            },
+            {
+              "name": "HORDE · 游戏 56/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.56",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-56.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-56.json",
+              "count": 50,
+              "file": "horde/games-56.json"
+            },
+            {
+              "name": "HORDE · 游戏 57/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.57",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-57.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-57.json",
+              "count": 50,
+              "file": "horde/games-57.json"
+            },
+            {
+              "name": "HORDE · 游戏 58/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.58",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-58.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-58.json",
+              "count": 50,
+              "file": "horde/games-58.json"
+            },
+            {
+              "name": "HORDE · 游戏 59/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.59",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-59.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-59.json",
+              "count": 50,
+              "file": "horde/games-59.json"
+            },
+            {
+              "name": "HORDE · 游戏 60/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.60",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-60.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-60.json",
+              "count": 50,
+              "file": "horde/games-60.json"
+            },
+            {
+              "name": "HORDE · 游戏 61/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.61",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-61.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-61.json",
+              "count": 50,
+              "file": "horde/games-61.json"
+            },
+            {
+              "name": "HORDE · 游戏 62/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.62",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-62.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-62.json",
+              "count": 50,
+              "file": "horde/games-62.json"
+            },
+            {
+              "name": "HORDE · 游戏 63/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.63",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-63.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-63.json",
+              "count": 50,
+              "file": "horde/games-63.json"
+            },
+            {
+              "name": "HORDE · 游戏 64/64",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.games.64",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/games-64.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fgames-64.json",
+              "count": 2,
+              "file": "horde/games-64.json"
+            }
+          ]
+        },
+        {
+          "category": "health",
+          "label": "健康",
+          "count": 503,
+          "chunks": [
+            {
+              "name": "HORDE · 健康 1/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-01.json",
+              "count": 50,
+              "file": "horde/health-01.json"
+            },
+            {
+              "name": "HORDE · 健康 2/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-02.json",
+              "count": 50,
+              "file": "horde/health-02.json"
+            },
+            {
+              "name": "HORDE · 健康 3/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-03.json",
+              "count": 50,
+              "file": "horde/health-03.json"
+            },
+            {
+              "name": "HORDE · 健康 4/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-04.json",
+              "count": 50,
+              "file": "horde/health-04.json"
+            },
+            {
+              "name": "HORDE · 健康 5/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-05.json",
+              "count": 50,
+              "file": "horde/health-05.json"
+            },
+            {
+              "name": "HORDE · 健康 6/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-06.json",
+              "count": 50,
+              "file": "horde/health-06.json"
+            },
+            {
+              "name": "HORDE · 健康 7/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-07.json",
+              "count": 50,
+              "file": "horde/health-07.json"
+            },
+            {
+              "name": "HORDE · 健康 8/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.8",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-08.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-08.json",
+              "count": 50,
+              "file": "horde/health-08.json"
+            },
+            {
+              "name": "HORDE · 健康 9/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.9",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-09.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-09.json",
+              "count": 50,
+              "file": "horde/health-09.json"
+            },
+            {
+              "name": "HORDE · 健康 10/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.10",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-10.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-10.json",
+              "count": 50,
+              "file": "horde/health-10.json"
+            },
+            {
+              "name": "HORDE · 健康 11/11",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.health.11",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/health-11.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fhealth-11.json",
+              "count": 3,
+              "file": "horde/health-11.json"
+            }
+          ]
+        },
+        {
+          "category": "other",
+          "label": "其他",
+          "count": 8250,
+          "chunks": [
+            {
+              "name": "HORDE · 其他 1/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-01.json",
+              "count": 50,
+              "file": "horde/other-01.json"
+            },
+            {
+              "name": "HORDE · 其他 2/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-02.json",
+              "count": 50,
+              "file": "horde/other-02.json"
+            },
+            {
+              "name": "HORDE · 其他 3/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-03.json",
+              "count": 50,
+              "file": "horde/other-03.json"
+            },
+            {
+              "name": "HORDE · 其他 4/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-04.json",
+              "count": 50,
+              "file": "horde/other-04.json"
+            },
+            {
+              "name": "HORDE · 其他 5/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-05.json",
+              "count": 50,
+              "file": "horde/other-05.json"
+            },
+            {
+              "name": "HORDE · 其他 6/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-06.json",
+              "count": 50,
+              "file": "horde/other-06.json"
+            },
+            {
+              "name": "HORDE · 其他 7/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-07.json",
+              "count": 50,
+              "file": "horde/other-07.json"
+            },
+            {
+              "name": "HORDE · 其他 8/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.8",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-08.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-08.json",
+              "count": 50,
+              "file": "horde/other-08.json"
+            },
+            {
+              "name": "HORDE · 其他 9/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.9",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-09.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-09.json",
+              "count": 50,
+              "file": "horde/other-09.json"
+            },
+            {
+              "name": "HORDE · 其他 10/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.10",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-10.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-10.json",
+              "count": 50,
+              "file": "horde/other-10.json"
+            },
+            {
+              "name": "HORDE · 其他 11/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.11",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-11.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-11.json",
+              "count": 50,
+              "file": "horde/other-11.json"
+            },
+            {
+              "name": "HORDE · 其他 12/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.12",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-12.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-12.json",
+              "count": 50,
+              "file": "horde/other-12.json"
+            },
+            {
+              "name": "HORDE · 其他 13/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.13",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-13.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-13.json",
+              "count": 50,
+              "file": "horde/other-13.json"
+            },
+            {
+              "name": "HORDE · 其他 14/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.14",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-14.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-14.json",
+              "count": 50,
+              "file": "horde/other-14.json"
+            },
+            {
+              "name": "HORDE · 其他 15/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.15",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-15.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-15.json",
+              "count": 50,
+              "file": "horde/other-15.json"
+            },
+            {
+              "name": "HORDE · 其他 16/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.16",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-16.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-16.json",
+              "count": 50,
+              "file": "horde/other-16.json"
+            },
+            {
+              "name": "HORDE · 其他 17/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.17",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-17.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-17.json",
+              "count": 50,
+              "file": "horde/other-17.json"
+            },
+            {
+              "name": "HORDE · 其他 18/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.18",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-18.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-18.json",
+              "count": 50,
+              "file": "horde/other-18.json"
+            },
+            {
+              "name": "HORDE · 其他 19/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.19",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-19.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-19.json",
+              "count": 50,
+              "file": "horde/other-19.json"
+            },
+            {
+              "name": "HORDE · 其他 20/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.20",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-20.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-20.json",
+              "count": 50,
+              "file": "horde/other-20.json"
+            },
+            {
+              "name": "HORDE · 其他 21/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.21",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-21.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-21.json",
+              "count": 50,
+              "file": "horde/other-21.json"
+            },
+            {
+              "name": "HORDE · 其他 22/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.22",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-22.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-22.json",
+              "count": 50,
+              "file": "horde/other-22.json"
+            },
+            {
+              "name": "HORDE · 其他 23/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.23",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-23.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-23.json",
+              "count": 50,
+              "file": "horde/other-23.json"
+            },
+            {
+              "name": "HORDE · 其他 24/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.24",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-24.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-24.json",
+              "count": 50,
+              "file": "horde/other-24.json"
+            },
+            {
+              "name": "HORDE · 其他 25/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.25",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-25.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-25.json",
+              "count": 50,
+              "file": "horde/other-25.json"
+            },
+            {
+              "name": "HORDE · 其他 26/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.26",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-26.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-26.json",
+              "count": 50,
+              "file": "horde/other-26.json"
+            },
+            {
+              "name": "HORDE · 其他 27/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.27",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-27.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-27.json",
+              "count": 50,
+              "file": "horde/other-27.json"
+            },
+            {
+              "name": "HORDE · 其他 28/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.28",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-28.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-28.json",
+              "count": 50,
+              "file": "horde/other-28.json"
+            },
+            {
+              "name": "HORDE · 其他 29/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.29",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-29.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-29.json",
+              "count": 50,
+              "file": "horde/other-29.json"
+            },
+            {
+              "name": "HORDE · 其他 30/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.30",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-30.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-30.json",
+              "count": 50,
+              "file": "horde/other-30.json"
+            },
+            {
+              "name": "HORDE · 其他 31/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.31",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-31.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-31.json",
+              "count": 50,
+              "file": "horde/other-31.json"
+            },
+            {
+              "name": "HORDE · 其他 32/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.32",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-32.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-32.json",
+              "count": 50,
+              "file": "horde/other-32.json"
+            },
+            {
+              "name": "HORDE · 其他 33/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.33",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-33.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-33.json",
+              "count": 50,
+              "file": "horde/other-33.json"
+            },
+            {
+              "name": "HORDE · 其他 34/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.34",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-34.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-34.json",
+              "count": 50,
+              "file": "horde/other-34.json"
+            },
+            {
+              "name": "HORDE · 其他 35/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.35",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-35.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-35.json",
+              "count": 50,
+              "file": "horde/other-35.json"
+            },
+            {
+              "name": "HORDE · 其他 36/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.36",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-36.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-36.json",
+              "count": 50,
+              "file": "horde/other-36.json"
+            },
+            {
+              "name": "HORDE · 其他 37/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.37",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-37.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-37.json",
+              "count": 50,
+              "file": "horde/other-37.json"
+            },
+            {
+              "name": "HORDE · 其他 38/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.38",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-38.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-38.json",
+              "count": 50,
+              "file": "horde/other-38.json"
+            },
+            {
+              "name": "HORDE · 其他 39/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.39",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-39.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-39.json",
+              "count": 50,
+              "file": "horde/other-39.json"
+            },
+            {
+              "name": "HORDE · 其他 40/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.40",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-40.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-40.json",
+              "count": 50,
+              "file": "horde/other-40.json"
+            },
+            {
+              "name": "HORDE · 其他 41/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.41",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-41.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-41.json",
+              "count": 50,
+              "file": "horde/other-41.json"
+            },
+            {
+              "name": "HORDE · 其他 42/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.42",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-42.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-42.json",
+              "count": 50,
+              "file": "horde/other-42.json"
+            },
+            {
+              "name": "HORDE · 其他 43/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.43",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-43.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-43.json",
+              "count": 50,
+              "file": "horde/other-43.json"
+            },
+            {
+              "name": "HORDE · 其他 44/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.44",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-44.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-44.json",
+              "count": 50,
+              "file": "horde/other-44.json"
+            },
+            {
+              "name": "HORDE · 其他 45/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.45",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-45.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-45.json",
+              "count": 50,
+              "file": "horde/other-45.json"
+            },
+            {
+              "name": "HORDE · 其他 46/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.46",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-46.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-46.json",
+              "count": 50,
+              "file": "horde/other-46.json"
+            },
+            {
+              "name": "HORDE · 其他 47/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.47",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-47.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-47.json",
+              "count": 50,
+              "file": "horde/other-47.json"
+            },
+            {
+              "name": "HORDE · 其他 48/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.48",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-48.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-48.json",
+              "count": 50,
+              "file": "horde/other-48.json"
+            },
+            {
+              "name": "HORDE · 其他 49/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.49",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-49.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-49.json",
+              "count": 50,
+              "file": "horde/other-49.json"
+            },
+            {
+              "name": "HORDE · 其他 50/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.50",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-50.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-50.json",
+              "count": 50,
+              "file": "horde/other-50.json"
+            },
+            {
+              "name": "HORDE · 其他 51/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.51",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-51.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-51.json",
+              "count": 50,
+              "file": "horde/other-51.json"
+            },
+            {
+              "name": "HORDE · 其他 52/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.52",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-52.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-52.json",
+              "count": 50,
+              "file": "horde/other-52.json"
+            },
+            {
+              "name": "HORDE · 其他 53/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.53",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-53.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-53.json",
+              "count": 50,
+              "file": "horde/other-53.json"
+            },
+            {
+              "name": "HORDE · 其他 54/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.54",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-54.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-54.json",
+              "count": 50,
+              "file": "horde/other-54.json"
+            },
+            {
+              "name": "HORDE · 其他 55/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.55",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-55.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-55.json",
+              "count": 50,
+              "file": "horde/other-55.json"
+            },
+            {
+              "name": "HORDE · 其他 56/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.56",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-56.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-56.json",
+              "count": 50,
+              "file": "horde/other-56.json"
+            },
+            {
+              "name": "HORDE · 其他 57/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.57",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-57.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-57.json",
+              "count": 50,
+              "file": "horde/other-57.json"
+            },
+            {
+              "name": "HORDE · 其他 58/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.58",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-58.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-58.json",
+              "count": 50,
+              "file": "horde/other-58.json"
+            },
+            {
+              "name": "HORDE · 其他 59/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.59",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-59.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-59.json",
+              "count": 50,
+              "file": "horde/other-59.json"
+            },
+            {
+              "name": "HORDE · 其他 60/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.60",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-60.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-60.json",
+              "count": 50,
+              "file": "horde/other-60.json"
+            },
+            {
+              "name": "HORDE · 其他 61/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.61",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-61.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-61.json",
+              "count": 50,
+              "file": "horde/other-61.json"
+            },
+            {
+              "name": "HORDE · 其他 62/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.62",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-62.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-62.json",
+              "count": 50,
+              "file": "horde/other-62.json"
+            },
+            {
+              "name": "HORDE · 其他 63/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.63",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-63.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-63.json",
+              "count": 50,
+              "file": "horde/other-63.json"
+            },
+            {
+              "name": "HORDE · 其他 64/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.64",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-64.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-64.json",
+              "count": 50,
+              "file": "horde/other-64.json"
+            },
+            {
+              "name": "HORDE · 其他 65/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.65",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-65.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-65.json",
+              "count": 50,
+              "file": "horde/other-65.json"
+            },
+            {
+              "name": "HORDE · 其他 66/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.66",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-66.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-66.json",
+              "count": 50,
+              "file": "horde/other-66.json"
+            },
+            {
+              "name": "HORDE · 其他 67/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.67",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-67.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-67.json",
+              "count": 50,
+              "file": "horde/other-67.json"
+            },
+            {
+              "name": "HORDE · 其他 68/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.68",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-68.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-68.json",
+              "count": 50,
+              "file": "horde/other-68.json"
+            },
+            {
+              "name": "HORDE · 其他 69/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.69",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-69.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-69.json",
+              "count": 50,
+              "file": "horde/other-69.json"
+            },
+            {
+              "name": "HORDE · 其他 70/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.70",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-70.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-70.json",
+              "count": 50,
+              "file": "horde/other-70.json"
+            },
+            {
+              "name": "HORDE · 其他 71/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.71",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-71.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-71.json",
+              "count": 50,
+              "file": "horde/other-71.json"
+            },
+            {
+              "name": "HORDE · 其他 72/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.72",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-72.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-72.json",
+              "count": 50,
+              "file": "horde/other-72.json"
+            },
+            {
+              "name": "HORDE · 其他 73/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.73",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-73.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-73.json",
+              "count": 50,
+              "file": "horde/other-73.json"
+            },
+            {
+              "name": "HORDE · 其他 74/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.74",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-74.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-74.json",
+              "count": 50,
+              "file": "horde/other-74.json"
+            },
+            {
+              "name": "HORDE · 其他 75/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.75",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-75.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-75.json",
+              "count": 50,
+              "file": "horde/other-75.json"
+            },
+            {
+              "name": "HORDE · 其他 76/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.76",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-76.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-76.json",
+              "count": 50,
+              "file": "horde/other-76.json"
+            },
+            {
+              "name": "HORDE · 其他 77/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.77",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-77.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-77.json",
+              "count": 50,
+              "file": "horde/other-77.json"
+            },
+            {
+              "name": "HORDE · 其他 78/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.78",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-78.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-78.json",
+              "count": 50,
+              "file": "horde/other-78.json"
+            },
+            {
+              "name": "HORDE · 其他 79/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.79",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-79.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-79.json",
+              "count": 50,
+              "file": "horde/other-79.json"
+            },
+            {
+              "name": "HORDE · 其他 80/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.80",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-80.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-80.json",
+              "count": 50,
+              "file": "horde/other-80.json"
+            },
+            {
+              "name": "HORDE · 其他 81/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.81",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-81.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-81.json",
+              "count": 50,
+              "file": "horde/other-81.json"
+            },
+            {
+              "name": "HORDE · 其他 82/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.82",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-82.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-82.json",
+              "count": 50,
+              "file": "horde/other-82.json"
+            },
+            {
+              "name": "HORDE · 其他 83/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.83",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-83.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-83.json",
+              "count": 50,
+              "file": "horde/other-83.json"
+            },
+            {
+              "name": "HORDE · 其他 84/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.84",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-84.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-84.json",
+              "count": 50,
+              "file": "horde/other-84.json"
+            },
+            {
+              "name": "HORDE · 其他 85/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.85",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-85.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-85.json",
+              "count": 50,
+              "file": "horde/other-85.json"
+            },
+            {
+              "name": "HORDE · 其他 86/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.86",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-86.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-86.json",
+              "count": 50,
+              "file": "horde/other-86.json"
+            },
+            {
+              "name": "HORDE · 其他 87/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.87",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-87.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-87.json",
+              "count": 50,
+              "file": "horde/other-87.json"
+            },
+            {
+              "name": "HORDE · 其他 88/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.88",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-88.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-88.json",
+              "count": 50,
+              "file": "horde/other-88.json"
+            },
+            {
+              "name": "HORDE · 其他 89/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.89",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-89.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-89.json",
+              "count": 50,
+              "file": "horde/other-89.json"
+            },
+            {
+              "name": "HORDE · 其他 90/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.90",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-90.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-90.json",
+              "count": 50,
+              "file": "horde/other-90.json"
+            },
+            {
+              "name": "HORDE · 其他 91/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.91",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-91.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-91.json",
+              "count": 50,
+              "file": "horde/other-91.json"
+            },
+            {
+              "name": "HORDE · 其他 92/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.92",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-92.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-92.json",
+              "count": 50,
+              "file": "horde/other-92.json"
+            },
+            {
+              "name": "HORDE · 其他 93/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.93",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-93.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-93.json",
+              "count": 50,
+              "file": "horde/other-93.json"
+            },
+            {
+              "name": "HORDE · 其他 94/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.94",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-94.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-94.json",
+              "count": 50,
+              "file": "horde/other-94.json"
+            },
+            {
+              "name": "HORDE · 其他 95/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.95",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-95.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-95.json",
+              "count": 50,
+              "file": "horde/other-95.json"
+            },
+            {
+              "name": "HORDE · 其他 96/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.96",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-96.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-96.json",
+              "count": 50,
+              "file": "horde/other-96.json"
+            },
+            {
+              "name": "HORDE · 其他 97/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.97",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-97.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-97.json",
+              "count": 50,
+              "file": "horde/other-97.json"
+            },
+            {
+              "name": "HORDE · 其他 98/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.98",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-98.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-98.json",
+              "count": 50,
+              "file": "horde/other-98.json"
+            },
+            {
+              "name": "HORDE · 其他 99/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.99",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-99.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-99.json",
+              "count": 50,
+              "file": "horde/other-99.json"
+            },
+            {
+              "name": "HORDE · 其他 100/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.100",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-100.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-100.json",
+              "count": 50,
+              "file": "horde/other-100.json"
+            },
+            {
+              "name": "HORDE · 其他 101/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.101",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-101.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-101.json",
+              "count": 50,
+              "file": "horde/other-101.json"
+            },
+            {
+              "name": "HORDE · 其他 102/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.102",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-102.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-102.json",
+              "count": 50,
+              "file": "horde/other-102.json"
+            },
+            {
+              "name": "HORDE · 其他 103/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.103",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-103.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-103.json",
+              "count": 50,
+              "file": "horde/other-103.json"
+            },
+            {
+              "name": "HORDE · 其他 104/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.104",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-104.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-104.json",
+              "count": 50,
+              "file": "horde/other-104.json"
+            },
+            {
+              "name": "HORDE · 其他 105/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.105",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-105.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-105.json",
+              "count": 50,
+              "file": "horde/other-105.json"
+            },
+            {
+              "name": "HORDE · 其他 106/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.106",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-106.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-106.json",
+              "count": 50,
+              "file": "horde/other-106.json"
+            },
+            {
+              "name": "HORDE · 其他 107/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.107",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-107.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-107.json",
+              "count": 50,
+              "file": "horde/other-107.json"
+            },
+            {
+              "name": "HORDE · 其他 108/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.108",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-108.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-108.json",
+              "count": 50,
+              "file": "horde/other-108.json"
+            },
+            {
+              "name": "HORDE · 其他 109/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.109",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-109.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-109.json",
+              "count": 50,
+              "file": "horde/other-109.json"
+            },
+            {
+              "name": "HORDE · 其他 110/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.110",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-110.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-110.json",
+              "count": 50,
+              "file": "horde/other-110.json"
+            },
+            {
+              "name": "HORDE · 其他 111/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.111",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-111.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-111.json",
+              "count": 50,
+              "file": "horde/other-111.json"
+            },
+            {
+              "name": "HORDE · 其他 112/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.112",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-112.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-112.json",
+              "count": 50,
+              "file": "horde/other-112.json"
+            },
+            {
+              "name": "HORDE · 其他 113/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.113",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-113.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-113.json",
+              "count": 50,
+              "file": "horde/other-113.json"
+            },
+            {
+              "name": "HORDE · 其他 114/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.114",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-114.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-114.json",
+              "count": 50,
+              "file": "horde/other-114.json"
+            },
+            {
+              "name": "HORDE · 其他 115/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.115",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-115.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-115.json",
+              "count": 50,
+              "file": "horde/other-115.json"
+            },
+            {
+              "name": "HORDE · 其他 116/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.116",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-116.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-116.json",
+              "count": 50,
+              "file": "horde/other-116.json"
+            },
+            {
+              "name": "HORDE · 其他 117/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.117",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-117.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-117.json",
+              "count": 50,
+              "file": "horde/other-117.json"
+            },
+            {
+              "name": "HORDE · 其他 118/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.118",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-118.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-118.json",
+              "count": 50,
+              "file": "horde/other-118.json"
+            },
+            {
+              "name": "HORDE · 其他 119/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.119",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-119.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-119.json",
+              "count": 50,
+              "file": "horde/other-119.json"
+            },
+            {
+              "name": "HORDE · 其他 120/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.120",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-120.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-120.json",
+              "count": 50,
+              "file": "horde/other-120.json"
+            },
+            {
+              "name": "HORDE · 其他 121/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.121",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-121.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-121.json",
+              "count": 50,
+              "file": "horde/other-121.json"
+            },
+            {
+              "name": "HORDE · 其他 122/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.122",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-122.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-122.json",
+              "count": 50,
+              "file": "horde/other-122.json"
+            },
+            {
+              "name": "HORDE · 其他 123/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.123",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-123.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-123.json",
+              "count": 50,
+              "file": "horde/other-123.json"
+            },
+            {
+              "name": "HORDE · 其他 124/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.124",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-124.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-124.json",
+              "count": 50,
+              "file": "horde/other-124.json"
+            },
+            {
+              "name": "HORDE · 其他 125/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.125",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-125.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-125.json",
+              "count": 50,
+              "file": "horde/other-125.json"
+            },
+            {
+              "name": "HORDE · 其他 126/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.126",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-126.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-126.json",
+              "count": 50,
+              "file": "horde/other-126.json"
+            },
+            {
+              "name": "HORDE · 其他 127/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.127",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-127.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-127.json",
+              "count": 50,
+              "file": "horde/other-127.json"
+            },
+            {
+              "name": "HORDE · 其他 128/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.128",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-128.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-128.json",
+              "count": 50,
+              "file": "horde/other-128.json"
+            },
+            {
+              "name": "HORDE · 其他 129/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.129",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-129.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-129.json",
+              "count": 50,
+              "file": "horde/other-129.json"
+            },
+            {
+              "name": "HORDE · 其他 130/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.130",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-130.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-130.json",
+              "count": 50,
+              "file": "horde/other-130.json"
+            },
+            {
+              "name": "HORDE · 其他 131/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.131",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-131.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-131.json",
+              "count": 50,
+              "file": "horde/other-131.json"
+            },
+            {
+              "name": "HORDE · 其他 132/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.132",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-132.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-132.json",
+              "count": 50,
+              "file": "horde/other-132.json"
+            },
+            {
+              "name": "HORDE · 其他 133/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.133",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-133.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-133.json",
+              "count": 50,
+              "file": "horde/other-133.json"
+            },
+            {
+              "name": "HORDE · 其他 134/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.134",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-134.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-134.json",
+              "count": 50,
+              "file": "horde/other-134.json"
+            },
+            {
+              "name": "HORDE · 其他 135/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.135",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-135.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-135.json",
+              "count": 50,
+              "file": "horde/other-135.json"
+            },
+            {
+              "name": "HORDE · 其他 136/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.136",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-136.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-136.json",
+              "count": 50,
+              "file": "horde/other-136.json"
+            },
+            {
+              "name": "HORDE · 其他 137/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.137",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-137.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-137.json",
+              "count": 50,
+              "file": "horde/other-137.json"
+            },
+            {
+              "name": "HORDE · 其他 138/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.138",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-138.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-138.json",
+              "count": 50,
+              "file": "horde/other-138.json"
+            },
+            {
+              "name": "HORDE · 其他 139/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.139",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-139.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-139.json",
+              "count": 50,
+              "file": "horde/other-139.json"
+            },
+            {
+              "name": "HORDE · 其他 140/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.140",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-140.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-140.json",
+              "count": 50,
+              "file": "horde/other-140.json"
+            },
+            {
+              "name": "HORDE · 其他 141/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.141",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-141.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-141.json",
+              "count": 50,
+              "file": "horde/other-141.json"
+            },
+            {
+              "name": "HORDE · 其他 142/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.142",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-142.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-142.json",
+              "count": 50,
+              "file": "horde/other-142.json"
+            },
+            {
+              "name": "HORDE · 其他 143/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.143",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-143.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-143.json",
+              "count": 50,
+              "file": "horde/other-143.json"
+            },
+            {
+              "name": "HORDE · 其他 144/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.144",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-144.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-144.json",
+              "count": 50,
+              "file": "horde/other-144.json"
+            },
+            {
+              "name": "HORDE · 其他 145/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.145",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-145.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-145.json",
+              "count": 50,
+              "file": "horde/other-145.json"
+            },
+            {
+              "name": "HORDE · 其他 146/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.146",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-146.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-146.json",
+              "count": 50,
+              "file": "horde/other-146.json"
+            },
+            {
+              "name": "HORDE · 其他 147/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.147",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-147.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-147.json",
+              "count": 50,
+              "file": "horde/other-147.json"
+            },
+            {
+              "name": "HORDE · 其他 148/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.148",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-148.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-148.json",
+              "count": 50,
+              "file": "horde/other-148.json"
+            },
+            {
+              "name": "HORDE · 其他 149/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.149",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-149.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-149.json",
+              "count": 50,
+              "file": "horde/other-149.json"
+            },
+            {
+              "name": "HORDE · 其他 150/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.150",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-150.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-150.json",
+              "count": 50,
+              "file": "horde/other-150.json"
+            },
+            {
+              "name": "HORDE · 其他 151/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.151",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-151.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-151.json",
+              "count": 50,
+              "file": "horde/other-151.json"
+            },
+            {
+              "name": "HORDE · 其他 152/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.152",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-152.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-152.json",
+              "count": 50,
+              "file": "horde/other-152.json"
+            },
+            {
+              "name": "HORDE · 其他 153/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.153",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-153.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-153.json",
+              "count": 50,
+              "file": "horde/other-153.json"
+            },
+            {
+              "name": "HORDE · 其他 154/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.154",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-154.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-154.json",
+              "count": 50,
+              "file": "horde/other-154.json"
+            },
+            {
+              "name": "HORDE · 其他 155/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.155",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-155.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-155.json",
+              "count": 50,
+              "file": "horde/other-155.json"
+            },
+            {
+              "name": "HORDE · 其他 156/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.156",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-156.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-156.json",
+              "count": 50,
+              "file": "horde/other-156.json"
+            },
+            {
+              "name": "HORDE · 其他 157/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.157",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-157.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-157.json",
+              "count": 50,
+              "file": "horde/other-157.json"
+            },
+            {
+              "name": "HORDE · 其他 158/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.158",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-158.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-158.json",
+              "count": 50,
+              "file": "horde/other-158.json"
+            },
+            {
+              "name": "HORDE · 其他 159/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.159",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-159.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-159.json",
+              "count": 50,
+              "file": "horde/other-159.json"
+            },
+            {
+              "name": "HORDE · 其他 160/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.160",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-160.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-160.json",
+              "count": 50,
+              "file": "horde/other-160.json"
+            },
+            {
+              "name": "HORDE · 其他 161/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.161",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-161.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-161.json",
+              "count": 50,
+              "file": "horde/other-161.json"
+            },
+            {
+              "name": "HORDE · 其他 162/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.162",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-162.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-162.json",
+              "count": 50,
+              "file": "horde/other-162.json"
+            },
+            {
+              "name": "HORDE · 其他 163/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.163",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-163.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-163.json",
+              "count": 50,
+              "file": "horde/other-163.json"
+            },
+            {
+              "name": "HORDE · 其他 164/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.164",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-164.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-164.json",
+              "count": 50,
+              "file": "horde/other-164.json"
+            },
+            {
+              "name": "HORDE · 其他 165/165",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.other.165",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/other-165.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fother-165.json",
+              "count": 50,
+              "file": "horde/other-165.json"
+            }
+          ]
+        },
+        {
+          "category": "photo",
+          "label": "摄影",
+          "count": 1219,
+          "chunks": [
+            {
+              "name": "HORDE · 摄影 1/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-01.json",
+              "count": 50,
+              "file": "horde/photo-01.json"
+            },
+            {
+              "name": "HORDE · 摄影 2/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-02.json",
+              "count": 50,
+              "file": "horde/photo-02.json"
+            },
+            {
+              "name": "HORDE · 摄影 3/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-03.json",
+              "count": 50,
+              "file": "horde/photo-03.json"
+            },
+            {
+              "name": "HORDE · 摄影 4/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-04.json",
+              "count": 50,
+              "file": "horde/photo-04.json"
+            },
+            {
+              "name": "HORDE · 摄影 5/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-05.json",
+              "count": 50,
+              "file": "horde/photo-05.json"
+            },
+            {
+              "name": "HORDE · 摄影 6/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-06.json",
+              "count": 50,
+              "file": "horde/photo-06.json"
+            },
+            {
+              "name": "HORDE · 摄影 7/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-07.json",
+              "count": 50,
+              "file": "horde/photo-07.json"
+            },
+            {
+              "name": "HORDE · 摄影 8/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.8",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-08.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-08.json",
+              "count": 50,
+              "file": "horde/photo-08.json"
+            },
+            {
+              "name": "HORDE · 摄影 9/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.9",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-09.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-09.json",
+              "count": 50,
+              "file": "horde/photo-09.json"
+            },
+            {
+              "name": "HORDE · 摄影 10/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.10",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-10.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-10.json",
+              "count": 50,
+              "file": "horde/photo-10.json"
+            },
+            {
+              "name": "HORDE · 摄影 11/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.11",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-11.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-11.json",
+              "count": 50,
+              "file": "horde/photo-11.json"
+            },
+            {
+              "name": "HORDE · 摄影 12/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.12",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-12.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-12.json",
+              "count": 50,
+              "file": "horde/photo-12.json"
+            },
+            {
+              "name": "HORDE · 摄影 13/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.13",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-13.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-13.json",
+              "count": 50,
+              "file": "horde/photo-13.json"
+            },
+            {
+              "name": "HORDE · 摄影 14/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.14",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-14.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-14.json",
+              "count": 50,
+              "file": "horde/photo-14.json"
+            },
+            {
+              "name": "HORDE · 摄影 15/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.15",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-15.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-15.json",
+              "count": 50,
+              "file": "horde/photo-15.json"
+            },
+            {
+              "name": "HORDE · 摄影 16/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.16",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-16.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-16.json",
+              "count": 50,
+              "file": "horde/photo-16.json"
+            },
+            {
+              "name": "HORDE · 摄影 17/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.17",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-17.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-17.json",
+              "count": 50,
+              "file": "horde/photo-17.json"
+            },
+            {
+              "name": "HORDE · 摄影 18/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.18",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-18.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-18.json",
+              "count": 50,
+              "file": "horde/photo-18.json"
+            },
+            {
+              "name": "HORDE · 摄影 19/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.19",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-19.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-19.json",
+              "count": 50,
+              "file": "horde/photo-19.json"
+            },
+            {
+              "name": "HORDE · 摄影 20/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.20",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-20.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-20.json",
+              "count": 50,
+              "file": "horde/photo-20.json"
+            },
+            {
+              "name": "HORDE · 摄影 21/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.21",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-21.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-21.json",
+              "count": 50,
+              "file": "horde/photo-21.json"
+            },
+            {
+              "name": "HORDE · 摄影 22/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.22",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-22.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-22.json",
+              "count": 50,
+              "file": "horde/photo-22.json"
+            },
+            {
+              "name": "HORDE · 摄影 23/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.23",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-23.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-23.json",
+              "count": 50,
+              "file": "horde/photo-23.json"
+            },
+            {
+              "name": "HORDE · 摄影 24/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.24",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-24.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-24.json",
+              "count": 50,
+              "file": "horde/photo-24.json"
+            },
+            {
+              "name": "HORDE · 摄影 25/25",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.photo.25",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/photo-25.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fphoto-25.json",
+              "count": 19,
+              "file": "horde/photo-25.json"
+            }
+          ]
+        },
+        {
+          "category": "productivity",
+          "label": "效率",
+          "count": 652,
+          "chunks": [
+            {
+              "name": "HORDE · 效率 1/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-01.json",
+              "count": 50,
+              "file": "horde/productivity-01.json"
+            },
+            {
+              "name": "HORDE · 效率 2/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-02.json",
+              "count": 50,
+              "file": "horde/productivity-02.json"
+            },
+            {
+              "name": "HORDE · 效率 3/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-03.json",
+              "count": 50,
+              "file": "horde/productivity-03.json"
+            },
+            {
+              "name": "HORDE · 效率 4/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-04.json",
+              "count": 50,
+              "file": "horde/productivity-04.json"
+            },
+            {
+              "name": "HORDE · 效率 5/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-05.json",
+              "count": 50,
+              "file": "horde/productivity-05.json"
+            },
+            {
+              "name": "HORDE · 效率 6/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-06.json",
+              "count": 50,
+              "file": "horde/productivity-06.json"
+            },
+            {
+              "name": "HORDE · 效率 7/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-07.json",
+              "count": 50,
+              "file": "horde/productivity-07.json"
+            },
+            {
+              "name": "HORDE · 效率 8/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.8",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-08.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-08.json",
+              "count": 50,
+              "file": "horde/productivity-08.json"
+            },
+            {
+              "name": "HORDE · 效率 9/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.9",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-09.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-09.json",
+              "count": 50,
+              "file": "horde/productivity-09.json"
+            },
+            {
+              "name": "HORDE · 效率 10/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.10",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-10.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-10.json",
+              "count": 50,
+              "file": "horde/productivity-10.json"
+            },
+            {
+              "name": "HORDE · 效率 11/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.11",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-11.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-11.json",
+              "count": 50,
+              "file": "horde/productivity-11.json"
+            },
+            {
+              "name": "HORDE · 效率 12/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.12",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-12.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-12.json",
+              "count": 50,
+              "file": "horde/productivity-12.json"
+            },
+            {
+              "name": "HORDE · 效率 13/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.13",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-13.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-13.json",
+              "count": 50,
+              "file": "horde/productivity-13.json"
+            },
+            {
+              "name": "HORDE · 效率 14/14",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.productivity.14",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/productivity-14.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fproductivity-14.json",
+              "count": 2,
+              "file": "horde/productivity-14.json"
+            }
+          ]
+        },
+        {
+          "category": "social",
+          "label": "社交",
+          "count": 227,
+          "chunks": [
+            {
+              "name": "HORDE · 社交 1/5",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.social.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/social-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fsocial-01.json",
+              "count": 50,
+              "file": "horde/social-01.json"
+            },
+            {
+              "name": "HORDE · 社交 2/5",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.social.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/social-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fsocial-02.json",
+              "count": 50,
+              "file": "horde/social-02.json"
+            },
+            {
+              "name": "HORDE · 社交 3/5",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.social.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/social-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fsocial-03.json",
+              "count": 50,
+              "file": "horde/social-03.json"
+            },
+            {
+              "name": "HORDE · 社交 4/5",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.social.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/social-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fsocial-04.json",
+              "count": 50,
+              "file": "horde/social-04.json"
+            },
+            {
+              "name": "HORDE · 社交 5/5",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.social.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/social-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Fsocial-05.json",
+              "count": 27,
+              "file": "horde/social-05.json"
+            }
+          ]
+        },
+        {
+          "category": "travel",
+          "label": "出行",
+          "count": 164,
+          "chunks": [
+            {
+              "name": "HORDE · 出行 1/4",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.travel.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/travel-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Ftravel-01.json",
+              "count": 50,
+              "file": "horde/travel-01.json"
+            },
+            {
+              "name": "HORDE · 出行 2/4",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.travel.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/travel-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Ftravel-02.json",
+              "count": 50,
+              "file": "horde/travel-02.json"
+            },
+            {
+              "name": "HORDE · 出行 3/4",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.travel.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/travel-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Ftravel-03.json",
+              "count": 50,
+              "file": "horde/travel-03.json"
+            },
+            {
+              "name": "HORDE · 出行 4/4",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.travel.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/travel-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Ftravel-04.json",
+              "count": 14,
+              "file": "horde/travel-04.json"
+            }
+          ]
+        },
+        {
+          "category": "utilities",
+          "label": "工具",
+          "count": 926,
+          "chunks": [
+            {
+              "name": "HORDE · 工具 1/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.1",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-01.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-01.json",
+              "count": 50,
+              "file": "horde/utilities-01.json"
+            },
+            {
+              "name": "HORDE · 工具 2/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-02.json",
+              "count": 50,
+              "file": "horde/utilities-02.json"
+            },
+            {
+              "name": "HORDE · 工具 3/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-03.json",
+              "count": 50,
+              "file": "horde/utilities-03.json"
+            },
+            {
+              "name": "HORDE · 工具 4/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-04.json",
+              "count": 50,
+              "file": "horde/utilities-04.json"
+            },
+            {
+              "name": "HORDE · 工具 5/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-05.json",
+              "count": 50,
+              "file": "horde/utilities-05.json"
+            },
+            {
+              "name": "HORDE · 工具 6/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-06.json",
+              "count": 50,
+              "file": "horde/utilities-06.json"
+            },
+            {
+              "name": "HORDE · 工具 7/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-07.json",
+              "count": 50,
+              "file": "horde/utilities-07.json"
+            },
+            {
+              "name": "HORDE · 工具 8/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.8",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-08.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-08.json",
+              "count": 50,
+              "file": "horde/utilities-08.json"
+            },
+            {
+              "name": "HORDE · 工具 9/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.9",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-09.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-09.json",
+              "count": 50,
+              "file": "horde/utilities-09.json"
+            },
+            {
+              "name": "HORDE · 工具 10/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.10",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-10.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-10.json",
+              "count": 50,
+              "file": "horde/utilities-10.json"
+            },
+            {
+              "name": "HORDE · 工具 11/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.11",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-11.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-11.json",
+              "count": 50,
+              "file": "horde/utilities-11.json"
+            },
+            {
+              "name": "HORDE · 工具 12/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.12",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-12.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-12.json",
+              "count": 50,
+              "file": "horde/utilities-12.json"
+            },
+            {
+              "name": "HORDE · 工具 13/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.13",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-13.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-13.json",
+              "count": 50,
+              "file": "horde/utilities-13.json"
+            },
+            {
+              "name": "HORDE · 工具 14/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.14",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-14.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-14.json",
+              "count": 50,
+              "file": "horde/utilities-14.json"
+            },
+            {
+              "name": "HORDE · 工具 15/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.15",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-15.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-15.json",
+              "count": 50,
+              "file": "horde/utilities-15.json"
+            },
+            {
+              "name": "HORDE · 工具 16/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.16",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-16.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-16.json",
+              "count": 50,
+              "file": "horde/utilities-16.json"
+            },
+            {
+              "name": "HORDE · 工具 17/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.17",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-17.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-17.json",
+              "count": 50,
+              "file": "horde/utilities-17.json"
+            },
+            {
+              "name": "HORDE · 工具 18/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.18",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-18.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-18.json",
+              "count": 50,
+              "file": "horde/utilities-18.json"
+            },
+            {
+              "name": "HORDE · 工具 19/19",
+              "identifier": "com.crtghoul.app-horde.compact.chunk.utilities.19",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/horde/utilities-19.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhorde%2Futilities-19.json",
+              "count": 26,
+              "file": "horde/utilities-19.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
