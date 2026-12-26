@@ -61,16 +61,25 @@ jobs:
           OUT_DIR: chunks
         run: python scripts/split_sources.py
 
+      # 先把 HEAD 对齐到最新 origin/main 再提交，避免与并发的其他工作流推冲突产生 rebase 冲突
       - name: Commit chunked sources
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch origin main
-          git add chunks rjy/source.json xbs/source.json xbs/locked-apps.json
-          if git diff --cached --quiet; then
-            echo "No changes to commit."
-          else
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --soft origin/main
+            git add chunks rjy/source.json xbs/source.json xbs/locked-apps.json
+            if git diff --cached --quiet; then
+              echo "No changes to commit."
+              exit 0
+            fi
             git commit -m "chore: rebuild chunked sources [skip ci]"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "push rejected, retrying..."
+            sleep 5
+          done
+          echo "failed to push after 3 attempts"
+          exit 1
