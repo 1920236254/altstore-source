@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-25T00:42:38+00:00",
+  "generatedAt": "2026-12-26T05:07:30+00:00",
   "chunkSize": 50,
-  "totalApps": 18833,
-  "totalChunks": 384,
+  "totalApps": 18857,
+  "totalChunks": 385,
   "sources": [
     {
       "key": "rjy",
       "label": "秒签软件源",
       "iconURL": "http://106.54.213.116:8888/down/6xzT2s8FZCl4.png",
-      "totalApps": 3087,
-      "totalChunks": 63,
+      "totalApps": 3111,
+      "totalChunks": 64,
       "categories": [
         {
           "category": "entertainment",
@@ -37,10 +37,10 @@
         {
           "category": "games",
           "label": "游戏",
-          "count": 2188,
+          "count": 2215,
           "chunks": [
             {
-              "name": "秒签 · 游戏 1/44",
+              "name": "秒签 · 游戏 1/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.1",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-01.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-01.json",
@@ -48,7 +48,7 @@
               "file": "rjy/games-01.json"
             },
             {
-              "name": "秒签 · 游戏 2/44",
+              "name": "秒签 · 游戏 2/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.2",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-02.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-02.json",
@@ -56,7 +56,7 @@
               "file": "rjy/games-02.json"
             },
             {
-              "name": "秒签 · 游戏 3/44",
+              "name": "秒签 · 游戏 3/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.3",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-03.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-03.json",
@@ -64,7 +64,7 @@
               "file": "rjy/games-03.json"
             },
             {
-              "name": "秒签 · 游戏 4/44",
+              "name": "秒签 · 游戏 4/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.4",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-04.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-04.json",
@@ -72,7 +72,7 @@
               "file": "rjy/games-04.json"
             },
             {
-              "name": "秒签 · 游戏 5/44",
+              "name": "秒签 · 游戏 5/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.5",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-05.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-05.json",
@@ -80,7 +80,7 @@
               "file": "rjy/games-05.json"
             },
             {
-              "name": "秒签 · 游戏 6/44",
+              "name": "秒签 · 游戏 6/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.6",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-06.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-06.json",
@@ -88,7 +88,7 @@
               "file": "rjy/games-06.json"
             },
             {
-              "name": "秒签 · 游戏 7/44",
+              "name": "秒签 · 游戏 7/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.7",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-07.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-07.json",
@@ -96,7 +96,7 @@
               "file": "rjy/games-07.json"
             },
             {
-              "name": "秒签 · 游戏 8/44",
+              "name": "秒签 · 游戏 8/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.8",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-08.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-08.json",
@@ -104,7 +104,7 @@
               "file": "rjy/games-08.json"
             },
             {
-              "name": "秒签 · 游戏 9/44",
+              "name": "秒签 · 游戏 9/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.9",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-09.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-09.json",
@@ -112,7 +112,7 @@
               "file": "rjy/games-09.json"
             },
             {
-              "name": "秒签 · 游戏 10/44",
+              "name": "秒签 · 游戏 10/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.10",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-10.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-10.json",
@@ -120,7 +120,7 @@
               "file": "rjy/games-10.json"
             },
             {
-              "name": "秒签 · 游戏 11/44",
+              "name": "秒签 · 游戏 11/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.11",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-11.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-11.json",
@@ -128,7 +128,7 @@
               "file": "rjy/games-11.json"
             },
             {
-              "name": "秒签 · 游戏 12/44",
+              "name": "秒签 · 游戏 12/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.12",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-12.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-12.json",
@@ -136,7 +136,7 @@
               "file": "rjy/games-12.json"
             },
             {
-              "name": "秒签 · 游戏 13/44",
+              "name": "秒签 · 游戏 13/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.13",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-13.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-13.json",
@@ -144,7 +144,7 @@
               "file": "rjy/games-13.json"
             },
             {
-              "name": "秒签 · 游戏 14/44",
+              "name": "秒签 · 游戏 14/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.14",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-14.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-14.json",
@@ -152,7 +152,7 @@
               "file": "rjy/games-14.json"
             },
             {
-              "name": "秒签 · 游戏 15/44",
+              "name": "秒签 · 游戏 15/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.15",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-15.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-15.json",
@@ -160,7 +160,7 @@
               "file": "rjy/games-15.json"
             },
             {
-              "name": "秒签 · 游戏 16/44",
+              "name": "秒签 · 游戏 16/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.16",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-16.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-16.json",
@@ -168,7 +168,7 @@
               "file": "rjy/games-16.json"
             },
             {
-              "name": "秒签 · 游戏 17/44",
+              "name": "秒签 · 游戏 17/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.17",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-17.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-17.json",
@@ -176,7 +176,7 @@
               "file": "rjy/games-17.json"
             },
             {
-              "name": "秒签 · 游戏 18/44",
+              "name": "秒签 · 游戏 18/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.18",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-18.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-18.json",
@@ -184,7 +184,7 @@
               "file": "rjy/games-18.json"
             },
             {
-              "name": "秒签 · 游戏 19/44",
+              "name": "秒签 · 游戏 19/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.19",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-19.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-19.json",
@@ -192,7 +192,7 @@
               "file": "rjy/games-19.json"
             },
             {
-              "name": "秒签 · 游戏 20/44",
+              "name": "秒签 · 游戏 20/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.20",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-20.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-20.json",
@@ -200,7 +200,7 @@
               "file": "rjy/games-20.json"
             },
             {
-              "name": "秒签 · 游戏 21/44",
+              "name": "秒签 · 游戏 21/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.21",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-21.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-21.json",
@@ -208,7 +208,7 @@
               "file": "rjy/games-21.json"
             },
             {
-              "name": "秒签 · 游戏 22/44",
+              "name": "秒签 · 游戏 22/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.22",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-22.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-22.json",
@@ -216,7 +216,7 @@
               "file": "rjy/games-22.json"
             },
             {
-              "name": "秒签 · 游戏 23/44",
+              "name": "秒签 · 游戏 23/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.23",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-23.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-23.json",
@@ -224,7 +224,7 @@
               "file": "rjy/games-23.json"
             },
             {
-              "name": "秒签 · 游戏 24/44",
+              "name": "秒签 · 游戏 24/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.24",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-24.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-24.json",
@@ -232,7 +232,7 @@
               "file": "rjy/games-24.json"
             },
             {
-              "name": "秒签 · 游戏 25/44",
+              "name": "秒签 · 游戏 25/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.25",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-25.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-25.json",
@@ -240,7 +240,7 @@
               "file": "rjy/games-25.json"
             },
             {
-              "name": "秒签 · 游戏 26/44",
+              "name": "秒签 · 游戏 26/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.26",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-26.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-26.json",
@@ -248,7 +248,7 @@
               "file": "rjy/games-26.json"
             },
             {
-              "name": "秒签 · 游戏 27/44",
+              "name": "秒签 · 游戏 27/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.27",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-27.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-27.json",
@@ -256,7 +256,7 @@
               "file": "rjy/games-27.json"
             },
             {
-              "name": "秒签 · 游戏 28/44",
+              "name": "秒签 · 游戏 28/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.28",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-28.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-28.json",
@@ -264,7 +264,7 @@
               "file": "rjy/games-28.json"
             },
             {
-              "name": "秒签 · 游戏 29/44",
+              "name": "秒签 · 游戏 29/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.29",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-29.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-29.json",
@@ -272,7 +272,7 @@
               "file": "rjy/games-29.json"
             },
             {
-              "name": "秒签 · 游戏 30/44",
+              "name": "秒签 · 游戏 30/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.30",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-30.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-30.json",
@@ -280,7 +280,7 @@
               "file": "rjy/games-30.json"
             },
             {
-              "name": "秒签 · 游戏 31/44",
+              "name": "秒签 · 游戏 31/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.31",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-31.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-31.json",
@@ -288,7 +288,7 @@
               "file": "rjy/games-31.json"
             },
             {
-              "name": "秒签 · 游戏 32/44",
+              "name": "秒签 · 游戏 32/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.32",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-32.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-32.json",
@@ -296,7 +296,7 @@
               "file": "rjy/games-32.json"
             },
             {
-              "name": "秒签 · 游戏 33/44",
+              "name": "秒签 · 游戏 33/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.33",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-33.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-33.json",
@@ -304,7 +304,7 @@
               "file": "rjy/games-33.json"
             },
             {
-              "name": "秒签 · 游戏 34/44",
+              "name": "秒签 · 游戏 34/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.34",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-34.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-34.json",
@@ -312,7 +312,7 @@
               "file": "rjy/games-34.json"
             },
             {
-              "name": "秒签 · 游戏 35/44",
+              "name": "秒签 · 游戏 35/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.35",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-35.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-35.json",
@@ -320,7 +320,7 @@
               "file": "rjy/games-35.json"
             },
             {
-              "name": "秒签 · 游戏 36/44",
+              "name": "秒签 · 游戏 36/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.36",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-36.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-36.json",
@@ -328,7 +328,7 @@
               "file": "rjy/games-36.json"
             },
             {
-              "name": "秒签 · 游戏 37/44",
+              "name": "秒签 · 游戏 37/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.37",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-37.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-37.json",
@@ -336,7 +336,7 @@
               "file": "rjy/games-37.json"
             },
             {
-              "name": "秒签 · 游戏 38/44",
+              "name": "秒签 · 游戏 38/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.38",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-38.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-38.json",
@@ -344,7 +344,7 @@
               "file": "rjy/games-38.json"
             },
             {
-              "name": "秒签 · 游戏 39/44",
+              "name": "秒签 · 游戏 39/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.39",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-39.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-39.json",
@@ -352,7 +352,7 @@
               "file": "rjy/games-39.json"
             },
             {
-              "name": "秒签 · 游戏 40/44",
+              "name": "秒签 · 游戏 40/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.40",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-40.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-40.json",
@@ -360,7 +360,7 @@
               "file": "rjy/games-40.json"
             },
             {
-              "name": "秒签 · 游戏 41/44",
+              "name": "秒签 · 游戏 41/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.41",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-41.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-41.json",
@@ -368,7 +368,7 @@
               "file": "rjy/games-41.json"
             },
             {
-              "name": "秒签 · 游戏 42/44",
+              "name": "秒签 · 游戏 42/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.42",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-42.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-42.json",
@@ -376,7 +376,7 @@
               "file": "rjy/games-42.json"
             },
             {
-              "name": "秒签 · 游戏 43/44",
+              "name": "秒签 · 游戏 43/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.43",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-43.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-43.json",
@@ -384,19 +384,27 @@
               "file": "rjy/games-43.json"
             },
             {
-              "name": "秒签 · 游戏 44/44",
+              "name": "秒签 · 游戏 44/45",
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.44",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-44.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-44.json",
-              "count": 38,
+              "count": 50,
               "file": "rjy/games-44.json"
+            },
+            {
+              "name": "秒签 · 游戏 45/45",
+              "identifier": "com.rjy.zsp12.miaoqian.chunk.games.45",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-45.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-45.json",
+              "count": 15,
+              "file": "rjy/games-45.json"
             }
           ]
         },
         {
           "category": "utilities",
           "label": "工具",
-          "count": 839,
+          "count": 836,
           "chunks": [
             {
               "name": "秒签 · 工具 1/17",
@@ -531,7 +539,7 @@
               "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.17",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-17.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-17.json",
-              "count": 39,
+              "count": 36,
               "file": "rjy/utilities-17.json"
             }
           ]
