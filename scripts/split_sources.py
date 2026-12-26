@@ -23,6 +23,7 @@ REPO_RAW = os.environ.get(
 
 RJY_SOURCE = os.environ.get("RJY_SOURCE", "rjy-source.json")
 HORDE_SOURCE = os.environ.get("HORDE_SOURCE", "app-horde-livecontainer-source-compact.json")
+XBS_SOURCE = os.environ.get("XBS_SOURCE", "xbs/source.json")
 
 CATEGORY_LABELS = {
     "games": "游戏", "entertainment": "娱乐", "utilities": "工具",
@@ -44,6 +45,12 @@ SOURCES = [
         "input": HORDE_SOURCE,
         "prefix": "HORDE",
         "base_identifier": "com.crtghoul.app-horde.compact.chunk",
+    },
+    {
+        "key": "xbs",
+        "input": XBS_SOURCE,
+        "prefix": "寻宝兽",
+        "base_identifier": "com.xunbaoshou.appstore.chunk",
     },
 ]
 
