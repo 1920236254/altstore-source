@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-26T05:11:50+00:00",
+  "generatedAt": "2026-12-28T02:13:00+00:00",
   "chunkSize": 50,
-  "totalApps": 18991,
-  "totalChunks": 389,
+  "totalApps": 19894,
+  "totalChunks": 408,
   "sources": [
     {
       "key": "rjy",
       "label": "秒签软件源",
       "iconURL": "http://106.54.213.116:8888/down/6xzT2s8FZCl4.png",
-      "totalApps": 3111,
+      "totalApps": 3099,
       "totalChunks": 64,
       "categories": [
         {
           "category": "entertainment",
           "label": "娱乐",
-          "count": 60,
+          "count": 59,
           "chunks": [
             {
               "name": "秒签 · 娱乐 1/2",
@@ -29,7 +29,7 @@
               "identifier": "com.rjy.zsp12.miaoqian.chunk.entertainment.2",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/entertainment-02.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fentertainment-02.json",
-              "count": 10,
+              "count": 9,
               "file": "rjy/entertainment-02.json"
             }
           ]
@@ -37,7 +37,7 @@
         {
           "category": "games",
           "label": "游戏",
-          "count": 2215,
+          "count": 2216,
           "chunks": [
             {
               "name": "秒签 · 游戏 1/45",
@@ -396,7 +396,7 @@
               "identifier": "com.rjy.zsp12.miaoqian.chunk.games.45",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/games-45.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Fgames-45.json",
-              "count": 15,
+              "count": 16,
               "file": "rjy/games-45.json"
             }
           ]
@@ -404,7 +404,7 @@
         {
           "category": "utilities",
           "label": "工具",
-          "count": 836,
+          "count": 824,
           "chunks": [
             {
               "name": "秒签 · 工具 1/17",
@@ -539,7 +539,7 @@
               "identifier": "com.rjy.zsp12.miaoqian.chunk.utilities.17",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/rjy/utilities-17.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Frjy%2Futilities-17.json",
-              "count": 36,
+              "count": 24,
               "file": "rjy/utilities-17.json"
             }
           ]
@@ -3202,48 +3202,120 @@
     },
     {
       "key": "xbs",
-      "label": "寻宝兽软件源（买证书送解锁码）",
+      "label": "寻宝兽软件源（解锁版）",
       "iconURL": "https://xbs-1324796135.cos.ap-guangzhou.myqcloud.com/%E5%B0%8F%E7%A8%8B%E5%BA%8F/%E5%88%86%E7%B1%BB%E5%9B%BE%E6%A0%87/xbs.jpg",
-      "totalApps": 134,
-      "totalChunks": 4,
+      "totalApps": 1049,
+      "totalChunks": 23,
       "categories": [
         {
           "category": "entertainment",
           "label": "娱乐",
-          "count": 14,
+          "count": 101,
           "chunks": [
             {
-              "name": "寻宝兽 · 娱乐 1/1",
+              "name": "寻宝兽 · 娱乐 1/3",
               "identifier": "com.xunbaoshou.appstore.chunk.entertainment.1",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/entertainment-01.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fentertainment-01.json",
-              "count": 14,
+              "count": 50,
               "file": "xbs/entertainment-01.json"
+            },
+            {
+              "name": "寻宝兽 · 娱乐 2/3",
+              "identifier": "com.xunbaoshou.appstore.chunk.entertainment.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/entertainment-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fentertainment-02.json",
+              "count": 50,
+              "file": "xbs/entertainment-02.json"
+            },
+            {
+              "name": "寻宝兽 · 娱乐 3/3",
+              "identifier": "com.xunbaoshou.appstore.chunk.entertainment.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/entertainment-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fentertainment-03.json",
+              "count": 1,
+              "file": "xbs/entertainment-03.json"
             }
           ]
         },
         {
           "category": "games",
           "label": "游戏",
-          "count": 40,
+          "count": 374,
           "chunks": [
             {
-              "name": "寻宝兽 · 游戏 1/1",
+              "name": "寻宝兽 · 游戏 1/8",
               "identifier": "com.xunbaoshou.appstore.chunk.games.1",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/games-01.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fgames-01.json",
-              "count": 40,
+              "count": 50,
               "file": "xbs/games-01.json"
+            },
+            {
+              "name": "寻宝兽 · 游戏 2/8",
+              "identifier": "com.xunbaoshou.appstore.chunk.games.2",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/games-02.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fgames-02.json",
+              "count": 50,
+              "file": "xbs/games-02.json"
+            },
+            {
+              "name": "寻宝兽 · 游戏 3/8",
+              "identifier": "com.xunbaoshou.appstore.chunk.games.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/games-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fgames-03.json",
+              "count": 50,
+              "file": "xbs/games-03.json"
+            },
+            {
+              "name": "寻宝兽 · 游戏 4/8",
+              "identifier": "com.xunbaoshou.appstore.chunk.games.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/games-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fgames-04.json",
+              "count": 50,
+              "file": "xbs/games-04.json"
+            },
+            {
+              "name": "寻宝兽 · 游戏 5/8",
+              "identifier": "com.xunbaoshou.appstore.chunk.games.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/games-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fgames-05.json",
+              "count": 50,
+              "file": "xbs/games-05.json"
+            },
+            {
+              "name": "寻宝兽 · 游戏 6/8",
+              "identifier": "com.xunbaoshou.appstore.chunk.games.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/games-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fgames-06.json",
+              "count": 50,
+              "file": "xbs/games-06.json"
+            },
+            {
+              "name": "寻宝兽 · 游戏 7/8",
+              "identifier": "com.xunbaoshou.appstore.chunk.games.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/games-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fgames-07.json",
+              "count": 50,
+              "file": "xbs/games-07.json"
+            },
+            {
+              "name": "寻宝兽 · 游戏 8/8",
+              "identifier": "com.xunbaoshou.appstore.chunk.games.8",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/games-08.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Fgames-08.json",
+              "count": 24,
+              "file": "xbs/games-08.json"
             }
           ]
         },
         {
           "category": "utilities",
           "label": "工具",
-          "count": 80,
+          "count": 574,
           "chunks": [
             {
-              "name": "寻宝兽 · 工具 1/2",
+              "name": "寻宝兽 · 工具 1/12",
               "identifier": "com.xunbaoshou.appstore.chunk.utilities.1",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-01.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-01.json",
@@ -3251,12 +3323,92 @@
               "file": "xbs/utilities-01.json"
             },
             {
-              "name": "寻宝兽 · 工具 2/2",
+              "name": "寻宝兽 · 工具 2/12",
               "identifier": "com.xunbaoshou.appstore.chunk.utilities.2",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-02.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-02.json",
-              "count": 30,
+              "count": 50,
               "file": "xbs/utilities-02.json"
+            },
+            {
+              "name": "寻宝兽 · 工具 3/12",
+              "identifier": "com.xunbaoshou.appstore.chunk.utilities.3",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-03.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-03.json",
+              "count": 50,
+              "file": "xbs/utilities-03.json"
+            },
+            {
+              "name": "寻宝兽 · 工具 4/12",
+              "identifier": "com.xunbaoshou.appstore.chunk.utilities.4",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-04.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-04.json",
+              "count": 50,
+              "file": "xbs/utilities-04.json"
+            },
+            {
+              "name": "寻宝兽 · 工具 5/12",
+              "identifier": "com.xunbaoshou.appstore.chunk.utilities.5",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-05.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-05.json",
+              "count": 50,
+              "file": "xbs/utilities-05.json"
+            },
+            {
+              "name": "寻宝兽 · 工具 6/12",
+              "identifier": "com.xunbaoshou.appstore.chunk.utilities.6",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-06.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-06.json",
+              "count": 50,
+              "file": "xbs/utilities-06.json"
+            },
+            {
+              "name": "寻宝兽 · 工具 7/12",
+              "identifier": "com.xunbaoshou.appstore.chunk.utilities.7",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-07.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-07.json",
+              "count": 50,
+              "file": "xbs/utilities-07.json"
+            },
+            {
+              "name": "寻宝兽 · 工具 8/12",
+              "identifier": "com.xunbaoshou.appstore.chunk.utilities.8",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-08.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-08.json",
+              "count": 50,
+              "file": "xbs/utilities-08.json"
+            },
+            {
+              "name": "寻宝兽 · 工具 9/12",
+              "identifier": "com.xunbaoshou.appstore.chunk.utilities.9",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-09.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-09.json",
+              "count": 50,
+              "file": "xbs/utilities-09.json"
+            },
+            {
+              "name": "寻宝兽 · 工具 10/12",
+              "identifier": "com.xunbaoshou.appstore.chunk.utilities.10",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-10.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-10.json",
+              "count": 50,
+              "file": "xbs/utilities-10.json"
+            },
+            {
+              "name": "寻宝兽 · 工具 11/12",
+              "identifier": "com.xunbaoshou.appstore.chunk.utilities.11",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-11.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-11.json",
+              "count": 50,
+              "file": "xbs/utilities-11.json"
+            },
+            {
+              "name": "寻宝兽 · 工具 12/12",
+              "identifier": "com.xunbaoshou.appstore.chunk.utilities.12",
+              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/xbs/utilities-12.json",
+              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fxbs%2Futilities-12.json",
+              "count": 24,
+              "file": "xbs/utilities-12.json"
             }
           ]
         }
