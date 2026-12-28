@@ -9630,12 +9630,6 @@
     "reason": "no-url"
   },
   {
-    "name": "万能指令",
-    "version": "1.0.7",
-    "type": "2",
-    "reason": "no-url"
-  },
-  {
     "name": "弓箭传说2:国际服",
     "version": "1.0.13",
     "type": "2",
@@ -24098,12 +24092,6 @@
   {
     "name": "远古的僵尸传说",
     "version": "4.1.0",
-    "type": "2",
-    "reason": "no-url"
-  },
-  {
-    "name": "灵敢足迹",
-    "version": "2.6.0",
     "type": "2",
     "reason": "no-url"
   },
