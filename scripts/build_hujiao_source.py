@@ -31,6 +31,7 @@
   HJ_GAME_SITE  休闲游戏源（默认 https://game.hujiao.xyz/appstore）
   HJ_ORACLE     密钥流服务（默认 https://api.nuosike.com/api.php）
   HJ_OUT        输出目录（默认 hj）
+  HJ_URL_CACHE  直链缓存文件（默认 <HJ_OUT>/url-cache.json）
   HJ_OFFLINE_DIR  调试用：从本地目录读 app.json / game.json / keystream.bin，
                   不发起网络请求
 """
@@ -49,6 +50,7 @@ APP_SITE = os.environ.get("HJ_APP_SITE", "https://app.hujiao.xyz/appstore")
 GAME_SITE = os.environ.get("HJ_GAME_SITE", "https://game.hujiao.xyz/appstore")
 ORACLE = os.environ.get("HJ_ORACLE", "https://api.nuosike.com/api.php")
 OUT_DIR = os.environ.get("HJ_OUT", "hj")
+URL_CACHE = os.environ.get("HJ_URL_CACHE", "").strip()
 OFFLINE_DIR = os.environ.get("HJ_OFFLINE_DIR", "").strip()
 UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
       "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1")
@@ -232,7 +234,18 @@ def main():
     excluded = []
     seen = set()
     stats = {"notice": 0, "plugin": 0, "non-ipa": 0, "duplicate": 0,
-             "with-url": 0, "no-url": 0}
+             "with-url": 0, "no-url": 0, "cached-url": 0}
+
+    # 直链缓存：源站对未解锁设备会把 downloadURL 置空，这里用上次抓到并缓存的直链兜底
+    cache_path = URL_CACHE or os.path.join(OUT_DIR, "url-cache.json")
+    url_cache = {}
+    if os.path.exists(cache_path):
+        try:
+            with open(cache_path, "r", encoding="utf-8") as f:
+                url_cache = json.load(f) or {}
+        except Exception:  # noqa: BLE001
+            url_cache = {}
+    cache_updates = {}
 
     for source_key, repo in (("app", repo_app), ("game", repo_game)):
         for a in repo.get("apps", []):
@@ -262,7 +275,14 @@ def main():
                 excluded.append({"name": name, "version": version,
                                  "type": atype, "reason": "non-ipa"})
                 continue
+            if not url:
+                cached_url = url_cache.get(f"{name}|{version}") or ""
+                if cached_url and is_ipa(cached_url):
+                    url = cached_url
+                    stats["cached-url"] += 1
             size = clean_size(raw_size)
+            if url and is_ipa(url):
+                cache_updates[f"{name}|{version}"] = url
 
             # 完全重复的条目（两个源都出现且字段一致）只留第一条
             dup_key = (name, version, desc, a.get("iconURL") or "", atype, url, size)
@@ -314,6 +334,17 @@ def main():
                 "size": size,
             })
 
+    if cache_updates:
+        merged = dict(url_cache or {})
+        merged.update(cache_updates)
+        try:
+            os.makedirs(OUT_DIR, exist_ok=True)
+            with open(cache_path, "w", encoding="utf-8") as f:
+                json.dump(merged, f, ensure_ascii=False, indent=0, sort_keys=True)
+            print(f"直链缓存: {len(merged)} 条 -> {cache_path}")
+        except Exception as e:  # noqa: BLE001
+            print(f"直链缓存写入失败: {e}")
+
     icon = fixed_icon(repo_app.get("sourceicon") or repo_game.get("sourceicon") or "")
     source = {
         "name": "胡椒 iOS 软件源（工具 + 游戏整合）",
@@ -324,10 +355,8 @@ def main():
             "(game.hujiao.xyz/appstore) 的合并版，AltStore-v2 / LiveContainer 格式。\n"
             "源站返回的加密 appstore 数据在构建时已解密（nuosike 固定密钥流 XOR，"
             "由加密服务实时取密钥流，对方换密钥也能自动跟上）。\n"
-            "注意：胡椒把大部分下载直链锁在付费解锁码后面，未解锁时接口下发的 "
-            "downloadURL 为空。本源保留全部条目元数据（图标 / 版本 / 更新日期 / 简介），"
-            "带直链的条目可直接安装；没有直链的条目浏览正常，点安装会提示缺少下载链接，"
-            "等源站下发放行（或有可用解锁码）后重建会自动补全。"
+            "胡椒把下载直链锁在付费解锁码后面：构建端已绑定解锁 UDID 拉取全量直链，"
+            "并写入 hj/url-cache.json 缓存，即便源站改回锁定，重建时也会从缓存自动补全 downloadURL。"
         ),
         "iconURL": icon,
         "website": "https://hujiao.xyz/",
