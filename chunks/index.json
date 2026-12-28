@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T09:02:57+00:00",
+  "generatedAt": "2026-12-28T10:15:23+00:00",
   "chunkSize": 50,
-  "totalApps": 25737,
-  "totalChunks": 527,
+  "totalApps": 21802,
+  "totalChunks": 448,
   "sources": [
     {
       "key": "rjy",
@@ -3418,8 +3418,8 @@
       "key": "hj",
       "label": "胡椒 iOS 软件源（工具 + 游戏整合）",
       "iconURL": "https://app.hujiao.xyz/uploads/20250215/7a4ef3c1315731bdf71e73eea24ecb55.png",
-      "totalApps": 5843,
-      "totalChunks": 119,
+      "totalApps": 1908,
+      "totalChunks": 40,
       "categories": [
         {
           "category": "entertainment",
@@ -3471,649 +3471,25 @@
         {
           "category": "games",
           "label": "游戏",
-          "count": 3933,
+          "count": 7,
           "chunks": [
             {
-              "name": "胡椒 · 游戏 1/79",
+              "name": "胡椒 · 游戏 1/1",
               "identifier": "com.hujiao.appstore.merged.chunk.games.1",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-01.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-01.json",
-              "count": 50,
+              "count": 7,
               "file": "hj/games-01.json"
-            },
-            {
-              "name": "胡椒 · 游戏 2/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.2",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-02.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-02.json",
-              "count": 50,
-              "file": "hj/games-02.json"
-            },
-            {
-              "name": "胡椒 · 游戏 3/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.3",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-03.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-03.json",
-              "count": 50,
-              "file": "hj/games-03.json"
-            },
-            {
-              "name": "胡椒 · 游戏 4/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.4",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-04.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-04.json",
-              "count": 50,
-              "file": "hj/games-04.json"
-            },
-            {
-              "name": "胡椒 · 游戏 5/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.5",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-05.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-05.json",
-              "count": 50,
-              "file": "hj/games-05.json"
-            },
-            {
-              "name": "胡椒 · 游戏 6/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.6",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-06.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-06.json",
-              "count": 50,
-              "file": "hj/games-06.json"
-            },
-            {
-              "name": "胡椒 · 游戏 7/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.7",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-07.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-07.json",
-              "count": 50,
-              "file": "hj/games-07.json"
-            },
-            {
-              "name": "胡椒 · 游戏 8/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.8",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-08.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-08.json",
-              "count": 50,
-              "file": "hj/games-08.json"
-            },
-            {
-              "name": "胡椒 · 游戏 9/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.9",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-09.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-09.json",
-              "count": 50,
-              "file": "hj/games-09.json"
-            },
-            {
-              "name": "胡椒 · 游戏 10/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.10",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-10.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-10.json",
-              "count": 50,
-              "file": "hj/games-10.json"
-            },
-            {
-              "name": "胡椒 · 游戏 11/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.11",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-11.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-11.json",
-              "count": 50,
-              "file": "hj/games-11.json"
-            },
-            {
-              "name": "胡椒 · 游戏 12/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.12",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-12.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-12.json",
-              "count": 50,
-              "file": "hj/games-12.json"
-            },
-            {
-              "name": "胡椒 · 游戏 13/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.13",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-13.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-13.json",
-              "count": 50,
-              "file": "hj/games-13.json"
-            },
-            {
-              "name": "胡椒 · 游戏 14/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.14",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-14.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-14.json",
-              "count": 50,
-              "file": "hj/games-14.json"
-            },
-            {
-              "name": "胡椒 · 游戏 15/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.15",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-15.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-15.json",
-              "count": 50,
-              "file": "hj/games-15.json"
-            },
-            {
-              "name": "胡椒 · 游戏 16/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.16",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-16.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-16.json",
-              "count": 50,
-              "file": "hj/games-16.json"
-            },
-            {
-              "name": "胡椒 · 游戏 17/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.17",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-17.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-17.json",
-              "count": 50,
-              "file": "hj/games-17.json"
-            },
-            {
-              "name": "胡椒 · 游戏 18/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.18",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-18.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-18.json",
-              "count": 50,
-              "file": "hj/games-18.json"
-            },
-            {
-              "name": "胡椒 · 游戏 19/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.19",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-19.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-19.json",
-              "count": 50,
-              "file": "hj/games-19.json"
-            },
-            {
-              "name": "胡椒 · 游戏 20/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.20",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-20.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-20.json",
-              "count": 50,
-              "file": "hj/games-20.json"
-            },
-            {
-              "name": "胡椒 · 游戏 21/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.21",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-21.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-21.json",
-              "count": 50,
-              "file": "hj/games-21.json"
-            },
-            {
-              "name": "胡椒 · 游戏 22/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.22",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-22.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-22.json",
-              "count": 50,
-              "file": "hj/games-22.json"
-            },
-            {
-              "name": "胡椒 · 游戏 23/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.23",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-23.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-23.json",
-              "count": 50,
-              "file": "hj/games-23.json"
-            },
-            {
-              "name": "胡椒 · 游戏 24/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.24",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-24.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-24.json",
-              "count": 50,
-              "file": "hj/games-24.json"
-            },
-            {
-              "name": "胡椒 · 游戏 25/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.25",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-25.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-25.json",
-              "count": 50,
-              "file": "hj/games-25.json"
-            },
-            {
-              "name": "胡椒 · 游戏 26/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.26",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-26.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-26.json",
-              "count": 50,
-              "file": "hj/games-26.json"
-            },
-            {
-              "name": "胡椒 · 游戏 27/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.27",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-27.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-27.json",
-              "count": 50,
-              "file": "hj/games-27.json"
-            },
-            {
-              "name": "胡椒 · 游戏 28/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.28",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-28.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-28.json",
-              "count": 50,
-              "file": "hj/games-28.json"
-            },
-            {
-              "name": "胡椒 · 游戏 29/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.29",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-29.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-29.json",
-              "count": 50,
-              "file": "hj/games-29.json"
-            },
-            {
-              "name": "胡椒 · 游戏 30/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.30",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-30.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-30.json",
-              "count": 50,
-              "file": "hj/games-30.json"
-            },
-            {
-              "name": "胡椒 · 游戏 31/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.31",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-31.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-31.json",
-              "count": 50,
-              "file": "hj/games-31.json"
-            },
-            {
-              "name": "胡椒 · 游戏 32/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.32",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-32.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-32.json",
-              "count": 50,
-              "file": "hj/games-32.json"
-            },
-            {
-              "name": "胡椒 · 游戏 33/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.33",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-33.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-33.json",
-              "count": 50,
-              "file": "hj/games-33.json"
-            },
-            {
-              "name": "胡椒 · 游戏 34/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.34",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-34.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-34.json",
-              "count": 50,
-              "file": "hj/games-34.json"
-            },
-            {
-              "name": "胡椒 · 游戏 35/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.35",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-35.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-35.json",
-              "count": 50,
-              "file": "hj/games-35.json"
-            },
-            {
-              "name": "胡椒 · 游戏 36/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.36",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-36.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-36.json",
-              "count": 50,
-              "file": "hj/games-36.json"
-            },
-            {
-              "name": "胡椒 · 游戏 37/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.37",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-37.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-37.json",
-              "count": 50,
-              "file": "hj/games-37.json"
-            },
-            {
-              "name": "胡椒 · 游戏 38/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.38",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-38.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-38.json",
-              "count": 50,
-              "file": "hj/games-38.json"
-            },
-            {
-              "name": "胡椒 · 游戏 39/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.39",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-39.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-39.json",
-              "count": 50,
-              "file": "hj/games-39.json"
-            },
-            {
-              "name": "胡椒 · 游戏 40/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.40",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-40.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-40.json",
-              "count": 50,
-              "file": "hj/games-40.json"
-            },
-            {
-              "name": "胡椒 · 游戏 41/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.41",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-41.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-41.json",
-              "count": 50,
-              "file": "hj/games-41.json"
-            },
-            {
-              "name": "胡椒 · 游戏 42/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.42",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-42.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-42.json",
-              "count": 50,
-              "file": "hj/games-42.json"
-            },
-            {
-              "name": "胡椒 · 游戏 43/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.43",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-43.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-43.json",
-              "count": 50,
-              "file": "hj/games-43.json"
-            },
-            {
-              "name": "胡椒 · 游戏 44/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.44",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-44.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-44.json",
-              "count": 50,
-              "file": "hj/games-44.json"
-            },
-            {
-              "name": "胡椒 · 游戏 45/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.45",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-45.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-45.json",
-              "count": 50,
-              "file": "hj/games-45.json"
-            },
-            {
-              "name": "胡椒 · 游戏 46/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.46",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-46.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-46.json",
-              "count": 50,
-              "file": "hj/games-46.json"
-            },
-            {
-              "name": "胡椒 · 游戏 47/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.47",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-47.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-47.json",
-              "count": 50,
-              "file": "hj/games-47.json"
-            },
-            {
-              "name": "胡椒 · 游戏 48/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.48",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-48.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-48.json",
-              "count": 50,
-              "file": "hj/games-48.json"
-            },
-            {
-              "name": "胡椒 · 游戏 49/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.49",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-49.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-49.json",
-              "count": 50,
-              "file": "hj/games-49.json"
-            },
-            {
-              "name": "胡椒 · 游戏 50/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.50",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-50.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-50.json",
-              "count": 50,
-              "file": "hj/games-50.json"
-            },
-            {
-              "name": "胡椒 · 游戏 51/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.51",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-51.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-51.json",
-              "count": 50,
-              "file": "hj/games-51.json"
-            },
-            {
-              "name": "胡椒 · 游戏 52/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.52",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-52.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-52.json",
-              "count": 50,
-              "file": "hj/games-52.json"
-            },
-            {
-              "name": "胡椒 · 游戏 53/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.53",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-53.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-53.json",
-              "count": 50,
-              "file": "hj/games-53.json"
-            },
-            {
-              "name": "胡椒 · 游戏 54/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.54",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-54.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-54.json",
-              "count": 50,
-              "file": "hj/games-54.json"
-            },
-            {
-              "name": "胡椒 · 游戏 55/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.55",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-55.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-55.json",
-              "count": 50,
-              "file": "hj/games-55.json"
-            },
-            {
-              "name": "胡椒 · 游戏 56/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.56",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-56.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-56.json",
-              "count": 50,
-              "file": "hj/games-56.json"
-            },
-            {
-              "name": "胡椒 · 游戏 57/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.57",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-57.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-57.json",
-              "count": 50,
-              "file": "hj/games-57.json"
-            },
-            {
-              "name": "胡椒 · 游戏 58/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.58",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-58.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-58.json",
-              "count": 50,
-              "file": "hj/games-58.json"
-            },
-            {
-              "name": "胡椒 · 游戏 59/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.59",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-59.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-59.json",
-              "count": 50,
-              "file": "hj/games-59.json"
-            },
-            {
-              "name": "胡椒 · 游戏 60/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.60",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-60.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-60.json",
-              "count": 50,
-              "file": "hj/games-60.json"
-            },
-            {
-              "name": "胡椒 · 游戏 61/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.61",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-61.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-61.json",
-              "count": 50,
-              "file": "hj/games-61.json"
-            },
-            {
-              "name": "胡椒 · 游戏 62/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.62",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-62.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-62.json",
-              "count": 50,
-              "file": "hj/games-62.json"
-            },
-            {
-              "name": "胡椒 · 游戏 63/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.63",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-63.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-63.json",
-              "count": 50,
-              "file": "hj/games-63.json"
-            },
-            {
-              "name": "胡椒 · 游戏 64/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.64",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-64.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-64.json",
-              "count": 50,
-              "file": "hj/games-64.json"
-            },
-            {
-              "name": "胡椒 · 游戏 65/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.65",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-65.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-65.json",
-              "count": 50,
-              "file": "hj/games-65.json"
-            },
-            {
-              "name": "胡椒 · 游戏 66/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.66",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-66.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-66.json",
-              "count": 50,
-              "file": "hj/games-66.json"
-            },
-            {
-              "name": "胡椒 · 游戏 67/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.67",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-67.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-67.json",
-              "count": 50,
-              "file": "hj/games-67.json"
-            },
-            {
-              "name": "胡椒 · 游戏 68/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.68",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-68.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-68.json",
-              "count": 50,
-              "file": "hj/games-68.json"
-            },
-            {
-              "name": "胡椒 · 游戏 69/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.69",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-69.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-69.json",
-              "count": 50,
-              "file": "hj/games-69.json"
-            },
-            {
-              "name": "胡椒 · 游戏 70/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.70",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-70.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-70.json",
-              "count": 50,
-              "file": "hj/games-70.json"
-            },
-            {
-              "name": "胡椒 · 游戏 71/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.71",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-71.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-71.json",
-              "count": 50,
-              "file": "hj/games-71.json"
-            },
-            {
-              "name": "胡椒 · 游戏 72/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.72",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-72.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-72.json",
-              "count": 50,
-              "file": "hj/games-72.json"
-            },
-            {
-              "name": "胡椒 · 游戏 73/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.73",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-73.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-73.json",
-              "count": 50,
-              "file": "hj/games-73.json"
-            },
-            {
-              "name": "胡椒 · 游戏 74/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.74",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-74.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-74.json",
-              "count": 50,
-              "file": "hj/games-74.json"
-            },
-            {
-              "name": "胡椒 · 游戏 75/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.75",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-75.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-75.json",
-              "count": 50,
-              "file": "hj/games-75.json"
-            },
-            {
-              "name": "胡椒 · 游戏 76/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.76",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-76.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-76.json",
-              "count": 50,
-              "file": "hj/games-76.json"
-            },
-            {
-              "name": "胡椒 · 游戏 77/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.77",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-77.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-77.json",
-              "count": 50,
-              "file": "hj/games-77.json"
-            },
-            {
-              "name": "胡椒 · 游戏 78/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.78",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-78.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-78.json",
-              "count": 50,
-              "file": "hj/games-78.json"
-            },
-            {
-              "name": "胡椒 · 游戏 79/79",
-              "identifier": "com.hujiao.appstore.merged.chunk.games.79",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/games-79.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fgames-79.json",
-              "count": 33,
-              "file": "hj/games-79.json"
             }
           ]
         },
         {
           "category": "utilities",
           "label": "工具",
-          "count": 1709,
+          "count": 1700,
           "chunks": [
             {
-              "name": "胡椒 · 工具 1/35",
+              "name": "胡椒 · 工具 1/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.1",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-01.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-01.json",
@@ -4121,7 +3497,7 @@
               "file": "hj/utilities-01.json"
             },
             {
-              "name": "胡椒 · 工具 2/35",
+              "name": "胡椒 · 工具 2/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.2",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-02.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-02.json",
@@ -4129,7 +3505,7 @@
               "file": "hj/utilities-02.json"
             },
             {
-              "name": "胡椒 · 工具 3/35",
+              "name": "胡椒 · 工具 3/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.3",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-03.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-03.json",
@@ -4137,7 +3513,7 @@
               "file": "hj/utilities-03.json"
             },
             {
-              "name": "胡椒 · 工具 4/35",
+              "name": "胡椒 · 工具 4/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.4",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-04.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-04.json",
@@ -4145,7 +3521,7 @@
               "file": "hj/utilities-04.json"
             },
             {
-              "name": "胡椒 · 工具 5/35",
+              "name": "胡椒 · 工具 5/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.5",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-05.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-05.json",
@@ -4153,7 +3529,7 @@
               "file": "hj/utilities-05.json"
             },
             {
-              "name": "胡椒 · 工具 6/35",
+              "name": "胡椒 · 工具 6/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.6",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-06.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-06.json",
@@ -4161,7 +3537,7 @@
               "file": "hj/utilities-06.json"
             },
             {
-              "name": "胡椒 · 工具 7/35",
+              "name": "胡椒 · 工具 7/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.7",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-07.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-07.json",
@@ -4169,7 +3545,7 @@
               "file": "hj/utilities-07.json"
             },
             {
-              "name": "胡椒 · 工具 8/35",
+              "name": "胡椒 · 工具 8/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.8",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-08.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-08.json",
@@ -4177,7 +3553,7 @@
               "file": "hj/utilities-08.json"
             },
             {
-              "name": "胡椒 · 工具 9/35",
+              "name": "胡椒 · 工具 9/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.9",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-09.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-09.json",
@@ -4185,7 +3561,7 @@
               "file": "hj/utilities-09.json"
             },
             {
-              "name": "胡椒 · 工具 10/35",
+              "name": "胡椒 · 工具 10/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.10",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-10.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-10.json",
@@ -4193,7 +3569,7 @@
               "file": "hj/utilities-10.json"
             },
             {
-              "name": "胡椒 · 工具 11/35",
+              "name": "胡椒 · 工具 11/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.11",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-11.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-11.json",
@@ -4201,7 +3577,7 @@
               "file": "hj/utilities-11.json"
             },
             {
-              "name": "胡椒 · 工具 12/35",
+              "name": "胡椒 · 工具 12/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.12",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-12.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-12.json",
@@ -4209,7 +3585,7 @@
               "file": "hj/utilities-12.json"
             },
             {
-              "name": "胡椒 · 工具 13/35",
+              "name": "胡椒 · 工具 13/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.13",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-13.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-13.json",
@@ -4217,7 +3593,7 @@
               "file": "hj/utilities-13.json"
             },
             {
-              "name": "胡椒 · 工具 14/35",
+              "name": "胡椒 · 工具 14/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.14",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-14.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-14.json",
@@ -4225,7 +3601,7 @@
               "file": "hj/utilities-14.json"
             },
             {
-              "name": "胡椒 · 工具 15/35",
+              "name": "胡椒 · 工具 15/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.15",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-15.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-15.json",
@@ -4233,7 +3609,7 @@
               "file": "hj/utilities-15.json"
             },
             {
-              "name": "胡椒 · 工具 16/35",
+              "name": "胡椒 · 工具 16/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.16",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-16.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-16.json",
@@ -4241,7 +3617,7 @@
               "file": "hj/utilities-16.json"
             },
             {
-              "name": "胡椒 · 工具 17/35",
+              "name": "胡椒 · 工具 17/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.17",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-17.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-17.json",
@@ -4249,7 +3625,7 @@
               "file": "hj/utilities-17.json"
             },
             {
-              "name": "胡椒 · 工具 18/35",
+              "name": "胡椒 · 工具 18/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.18",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-18.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-18.json",
@@ -4257,7 +3633,7 @@
               "file": "hj/utilities-18.json"
             },
             {
-              "name": "胡椒 · 工具 19/35",
+              "name": "胡椒 · 工具 19/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.19",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-19.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-19.json",
@@ -4265,7 +3641,7 @@
               "file": "hj/utilities-19.json"
             },
             {
-              "name": "胡椒 · 工具 20/35",
+              "name": "胡椒 · 工具 20/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.20",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-20.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-20.json",
@@ -4273,7 +3649,7 @@
               "file": "hj/utilities-20.json"
             },
             {
-              "name": "胡椒 · 工具 21/35",
+              "name": "胡椒 · 工具 21/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.21",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-21.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-21.json",
@@ -4281,7 +3657,7 @@
               "file": "hj/utilities-21.json"
             },
             {
-              "name": "胡椒 · 工具 22/35",
+              "name": "胡椒 · 工具 22/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.22",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-22.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-22.json",
@@ -4289,7 +3665,7 @@
               "file": "hj/utilities-22.json"
             },
             {
-              "name": "胡椒 · 工具 23/35",
+              "name": "胡椒 · 工具 23/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.23",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-23.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-23.json",
@@ -4297,7 +3673,7 @@
               "file": "hj/utilities-23.json"
             },
             {
-              "name": "胡椒 · 工具 24/35",
+              "name": "胡椒 · 工具 24/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.24",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-24.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-24.json",
@@ -4305,7 +3681,7 @@
               "file": "hj/utilities-24.json"
             },
             {
-              "name": "胡椒 · 工具 25/35",
+              "name": "胡椒 · 工具 25/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.25",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-25.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-25.json",
@@ -4313,7 +3689,7 @@
               "file": "hj/utilities-25.json"
             },
             {
-              "name": "胡椒 · 工具 26/35",
+              "name": "胡椒 · 工具 26/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.26",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-26.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-26.json",
@@ -4321,7 +3697,7 @@
               "file": "hj/utilities-26.json"
             },
             {
-              "name": "胡椒 · 工具 27/35",
+              "name": "胡椒 · 工具 27/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.27",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-27.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-27.json",
@@ -4329,7 +3705,7 @@
               "file": "hj/utilities-27.json"
             },
             {
-              "name": "胡椒 · 工具 28/35",
+              "name": "胡椒 · 工具 28/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.28",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-28.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-28.json",
@@ -4337,7 +3713,7 @@
               "file": "hj/utilities-28.json"
             },
             {
-              "name": "胡椒 · 工具 29/35",
+              "name": "胡椒 · 工具 29/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.29",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-29.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-29.json",
@@ -4345,7 +3721,7 @@
               "file": "hj/utilities-29.json"
             },
             {
-              "name": "胡椒 · 工具 30/35",
+              "name": "胡椒 · 工具 30/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.30",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-30.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-30.json",
@@ -4353,7 +3729,7 @@
               "file": "hj/utilities-30.json"
             },
             {
-              "name": "胡椒 · 工具 31/35",
+              "name": "胡椒 · 工具 31/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.31",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-31.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-31.json",
@@ -4361,7 +3737,7 @@
               "file": "hj/utilities-31.json"
             },
             {
-              "name": "胡椒 · 工具 32/35",
+              "name": "胡椒 · 工具 32/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.32",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-32.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-32.json",
@@ -4369,7 +3745,7 @@
               "file": "hj/utilities-32.json"
             },
             {
-              "name": "胡椒 · 工具 33/35",
+              "name": "胡椒 · 工具 33/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.33",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-33.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-33.json",
@@ -4377,20 +3753,12 @@
               "file": "hj/utilities-33.json"
             },
             {
-              "name": "胡椒 · 工具 34/35",
+              "name": "胡椒 · 工具 34/34",
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.34",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-34.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-34.json",
               "count": 50,
               "file": "hj/utilities-34.json"
-            },
-            {
-              "name": "胡椒 · 工具 35/35",
-              "identifier": "com.hujiao.appstore.merged.chunk.utilities.35",
-              "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-35.json",
-              "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-35.json",
-              "count": 9,
-              "file": "hj/utilities-35.json"
             }
           ]
         }
