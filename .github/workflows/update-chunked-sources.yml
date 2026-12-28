@@ -69,7 +69,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --soft origin/main
-            git add chunks rjy/source.json xbs/source.json xbs/locked-apps.json
+            git add chunks rjy/source.json xbs/source.json xbs/apps.json xbs/locked-apps.json
             if git diff --cached --quiet; then
               echo "No changes to commit."
               exit 0

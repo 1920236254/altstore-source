@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 把寻宝兽软件源 (https://top.xunbaoshou.com/appstore) 的 ESign/轻松签 repo JSON
-转换成 LiveContainer / AltStore-v2 兼容的源 JSON, 输出到 xbs/source.json。
+转换成标准 AltStore-v2 apps.json 源格式 (与 UTM / BariStore / SideStore Team Picks
+等客户端内置源同款), 输出 xbs/apps.json, 同内容别名 xbs/source.json 兼容旧链接。
 
 数据来源与解锁原理
 ------------------
@@ -22,6 +23,7 @@
   ALIST_BASE      AList 地址（默认 https://top.xbsrjfx.com）
   XBS_OUT         输出目录（默认 xbs）
 """
+import datetime
 import difflib
 import hashlib
 import json
@@ -196,7 +198,7 @@ def slug(text):
 
 def first_line(text, limit=90):
     for line in (text or "").splitlines():
-        line = line.strip("•❶❷❸❹❺❻❽❾ ")
+        line = line.strip("•·-–—* ❶❷❸❹❺❻❽❾ ")
         if line:
             return line[:limit]
     return ""
@@ -214,6 +216,25 @@ def fixed_icon(url):
     if url.startswith("http://top.xunbaoshou.com"):
         return "https://" + url[len("http://"):]
     return url
+
+
+def to_utc_z(value):
+    """把源站日期 (2026-12-25T21:57:44+08:00) 规范成 AltStore 源通用的 UTC Z 格式。"""
+    s = str(value or "").strip().replace(" ", "T")
+    if not s:
+        return "1970-01-01T00:00:00Z"
+    dt = None
+    for cand in (s, s.replace("Z", "+00:00")):
+        try:
+            dt = datetime.datetime.fromisoformat(cand)
+            break
+        except ValueError:
+            continue
+    if dt is None:
+        return "1970-01-01T00:00:00Z"
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=datetime.timezone(datetime.timedelta(hours=8)))
+    return dt.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def main():
@@ -273,7 +294,7 @@ def main():
         tint = a.get("tintColor") or ""
         tint = ("#" + tint) if re.fullmatch(r"[0-9a-fA-F]{6}", tint) else "#007AFF"
         version = str(a.get("version") or "1.0")
-        date = a.get("versionDate") or "1970-01-01T00:00:00Z"
+        date = to_utc_z(a.get("versionDate"))
 
         apps.append({
             "name": a["name"],
@@ -284,7 +305,7 @@ def main():
             "iconURL": fixed_icon(a.get("iconURL") or ""),
             "tintColor": tint,
             "category": CATEGORY.get(str(a.get("type")), "utilities"),
-            "screenshots": [],
+            "screenshotURLs": [],
             "versions": [{
                 "version": version,
                 "date": date,
@@ -292,6 +313,7 @@ def main():
                 "downloadURL": url,
                 "size": size_src,
             }],
+            # 以下为旧版客户端(AltStore 1.x / 轻签 / LC 旧版 Store)兼容的平铺字段
             "version": version,
             "versionDate": date,
             "versionDescription": desc,
@@ -320,9 +342,13 @@ def main():
     }
 
     os.makedirs(OUT_DIR, exist_ok=True)
-    out = os.path.join(OUT_DIR, "source.json")
+    out = os.path.join(OUT_DIR, "apps.json")  # 与截图"添加源"示例 https://example.com/apps.json 同款命名
+    blob = json.dumps(source, ensure_ascii=False, separators=(",", ":"))
     with open(out, "w", encoding="utf-8") as f:
-        json.dump(source, f, ensure_ascii=False, separators=(",", ":"))
+        f.write(blob)
+    # 同内容别名: 旧链接 xbs/source.json 继续可用
+    with open(os.path.join(OUT_DIR, "source.json"), "w", encoding="utf-8") as f:
+        f.write(blob)
 
     with open(os.path.join(OUT_DIR, "locked-apps.json"), "w", encoding="utf-8") as f:
         json.dump(excluded, f, ensure_ascii=False, indent=2)
