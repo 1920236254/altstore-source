@@ -12,6 +12,7 @@ on:
       - scripts/build_rjy_source.py
       - scripts/build_xunbaoshou_source.py
       - scripts/build_hujiao_source.py
+      - scripts/build_hujiao_native.py
       - .github/workflows/update-chunked-sources.yml
 
 permissions:
@@ -54,6 +55,11 @@ jobs:
           HJ_GAME_SITE: "https://game.hujiao.xyz/appstore?udid=A7F3C91E5B2D48A6C0E1F2D3C4B5A69788796A5B"
         run: python scripts/build_hujiao_source.py
 
+      - name: Build hujiao native appstore format
+        env:
+          HJ_OUT: hj
+        run: python scripts/build_hujiao_native.py
+
       - name: Ensure APP_HORDE compact source exists
         run: |
           if [ ! -s app-horde/source-compact.json ]; then
@@ -78,7 +84,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --soft origin/main
-            git add chunks rjy/source.json xbs/source.json xbs/apps.json xbs/locked-apps.json hj/source.json hj/apps.json hj/locked-apps.json hj/url-cache.json
+            git add chunks rjy/source.json xbs/source.json xbs/apps.json xbs/locked-apps.json hj/source.json hj/apps.json hj/locked-apps.json hj/url-cache.json hj/appstore.json hj/appstore.enc.json
             if git diff --cached --quiet; then
               echo "No changes to commit."
               exit 0
