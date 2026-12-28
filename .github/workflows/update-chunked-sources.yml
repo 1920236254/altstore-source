@@ -1,9 +1,9 @@
 name: Update Chunked Sources
 
 on:
-  # 每周二 13:12 UTC（21:12 北京时间）重建，晚于 APP_HORDE 周一的刷新
+  # 每 3 天 13:12 UTC（21:12 北京时间）自动重建：每月 1/4/7/…/31 号各跑一次（日字段步长 3）
   schedule:
-    - cron: "12 13 * * 2"
+    - cron: "12 13 */3 * *"
   workflow_dispatch:
   push:
     branches: [main, master]

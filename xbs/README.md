@@ -1,6 +1,6 @@
 # 寻宝兽软件源 · AltStore-v2 / LiveContainer 标准源（解锁版）
 
-由 `scripts/build_xunbaoshou_source.py` 自动生成（`update-chunked-sources.yml` 每周二重建，改动脚本也会触发）。
+由 `scripts/build_xunbaoshou_source.py` 自动生成（`update-chunked-sources.yml` 每 3 天自动重建：`cron: "12 13 */3 * *"`，即每月 1/4/7/…/31 号 21:12 北京时间；改动脚本也会触发）。
 输出格式为客户端「源」页通用的 **AltStore v2 `apps.json` 格式**（与 UTM Repository、BariStore、SideStore Team Picks 等内置源同款结构）：
 
 - 顶层：`name / identifier / subtitle / description / iconURL / website / tintColor / featuredApps / apps / news`
