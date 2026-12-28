@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T04:54:48+00:00",
+  "generatedAt": "2026-12-28T05:55:17+00:00",
   "chunkSize": 50,
-  "totalApps": 25754,
+  "totalApps": 25737,
   "totalChunks": 527,
   "sources": [
     {
@@ -3418,13 +3418,13 @@
       "key": "hj",
       "label": "胡椒 iOS 软件源（工具 + 游戏整合）",
       "iconURL": "https://app.hujiao.xyz/uploads/20250215/7a4ef3c1315731bdf71e73eea24ecb55.png",
-      "totalApps": 5860,
+      "totalApps": 5843,
       "totalChunks": 119,
       "categories": [
         {
           "category": "entertainment",
           "label": "娱乐",
-          "count": 202,
+          "count": 201,
           "chunks": [
             {
               "name": "胡椒 · 娱乐 1/5",
@@ -3463,7 +3463,7 @@
               "identifier": "com.hujiao.appstore.merged.chunk.entertainment.5",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/entertainment-05.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Fentertainment-05.json",
-              "count": 2,
+              "count": 1,
               "file": "hj/entertainment-05.json"
             }
           ]
@@ -4110,7 +4110,7 @@
         {
           "category": "utilities",
           "label": "工具",
-          "count": 1725,
+          "count": 1709,
           "chunks": [
             {
               "name": "胡椒 · 工具 1/35",
@@ -4389,7 +4389,7 @@
               "identifier": "com.hujiao.appstore.merged.chunk.utilities.35",
               "url": "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/chunks/hj/utilities-35.json",
               "deepLink": "livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fchunks%2Fhj%2Futilities-35.json",
-              "count": 25,
+              "count": 9,
               "file": "hj/utilities-35.json"
             }
           ]
