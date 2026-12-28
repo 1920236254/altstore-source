@@ -13,6 +13,7 @@ on:
       - scripts/build_xunbaoshou_source.py
       - scripts/build_hujiao_source.py
       - scripts/build_hujiao_native.py
+      - scripts/postprocess_livecontainer.py
       - .github/workflows/update-chunked-sources.yml
 
 permissions:
@@ -60,6 +61,14 @@ jobs:
           HJ_OUT: hj
         run: python scripts/build_hujiao_native.py
 
+      # LiveContainer「选项 → 源 → 添加源」的 Swift 解码器遇到空串 downloadURL 会整源解码失败：
+      # 这一步把全量 apps.json 另存为 hj/all-apps.json，并把 hj/apps.json / hj/source.json
+      # 重写为只含有效 IPA 直链条目的严格 AltStore-v2 源。
+      - name: Postprocess hujiao source for LiveContainer strict decoding
+        env:
+          HJ_OUT: hj
+        run: python scripts/postprocess_livecontainer.py
+
       - name: Ensure APP_HORDE compact source exists
         run: |
           if [ ! -s app-horde/source-compact.json ]; then
@@ -84,7 +93,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --soft origin/main
-            git add chunks rjy/source.json xbs/source.json xbs/apps.json xbs/locked-apps.json hj/source.json hj/apps.json hj/locked-apps.json hj/url-cache.json hj/appstore.json hj/appstore.enc.json
+            git add chunks rjy/source.json xbs/source.json xbs/apps.json xbs/locked-apps.json hj/source.json hj/apps.json hj/all-apps.json hj/locked-apps.json hj/url-cache.json hj/appstore.json hj/appstore.enc.json
             if git diff --cached --quiet; then
               echo "No changes to commit."
               exit 0
