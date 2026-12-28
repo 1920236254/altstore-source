@@ -11,6 +11,7 @@ on:
       - scripts/split_sources.py
       - scripts/build_rjy_source.py
       - scripts/build_xunbaoshou_source.py
+      - scripts/build_hujiao_source.py
       - .github/workflows/update-chunked-sources.yml
 
 permissions:
@@ -46,6 +47,11 @@ jobs:
           XBS_OUT: xbs
         run: python scripts/build_xunbaoshou_source.py
 
+      - name: Build hujiao merged source
+        env:
+          HJ_OUT: hj
+        run: python scripts/build_hujiao_source.py
+
       - name: Ensure APP_HORDE compact source exists
         run: |
           if [ ! -s app-horde/source-compact.json ]; then
@@ -58,6 +64,7 @@ jobs:
           RJY_SOURCE: rjy/source.json
           HORDE_SOURCE: app-horde/source-compact.json
           XBS_SOURCE: xbs/source.json
+          HJ_SOURCE: hj/source.json
           OUT_DIR: chunks
         run: python scripts/split_sources.py
 
@@ -69,7 +76,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --soft origin/main
-            git add chunks rjy/source.json xbs/source.json xbs/apps.json xbs/locked-apps.json
+            git add chunks rjy/source.json xbs/source.json xbs/apps.json xbs/locked-apps.json hj/source.json hj/apps.json hj/locked-apps.json
             if git diff --cached --quiet; then
               echo "No changes to commit."
               exit 0
