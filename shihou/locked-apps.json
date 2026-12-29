@@ -96,6 +96,12 @@
   "reason": "no-candidate"
  },
  {
+  "name": "kiokuyomi",
+  "version": "3.0.1",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
   "name": "appicondance-arm64e",
   "version": "0.1.2",
   "type": 1,
@@ -122,18 +128,6 @@
  {
   "name": "Antigravity 汉化版",
   "version": "1.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Bluebox",
-  "version": "1.4.2",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Bookself",
-  "version": "1.2.1",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -168,12 +162,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "IPA Icons",
-  "version": "1.0.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "JM Reader",
   "version": "2.43",
   "type": 0,
@@ -192,12 +180,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Lyric Float",
-  "version": "2.0.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "MOM",
   "version": "0.12.2",
   "type": 0,
@@ -206,12 +188,6 @@
  {
   "name": "MyVPN",
   "version": "1.0.49",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "NeonPlayer",
-  "version": "2.1.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -230,18 +206,6 @@
  {
   "name": "Clash回环版",
   "version": "1.0.22",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "eLoader",
-  "version": "0.2.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Ferro",
-  "version": "1.0.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -266,12 +230,6 @@
  {
   "name": "OSM",
   "version": "0.3.5",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "ReelMix",
-  "version": "1.0.8",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -348,12 +306,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "n2n LAN",
-  "version": "1.1.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "Skerry",
   "version": "0.1.1",
   "type": 0,
@@ -366,20 +318,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Sonalis",
-  "version": "0.1.14",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "Sonora",
   "version": "3.1.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Spanani Store",
-  "version": "0.15.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -402,26 +342,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "SteveCFDNS",
-  "version": "1.2.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "StreamLink",
   "version": "20.83.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "T3 Code Nitro",
-  "version": "1.0.23414",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "TailRemote",
-  "version": "1.1.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -432,32 +354,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "TreeNB 树应用",
-  "version": "1.4.9",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "TumoCompanion",
   "version": "1.13.4",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "TVS",
-  "version": "1.3.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Uaena Music",
-  "version": "0.6.27",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "VelaIPA",
-  "version": "0.1.19",
   "type": 0,
   "reason": "no-candidate"
  }
