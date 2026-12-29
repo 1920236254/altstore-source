@@ -1,2711 +1,464 @@
 [
  {
-  "name": "HDmanager",
-  "type": 0,
-  "latestVersion": "0.7.3",
-  "versions": [
-   "0.7.3",
-   "0.7.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "WQ Files",
-  "type": 0,
-  "latestVersion": "0.9.94",
-  "versions": [
-   "0.9.94",
-   "0.9.91"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "WCLab",
-  "type": 0,
-  "latestVersion": "2.0.5",
-  "versions": [
-   "2.0.5"
-  ],
-  "reason": "locked"
- },
- {
   "name": "WCLiquidGlass.dylib",
+  "version": "3.3",
   "type": 1,
-  "latestVersion": "3.3",
-  "versions": [
-   "3.3"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "WeChatiPad登陆.dylib",
+  "version": "1.0",
   "type": 1,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Mac小助手",
+  "version": "1.1.0",
   "type": 1,
-  "latestVersion": "1.1.0",
-  "versions": [
-   "1.1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Koloro",
-  "type": 0,
-  "latestVersion": "4.6.1",
-  "versions": [
-   "4.6.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "LCSign",
-  "type": 0,
-  "latestVersion": "1.6-4",
-  "versions": [
-   "1.6-4"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "快手插件",
+  "version": "1226",
   "type": 1,
-  "latestVersion": "1226",
-  "versions": [
-   "1226"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "黄白助手",
+  "version": "2.2-2",
   "type": 1,
-  "latestVersion": "2.2-2",
-  "versions": [
-   "2.2-2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Shu",
-  "type": 0,
-  "latestVersion": "1.2.4",
-  "versions": [
-   "1.2.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Shadowrocket",
-  "type": 0,
-  "latestVersion": "2.2.93",
-  "versions": [
-   "2.2.93"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "TKFullscreen",
+  "version": "1.0",
   "type": 1,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Loon",
-  "type": 1,
-  "latestVersion": "3.5.5",
-  "versions": [
-   "3.5.5"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "DyKit",
+  "version": "0.2.0",
   "type": 1,
-  "latestVersion": "0.2.0",
-  "versions": [
-   "0.2.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "锤子计算器",
-  "type": 0,
-  "latestVersion": "0.1.0",
-  "versions": [
-   "0.1.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "抖音侧边底栏",
+  "version": "beta1.0.12",
   "type": 1,
-  "latestVersion": "beta1.0.12",
-  "versions": [
-   "beta1.0.12"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Loon巨魔版",
-  "type": 1,
-  "latestVersion": "3.5.5",
-  "versions": [
-   "3.5.5"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "小红书插件合集",
+  "version": "1226",
   "type": 1,
-  "latestVersion": "1226",
-  "versions": [
-   "1226"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Filza",
-  "type": 0,
-  "latestVersion": "5.0.1",
-  "versions": [
-   "5.0.1"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "AntForest",
+  "version": "3.3.3",
   "type": 1,
-  "latestVersion": "3.3.3",
-  "versions": [
-   "3.3.3"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "小红书红薯液态",
+  "version": "9.61",
   "type": 0,
-  "latestVersion": "9.61",
-  "versions": [
-   "9.61"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Uplens",
-  "type": 0,
-  "latestVersion": "4.5.2",
-  "versions": [
-   "4.5.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "小红书",
-  "type": 0,
-  "latestVersion": "9.61",
-  "versions": [
-   "9.61"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "快手",
-  "type": 0,
-  "latestVersion": "14.11.40",
-  "versions": [
-   "14.11.40"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "红果短剧",
-  "type": 0,
-  "latestVersion": "7.5.1",
-  "versions": [
-   "7.5.1"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "快手赛博版",
+  "version": "14.11.40",
   "type": 0,
-  "latestVersion": "14.11.40",
-  "versions": [
-   "14.11.40"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "玻璃助手",
-  "type": 0,
-  "latestVersion": "1.6.9",
-  "versions": [
-   "1.6.9"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Wallcraft",
-  "type": 0,
-  "latestVersion": "3.45",
-  "versions": [
-   "3.45"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Debs",
-  "type": 0,
-  "latestVersion": "9.0",
-  "versions": [
-   "9.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "appicondance",
+  "version": "0.1.2",
   "type": 1,
-  "latestVersion": "0.1.2",
-  "versions": [
-   "0.1.2"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "iosdump",
+  "version": "1.0",
   "type": 1,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "UU远程",
-  "type": 0,
-  "latestVersion": "4.52.0",
-  "versions": [
-   "4.52.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "SenPlayer",
-  "type": 0,
-  "latestVersion": "6.4.99",
-  "versions": [
-   "6.4.99"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "抖音插件合集",
+  "version": "1223",
   "type": 1,
-  "latestVersion": "1223",
-  "versions": [
-   "1223"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Lifestack",
+  "version": "3.1.8",
   "type": 0,
-  "latestVersion": "3.1.8",
-  "versions": [
-   "3.1.8"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "元书输入法",
-  "type": 0,
-  "latestVersion": "2.4.3",
-  "versions": [
-   "2.4.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Infuse",
-  "type": 0,
-  "latestVersion": "8.5.12",
-  "versions": [
-   "8.5.12"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "iScreen",
-  "type": 0,
-  "latestVersion": "5.1.49",
-  "versions": [
-   "5.1.49"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Varlens",
-  "type": 0,
-  "latestVersion": "8.6.1",
-  "versions": [
-   "8.6.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Cookie",
-  "type": 0,
-  "latestVersion": "2.30.1",
-  "versions": [
-   "2.30.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "kiokuyomi",
-  "type": 0,
-  "latestVersion": "3.0.1",
-  "versions": [
-   "3.0.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "彩云天气Pro",
-  "type": 0,
-  "latestVersion": "7.65.0",
-  "versions": [
-   "7.65.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "PeakVisor",
-  "type": 0,
-  "latestVersion": "5.133",
-  "versions": [
-   "5.133"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "appicondance-arm64e",
+  "version": "0.1.2",
   "type": 1,
-  "latestVersion": "0.1.2",
-  "versions": [
-   "0.1.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Minis",
-  "type": 0,
-  "latestVersion": "1.16",
-  "versions": [
-   "1.16"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "番茄小说",
-  "type": 0,
-  "latestVersion": "7.5.1",
-  "versions": [
-   "7.5.1"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "ChatGPTEncoreFix-roothide",
+  "version": "1.0.0",
   "type": 1,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "ChatGPTEncoreFix-rootless",
+  "version": "1.0.0",
   "type": 1,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "小明计算器",
-  "type": 0,
-  "latestVersion": "4.0",
-  "versions": [
-   "4.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Doka相机",
-  "type": 0,
-  "latestVersion": "2.2.37",
-  "versions": [
-   "2.2.37"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "3106",
-  "type": 0,
-  "latestVersion": "3.2.13",
-  "versions": [
-   "3.2.13"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "3uFPSync-iOS",
-  "type": 0,
-  "latestVersion": "1.0.6",
-  "versions": [
-   "1.0.6"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Account Atlas",
-  "type": 0,
-  "latestVersion": "3.0.1",
-  "versions": [
-   "3.0.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AerioTV",
-  "type": 0,
-  "latestVersion": "1.8.45",
-  "versions": [
-   "1.8.45"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AetherPS4",
-  "type": 0,
-  "latestVersion": "1.2",
-  "versions": [
-   "1.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Aidoku",
-  "type": 0,
-  "latestVersion": "0.9.1",
-  "versions": [
-   "0.9.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AirBeep",
-  "type": 0,
-  "latestVersion": "3.0.8",
-  "versions": [
-   "3.0.8"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AirCard-iOS",
-  "type": 0,
-  "latestVersion": "1.3.2",
-  "versions": [
-   "1.3.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Aloha",
-  "type": 0,
-  "latestVersion": "1.26.1222",
-  "versions": [
-   "1.26.1222"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "AltBridge",
+  "version": "2.13.4",
   "type": 0,
-  "latestVersion": "2.13.4",
-  "versions": [
-   "2.13.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AltLoad",
-  "type": 0,
-  "latestVersion": "3.2.0",
-  "versions": [
-   "3.2.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AniBaka",
-  "type": 0,
-  "latestVersion": "5.3.1",
-  "versions": [
-   "5.3.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AniBee",
-  "type": 0,
-  "latestVersion": "2.5.0",
-  "versions": [
-   "2.5.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AniCh",
-  "type": 0,
-  "latestVersion": "1.5.32",
-  "versions": [
-   "1.5.32"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AnimeFlow",
-  "type": 0,
-  "latestVersion": "2.8.1",
-  "versions": [
-   "2.8.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Animeko",
-  "type": 0,
-  "latestVersion": "6.5.0",
-  "versions": [
-   "6.5.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Antigravity 汉化版",
+  "version": "1.1",
   "type": 0,
-  "latestVersion": "1.1",
-  "versions": [
-   "1.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Antunes",
-  "type": 0,
-  "latestVersion": "5.3",
-  "versions": [
-   "5.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Aperature",
-  "type": 0,
-  "latestVersion": "1.0.128",
-  "versions": [
-   "1.0.128"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "ApexDrama",
-  "type": 0,
-  "latestVersion": "1.10.3",
-  "versions": [
-   "1.10.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "APP",
-  "type": 0,
-  "latestVersion": "3.3.4",
-  "versions": [
-   "3.3.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Appwright",
-  "type": 0,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "ARMSX2",
-  "type": 0,
-  "latestVersion": "2.7.0-nightly.20261220.1041",
-  "versions": [
-   "2.7.0-nightly.20261220.1041"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "ARMSX3",
-  "type": 0,
-  "latestVersion": "0.0.5",
-  "versions": [
-   "0.0.5"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Asspp",
-  "type": 0,
-  "latestVersion": "4.2.2",
-  "versions": [
-   "4.2.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Atelier",
-  "type": 0,
-  "latestVersion": "0.8.1",
-  "versions": [
-   "0.8.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Audion",
-  "type": 0,
-  "latestVersion": "1.6.5",
-  "versions": [
-   "1.6.5"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AutoSign Store",
-  "type": 0,
-  "latestVersion": "1.6.0",
-  "versions": [
-   "1.6.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "AvPlay",
-  "type": 0,
-  "latestVersion": "2.3.4",
-  "versions": [
-   "2.3.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Bangumi",
-  "type": 0,
-  "latestVersion": "8.42.4",
-  "versions": [
-   "8.42.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "BattLab",
-  "type": 0,
-  "latestVersion": "0.1.2",
-  "versions": [
-   "0.1.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "BiliFast",
-  "type": 0,
-  "latestVersion": "1.6.2",
-  "versions": [
-   "1.6.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "BiliPlus",
-  "type": 0,
-  "latestVersion": "0.3.7",
-  "versions": [
-   "0.3.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "BiliSail",
-  "type": 0,
-  "latestVersion": "1.3.4",
-  "versions": [
-   "1.3.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "BatSign",
-  "type": 0,
-  "latestVersion": "0.0.7",
-  "versions": [
-   "0.0.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Beans Music",
-  "type": 0,
-  "latestVersion": "1.6.6",
-  "versions": [
-   "1.6.6"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "BitChord",
-  "type": 0,
-  "latestVersion": "1.3",
-  "versions": [
-   "1.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Blazify",
-  "type": 0,
-  "latestVersion": "0.6.0",
-  "versions": [
-   "0.6.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Bluebox",
+  "version": "1.4.2",
   "type": 0,
-  "latestVersion": "1.4.2",
-  "versions": [
-   "1.4.2"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Bookself",
+  "version": "1.2.1",
   "type": 0,
-  "latestVersion": "1.2.1",
-  "versions": [
-   "1.2.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Breeze",
-  "type": 0,
-  "latestVersion": "3.1.5",
-  "versions": [
-   "3.1.5"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "BuildBox",
-  "type": 0,
-  "latestVersion": "2.2.0",
-  "versions": [
-   "2.2.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "CarCanvas",
-  "type": 0,
-  "latestVersion": "3.0.4",
-  "versions": [
-   "3.0.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "CarWithin",
-  "type": 0,
-  "latestVersion": "1.3.0",
-  "versions": [
-   "1.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "CatLoc",
-  "type": 0,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "CF优选",
+  "version": "1.3.0",
   "type": 0,
-  "latestVersion": "1.3.0",
-  "versions": [
-   "1.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Chirp",
-  "type": 0,
-  "latestVersion": "2026.12.6",
-  "versions": [
-   "2026.12.6"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Chogumi",
-  "type": 0,
-  "latestVersion": "0.3.0",
-  "versions": [
-   "0.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "cilicili",
-  "type": 0,
-  "latestVersion": "2.3.1",
-  "versions": [
-   "2.3.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Cloudn",
-  "type": 0,
-  "latestVersion": "1.4.2",
-  "versions": [
-   "1.4.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Coda",
-  "type": 0,
-  "latestVersion": "0.1.7",
-  "versions": [
-   "0.1.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Code2Video",
-  "type": 0,
-  "latestVersion": "0.1.8",
-  "versions": [
-   "0.1.8"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "CoolapkDesktop",
-  "type": 0,
-  "latestVersion": "1.51.3",
-  "versions": [
-   "1.51.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Coop",
-  "type": 0,
-  "latestVersion": "1.3.0",
-  "versions": [
-   "1.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Crest",
-  "type": 0,
-  "latestVersion": "1.2.1",
-  "versions": [
-   "1.2.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "CrossDesk Mobile",
-  "type": 0,
-  "latestVersion": "1.7.13",
-  "versions": [
-   "1.7.13"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "CupO-X",
-  "type": 0,
-  "latestVersion": "1.0.35",
-  "versions": [
-   "1.0.35"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "CyIME",
-  "type": 0,
-  "latestVersion": "0.1.0",
-  "versions": [
-   "0.1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "DarkSpeed",
-  "type": 0,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "DefaultNotes",
-  "type": 0,
-  "latestVersion": "1.9.0",
-  "versions": [
-   "1.9.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "DF Download Manager",
+  "version": "0.4.0",
   "type": 0,
-  "latestVersion": "0.4.0",
-  "versions": [
-   "0.4.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "DLiPA",
-  "type": 0,
-  "latestVersion": "1.4",
-  "versions": [
-   "1.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Doer",
-  "type": 0,
-  "latestVersion": "1.8.8.1",
-  "versions": [
-   "1.8.8.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "DouDuo",
-  "type": 0,
-  "latestVersion": "3.3.0",
-  "versions": [
-   "3.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Dragonfly 蜻蜓",
-  "type": 0,
-  "latestVersion": "26.12.25",
-  "versions": [
-   "26.12.25"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Dramora 果幕",
-  "type": 0,
-  "latestVersion": "1.4.40",
-  "versions": [
-   "1.4.40"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "DSMgr",
-  "type": 0,
-  "latestVersion": "1.8.10",
-  "versions": [
-   "1.8.10"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Dylix",
-  "type": 0,
-  "latestVersion": "1.1.4",
-  "versions": [
-   "1.1.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Eagle",
-  "type": 0,
-  "latestVersion": "1.0.7",
-  "versions": [
-   "1.0.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "EasyTier",
-  "type": 0,
-  "latestVersion": "15.5",
-  "versions": [
-   "15.5"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "EchoKeep",
-  "type": 0,
-  "latestVersion": "1.1.1",
-  "versions": [
-   "1.1.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "EhPanda",
-  "type": 0,
-  "latestVersion": "3.1.0",
-  "versions": [
-   "3.1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "EirenYu",
-  "type": 0,
-  "latestVersion": "2.0.0",
-  "versions": [
-   "2.0.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Elixor",
-  "type": 0,
-  "latestVersion": "1.1",
-  "versions": [
-   "1.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Enji",
-  "type": 0,
-  "latestVersion": "0.7.7",
-  "versions": [
-   "0.7.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "ePhone",
-  "type": 0,
-  "latestVersion": "2.2.6",
-  "versions": [
-   "2.2.6"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Eroko",
+  "version": "0.10.7",
   "type": 0,
-  "latestVersion": "0.10.7",
-  "versions": [
-   "0.10.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "EscapeOS",
-  "type": 0,
-  "latestVersion": "0.3.2",
-  "versions": [
-   "0.3.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "EvictLib",
-  "type": 0,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Facet",
-  "type": 0,
-  "latestVersion": "0.2.6",
-  "versions": [
-   "0.2.6"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Feather",
-  "type": 0,
-  "latestVersion": "2.10.1",
-  "versions": [
-   "2.10.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "FlyEQ",
-  "type": 0,
-  "latestVersion": "0.9.21",
-  "versions": [
-   "0.9.21"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "FrankenMix 缝合怪",
-  "type": 0,
-  "latestVersion": "1.0.7",
-  "versions": [
-   "1.0.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "FullGram",
-  "type": 0,
-  "latestVersion": "13.3",
-  "versions": [
-   "13.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "GDecrypted",
-  "type": 0,
-  "latestVersion": "1.2.0",
-  "versions": [
-   "1.2.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "GestaltEdit",
-  "type": 0,
-  "latestVersion": "3.0.4",
-  "versions": [
-   "3.0.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "GestaltX",
-  "type": 0,
-  "latestVersion": "1.2.4",
-  "versions": [
-   "1.2.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Ghost Remote",
-  "type": 0,
-  "latestVersion": "1.7.5",
-  "versions": [
-   "1.7.5"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "GitHub 商店",
-  "type": 0,
-  "latestVersion": "1.1.1",
-  "versions": [
-   "1.1.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "GitStore",
-  "type": 0,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "GlassData",
-  "type": 0,
-  "latestVersion": "2.0.1",
-  "versions": [
-   "2.0.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "GlobalRefresh",
-  "type": 0,
-  "latestVersion": "1.1.2",
-  "versions": [
-   "1.1.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "GuoDuo",
-  "type": 0,
-  "latestVersion": "2.3",
-  "versions": [
-   "2.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Hackers",
-  "type": 0,
-  "latestVersion": "5.7.0",
-  "versions": [
-   "5.7.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Harbor",
+  "version": "1.7.0",
   "type": 0,
-  "latestVersion": "1.7.0",
-  "versions": [
-   "1.7.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Hassle Kam CN",
-  "type": 0,
-  "latestVersion": "1.1.7",
-  "versions": [
-   "1.1.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Henge",
-  "type": 0,
-  "latestVersion": "0.3",
-  "versions": [
-   "0.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "HGhub",
-  "type": 0,
-  "latestVersion": "1.3.1",
-  "versions": [
-   "1.3.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "HGhubX",
-  "type": 0,
-  "latestVersion": "3.10.0",
-  "versions": [
-   "3.10.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Hoardy",
-  "type": 0,
-  "latestVersion": "1.0.1",
-  "versions": [
-   "1.0.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "HuaSideload",
-  "type": 0,
-  "latestVersion": "1.5.4",
-  "versions": [
-   "1.5.4"
-  ],
-  "reason": "locked"
+  "reason": "all-links-failed"
  },
  {
   "name": "Icarus",
+  "version": "0.1.0",
   "type": 0,
-  "latestVersion": "0.1.0",
-  "versions": [
-   "0.1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "iDesk",
-  "type": 0,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "iLoader X",
-  "type": 0,
-  "latestVersion": "1.8.1",
-  "versions": [
-   "1.8.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "iosdm",
-  "type": 0,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "IPA Icons",
+  "version": "1.0.1",
   "type": 0,
-  "latestVersion": "1.0.1",
-  "versions": [
-   "1.0.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "iPadn",
-  "type": 0,
-  "latestVersion": "2.3.5",
-  "versions": [
-   "2.3.5"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "iPadn 新版",
-  "type": 0,
-  "latestVersion": "2.6.2",
-  "versions": [
-   "2.6.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "iRAM+",
-  "type": 0,
-  "latestVersion": "1.3.2",
-  "versions": [
-   "1.3.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "iReloc",
-  "type": 0,
-  "latestVersion": "1.1.0",
-  "versions": [
-   "1.1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "iSH",
-  "type": 0,
-  "latestVersion": "1.3.3",
-  "versions": [
-   "1.3.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "iTorrent",
-  "type": 0,
-  "latestVersion": "2.3.0",
-  "versions": [
-   "2.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "i短剧",
-  "type": 0,
-  "latestVersion": "1.0.38",
-  "versions": [
-   "1.0.38"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Jasmine",
-  "type": 0,
-  "latestVersion": "1.8.2",
-  "versions": [
-   "1.8.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Jellume",
-  "type": 0,
-  "latestVersion": "1.30.4",
-  "versions": [
-   "1.30.4"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "JM Reader",
+  "version": "2.43",
   "type": 0,
-  "latestVersion": "2.43",
-  "versions": [
-   "2.43"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Kazumi",
-  "type": 0,
-  "latestVersion": "2.5.1",
-  "versions": [
-   "2.5.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Kazumi-Swift",
-  "type": 0,
-  "latestVersion": "3.2.2",
-  "versions": [
-   "3.2.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "keneI Nest",
-  "type": 0,
-  "latestVersion": "1.4",
-  "versions": [
-   "1.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Kite Maps",
-  "type": 0,
-  "latestVersion": "0.9.2",
-  "versions": [
-   "0.9.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Klover",
-  "type": 0,
-  "latestVersion": "1.0.1",
-  "versions": [
-   "1.0.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "KMusic",
-  "type": 0,
-  "latestVersion": "2.3.0",
-  "versions": [
-   "2.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Koma",
-  "type": 0,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Ksign",
-  "type": 0,
-  "latestVersion": "1.6",
-  "versions": [
-   "1.6"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Kumone",
-  "type": 0,
-  "latestVersion": "0.4.2",
-  "versions": [
-   "0.4.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "LaunchShield",
-  "type": 0,
-  "latestVersion": "0.4.5",
-  "versions": [
-   "0.4.5"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Ledger",
+  "version": "0.2.27",
   "type": 0,
-  "latestVersion": "0.2.27",
-  "versions": [
-   "0.2.27"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "LibreTV",
+  "version": "1.8.0",
   "type": 0,
-  "latestVersion": "1.8.0",
-  "versions": [
-   "1.8.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "LightNovelShelf",
-  "type": 0,
-  "latestVersion": "1.13.3",
-  "versions": [
-   "1.13.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "LiLite",
-  "type": 0,
-  "latestVersion": "1.0.80",
-  "versions": [
-   "1.0.80"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Lily",
-  "type": 0,
-  "latestVersion": "1.1.0",
-  "versions": [
-   "1.1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "LiquidGlassHelper",
-  "type": 0,
-  "latestVersion": "1.0.6",
-  "versions": [
-   "1.0.6"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "LiquidMusic",
-  "type": 0,
-  "latestVersion": "1.1.6",
-  "versions": [
-   "1.1.6"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Livebox",
-  "type": 0,
-  "latestVersion": "2.9.6",
-  "versions": [
-   "2.9.6"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Local Typeless",
-  "type": 0,
-  "latestVersion": "0.1.1",
-  "versions": [
-   "0.1.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Locus",
-  "type": 0,
-  "latestVersion": "1.0.3",
-  "versions": [
-   "1.0.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "LoopSign 回环签",
-  "type": 0,
-  "latestVersion": "0.3.0",
-  "versions": [
-   "0.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Loxis",
-  "type": 0,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Luma Music",
-  "type": 0,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "LumenTV",
-  "type": 0,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "LumiTV",
-  "type": 0,
-  "latestVersion": "1.2.21",
-  "versions": [
-   "1.2.21"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Lyrenne",
-  "type": 0,
-  "latestVersion": "0.7.0",
-  "versions": [
-   "0.7.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Lyric Float",
+  "version": "2.0.0",
   "type": 0,
-  "latestVersion": "2.0.0",
-  "versions": [
-   "2.0.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MambaKey",
-  "type": 0,
-  "latestVersion": "1.9.20",
-  "versions": [
-   "1.9.20"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MarcoMovie",
-  "type": 0,
-  "latestVersion": "0.9.4",
-  "versions": [
-   "0.9.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MD3Music",
-  "type": 0,
-  "latestVersion": "6.4.1",
-  "versions": [
-   "6.4.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MeloX",
-  "type": 0,
-  "latestVersion": "1.6.1",
-  "versions": [
-   "1.6.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MetricMeasurement",
-  "type": 0,
-  "latestVersion": "0.1.0",
-  "versions": [
-   "0.1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MiniWatts",
-  "type": 0,
-  "latestVersion": "1.8.0",
-  "versions": [
-   "1.8.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MIOS Flasher",
-  "type": 0,
-  "latestVersion": "1.6.4",
-  "versions": [
-   "1.6.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Mirarr",
-  "type": 0,
-  "latestVersion": "3.3.7",
-  "versions": [
-   "3.3.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MLoc",
-  "type": 0,
-  "latestVersion": "1.4",
-  "versions": [
-   "1.4"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "MOM",
+  "version": "0.12.2",
   "type": 0,
-  "latestVersion": "0.12.2",
-  "versions": [
-   "0.12.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Mori",
-  "type": 0,
-  "latestVersion": "4.10.0",
-  "versions": [
-   "4.10.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Mornye",
-  "type": 0,
-  "latestVersion": "5.6.0",
-  "versions": [
-   "5.6.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MOTO-HUB",
-  "type": 0,
-  "latestVersion": "1.38.3",
-  "versions": [
-   "1.38.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MoviePilot",
-  "type": 0,
-  "latestVersion": "2.2.1",
-  "versions": [
-   "2.2.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MoviePilotLite",
-  "type": 0,
-  "latestVersion": "1.3.3",
-  "versions": [
-   "1.3.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MTune",
-  "type": 0,
-  "latestVersion": "2.1.1",
-  "versions": [
-   "2.1.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MusicDL",
-  "type": 0,
-  "latestVersion": "1.1.13",
-  "versions": [
-   "1.1.13"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "MyDouyin",
-  "type": 0,
-  "latestVersion": "0.4.20",
-  "versions": [
-   "0.4.20"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "MyVPN",
+  "version": "1.0.49",
   "type": 0,
-  "latestVersion": "1.0.49",
-  "versions": [
-   "1.0.49"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "NeonPlayer",
+  "version": "2.1.0",
   "type": 0,
-  "latestVersion": "2.1.0",
-  "versions": [
-   "2.1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Netcatty",
-  "type": 0,
-  "latestVersion": "0.4.1",
-  "versions": [
-   "0.4.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "NinebotMirror",
-  "type": 0,
-  "latestVersion": "1.1.1",
-  "versions": [
-   "1.1.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Novelia",
-  "type": 0,
-  "latestVersion": "1.7.2",
-  "versions": [
-   "1.7.2"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "NS Connect",
+  "version": "1.12.0",
   "type": 0,
-  "latestVersion": "1.12.0",
-  "versions": [
-   "1.12.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "OmniDive",
-  "type": 0,
-  "latestVersion": "1.1.0",
-  "versions": [
-   "1.1.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Oni",
+  "version": "3.9.1",
   "type": 0,
-  "latestVersion": "3.9.1",
-  "versions": [
-   "3.9.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Onside TV",
-  "type": 0,
-  "latestVersion": "3.3.0",
-  "versions": [
-   "3.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Opaline",
-  "type": 0,
-  "latestVersion": "1.13.0",
-  "versions": [
-   "1.13.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Open Screen Sharing",
-  "type": 0,
-  "latestVersion": "1.1.1",
-  "versions": [
-   "1.1.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Apparition",
-  "type": 0,
-  "latestVersion": "1.3.0",
-  "versions": [
-   "1.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "CarLyrics",
-  "type": 0,
-  "latestVersion": "1.1",
-  "versions": [
-   "1.1"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Clash回环版",
+  "version": "1.0.22",
   "type": 0,
-  "latestVersion": "1.0.22",
-  "versions": [
-   "1.0.22"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "eLoader",
+  "version": "0.2.0",
   "type": 0,
-  "latestVersion": "0.2.0",
-  "versions": [
-   "0.2.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Ferro",
+  "version": "1.0.0",
   "type": 0,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "NHShelf",
+  "version": "1.5.0",
   "type": 0,
-  "latestVersion": "1.5.0",
-  "versions": [
-   "1.5.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "OpenCode",
+  "version": "0.582.3",
   "type": 0,
-  "latestVersion": "0.582.3",
-  "versions": [
-   "0.582.3"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "OpenCode Mobile",
+  "version": "1.1.0",
   "type": 0,
-  "latestVersion": "1.1.0",
-  "versions": [
-   "1.1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "OpenParsec",
-  "type": 0,
-  "latestVersion": "2.1.0",
-  "versions": [
-   "2.1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Orca",
-  "type": 0,
-  "latestVersion": "0.2.1",
-  "versions": [
-   "0.2.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Orchard",
-  "type": 0,
-  "latestVersion": "0.2",
-  "versions": [
-   "0.2"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "OSM",
+  "version": "0.3.5",
   "type": 0,
-  "latestVersion": "0.3.5",
-  "versions": [
-   "0.3.5"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Paper Comic Reader",
-  "type": 0,
-  "latestVersion": "1.4.7",
-  "versions": [
-   "1.4.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Pexiov",
-  "type": 0,
-  "latestVersion": "2.3.0",
-  "versions": [
-   "2.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Phonebox for iOS",
-  "type": 0,
-  "latestVersion": "0.1.7",
-  "versions": [
-   "0.1.7"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "PicaComic",
-  "type": 0,
-  "latestVersion": "5.1.3",
-  "versions": [
-   "5.1.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Pikapika",
-  "type": 0,
-  "latestVersion": "1.8.32",
-  "versions": [
-   "1.8.32"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Pilah",
-  "type": 0,
-  "latestVersion": "0.5.0",
-  "versions": [
-   "0.5.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "PiliNara",
-  "type": 0,
-  "latestVersion": "2.2.2",
-  "versions": [
-   "2.2.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "PiliPod",
-  "type": 0,
-  "latestVersion": "0.4.3",
-  "versions": [
-   "0.4.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Pinna",
-  "type": 0,
-  "latestVersion": "1.12.2.1",
-  "versions": [
-   "1.12.2.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "PiPixiv",
-  "type": 0,
-  "latestVersion": "2.9.2",
-  "versions": [
-   "2.9.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "PixAP",
-  "type": 0,
-  "latestVersion": "3.0.3",
-  "versions": [
-   "3.0.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Pixiv-SwiftUI",
-  "type": 0,
-  "latestVersion": "0.17.2",
-  "versions": [
-   "0.17.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Placard",
-  "type": 0,
-  "latestVersion": "2.0.3",
-  "versions": [
-   "2.0.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Plozz",
-  "type": 0,
-  "latestVersion": "079.4",
-  "versions": [
-   "079.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Polaris",
-  "type": 0,
-  "latestVersion": "0.4.4",
-  "versions": [
-   "0.4.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Prisim",
-  "type": 0,
-  "latestVersion": "1.0.5.1",
-  "versions": [
-   "1.0.5.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Proxly",
-  "type": 0,
-  "latestVersion": "26.14.0",
-  "versions": [
-   "26.14.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "PureLive",
-  "type": 0,
-  "latestVersion": "3.1.19",
-  "versions": [
-   "3.1.19"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "qBitControl",
-  "type": 0,
-  "latestVersion": "1.4.1",
-  "versions": [
-   "1.4.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "RaccoonBuddy",
-  "type": 0,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Radar",
-  "type": 0,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Recon Bolt Revived",
-  "type": 0,
-  "latestVersion": "2.7.1",
-  "versions": [
-   "2.7.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "ReelFlow",
-  "type": 0,
-  "latestVersion": "5.2.5",
-  "versions": [
-   "5.2.5"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "ReelMix",
+  "version": "1.0.8",
   "type": 0,
-  "latestVersion": "1.0.8",
-  "versions": [
-   "1.0.8"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "RemoteDesk",
+  "version": "1.0",
   "type": 0,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "RepoPocket",
-  "type": 0,
-  "latestVersion": "1.2.9",
-  "versions": [
-   "1.2.9"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Roam Control",
-  "type": 0,
-  "latestVersion": "0.9.9",
-  "versions": [
-   "0.9.9"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "RoleChat",
-  "type": 0,
-  "latestVersion": "1.1",
-  "versions": [
-   "1.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Roost",
-  "type": 0,
-  "latestVersion": "1.7.0",
-  "versions": [
-   "1.7.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "RoyM音乐",
-  "type": 0,
-  "latestVersion": "2.4.0",
-  "versions": [
-   "2.4.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "RyukSign",
-  "type": 0,
-  "latestVersion": "4.8.0",
-  "versions": [
-   "4.8.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Samae",
-  "type": 0,
-  "latestVersion": "3.0.2",
-  "versions": [
-   "3.0.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "ServerBox",
-  "type": 0,
-  "latestVersion": "1.0.2209",
-  "versions": [
-   "1.0.2209"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Shazarr",
-  "type": 0,
-  "latestVersion": "0.3.10",
-  "versions": [
-   "0.3.10"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Shirox",
-  "type": 0,
-  "latestVersion": "1.0.6",
-  "versions": [
-   "1.0.6"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "SideInstaller",
-  "type": 0,
-  "latestVersion": "2.7.2",
-  "versions": [
-   "2.7.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "SideKick",
-  "type": 0,
-  "latestVersion": "0.11.0",
-  "versions": [
-   "0.11.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "语音计算器",
-  "type": 0,
-  "latestVersion": "1.4",
-  "versions": [
-   "1.4"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "WQ Files巨魔版",
-  "type": 1,
-  "latestVersion": "0.9.94",
-  "versions": [
-   "0.9.94"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "lara-f2",
-  "type": 0,
-  "latestVersion": "1.0.31",
-  "versions": [
-   "1.0.31",
-   "1.0.14"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "iPlayer",
+  "version": "2.1.8",
   "type": 0,
-  "latestVersion": "2.1.8",
-  "versions": [
-   "2.1.8"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "SnapEdit",
-  "type": 0,
-  "latestVersion": "6.35",
-  "versions": [
-   "6.35"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "SiriProMax arm64",
+  "version": "1.0.0",
   "type": 1,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "SiriProMax arm64e",
+  "version": "1.0.0",
   "type": 1,
-  "latestVersion": "1.0.0",
-  "versions": [
-   "1.0.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "IPCCWatch",
-  "type": 0,
-  "latestVersion": "5.4.0",
-  "versions": [
-   "5.4.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "抖多",
-  "type": 0,
-  "latestVersion": "3.3.0",
-  "versions": [
-   "3.3.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "果多",
-  "type": 0,
-  "latestVersion": "2.3",
-  "versions": [
-   "2.3"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "3uFPSync",
-  "type": 0,
-  "latestVersion": "1.0.9",
-  "versions": [
-   "1.0.9",
-   "1.0.7"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "FakeVersion",
+  "version": "1.1.0",
   "type": 1,
-  "latestVersion": "1.1.0",
-  "versions": [
-   "1.1.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "DYYY++",
+  "version": "1.0",
   "type": 1,
-  "latestVersion": "1.0",
-  "versions": [
-   "1.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Awe",
-  "type": 0,
-  "latestVersion": "1.1.1",
-  "versions": [
-   "1.1.1",
-   "1.1.0"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "DyKit roothide",
+  "version": "1.3.1",
   "type": 1,
-  "latestVersion": "1.3.1",
-  "versions": [
-   "1.3.1"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "DyKit rootless",
+  "version": "1.3.1",
   "type": 1,
-  "latestVersion": "1.3.1",
-  "versions": [
-   "1.3.1"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "红果",
-  "type": 0,
-  "latestVersion": "1.3.81",
-  "versions": [
-   "1.3.81"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "PiliPlus",
-  "type": 0,
-  "latestVersion": "2.2.2",
-  "versions": [
-   "2.2.2"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Cyanide",
-  "type": 0,
-  "latestVersion": "2.0.7-beta5",
-  "versions": [
-   "2.0.7-beta5",
-   "2.0.2-beta3",
-   "2.0.0-beta1"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "DYYY302",
+  "version": "302",
   "type": 1,
-  "latestVersion": "302",
-  "versions": [
-   "302"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Stash",
-  "type": 0,
-  "latestVersion": "5.2.0",
-  "versions": [
-   "5.2.0"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "Loon TF",
-  "type": 0,
-  "latestVersion": "3.5.5",
-  "versions": [
-   "3.5.5"
-  ],
-  "reason": "locked"
- },
- {
-  "name": "酷安",
-  "type": 0,
-  "latestVersion": "16.7.7",
-  "versions": [
-   "16.7.7"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
   "name": "Echo",
+  "version": "1.1.2",
   "type": 0,
-  "latestVersion": "1.1.2",
-  "versions": [
-   "1.1.2"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
-  "name": "iBox",
+  "name": "AirBridge",
+  "version": "0.4.13",
   "type": 0,
-  "latestVersion": "2.5.2",
-  "versions": [
-   "2.5.2"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
-  "name": "玻璃大王",
+  "name": "Dots Bridge",
+  "version": "0.1.0",
   "type": 0,
-  "latestVersion": "1.2.2",
-  "versions": [
-   "1.2.2"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
-  "name": "FilzaJailed27",
+  "name": "n2n LAN",
+  "version": "1.1.0",
   "type": 0,
-  "latestVersion": "3.8",
-  "versions": [
-   "3.8",
-   "3.7.3",
-   "3.4"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
  },
  {
-  "name": "Quantumult X",
+  "name": "Skerry",
+  "version": "0.1.1",
   "type": 0,
-  "latestVersion": "1.9.1",
-  "versions": [
-   "1.9.1"
-  ],
-  "reason": "locked"
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Smart Reminder",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Sonalis",
+  "version": "0.1.14",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Sonora",
+  "version": "3.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Spanani Store",
+  "version": "0.15.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SSH终端",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "StarFall",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "StarScout",
+  "version": "1.1.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SteveCFDNS",
+  "version": "1.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "StreamLink",
+  "version": "20.83.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "T3 Code Nitro",
+  "version": "1.0.23414",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TailRemote",
+  "version": "1.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Tether",
+  "version": "1.18.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TreeNB 树应用",
+  "version": "1.4.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TumoCompanion",
+  "version": "1.13.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TVS",
+  "version": "1.3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Uaena Music",
+  "version": "0.6.27",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "VelaIPA",
+  "version": "0.1.19",
+  "type": 0,
+  "reason": "no-candidate"
  }
 ]
