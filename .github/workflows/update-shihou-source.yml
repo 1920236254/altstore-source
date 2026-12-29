@@ -1,14 +1,15 @@
 name: Update Shihou Source
 
 on:
-  # 每 3 天 13:42 UTC（21:42 北京时间）自动重建：每月 1/4/7/…/31 号各跑一次
+  # 每 3 天 13:42 UTC（21:42 北京时间）自动重建石猴「解锁版」源：每月 1/4/7/…/31 号各跑一次
   schedule:
     - cron: "42 13 */3 * *"
   workflow_dispatch:
   push:
     branches: [main, master]
     paths:
-      - scripts/build_shihou_source.py
+      - scripts/build_shihou_unlocked.py
+      - scripts/build_shihou_usable.py
       - .github/workflows/update-shihou-source.yml
 
 permissions:
@@ -24,11 +25,7 @@ jobs:
     env:
       SHIHOU_OUT: shihou
       SHIHOU_SITE: "https://repo.lxq519.xyz/appstore"
-      # 解锁后在仓库 Settings → Secrets and variables → Actions 添加：
-      #   SHIHOU_UDID = 已解锁设备的 UDID（必需）
-      #   SHIHOU_CODE = 解锁码（可选，首次 POST unlockURL 兑换绑定用）
-      SHIHOU_UDID: ${{ secrets.SHIHOU_UDID }}
-      SHIHOU_CODE: ${{ secrets.SHIHOU_CODE }}
+      SHIHOU_CHECK: "1"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -40,22 +37,22 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build shihou AltStore source
-        run: python scripts/build_shihou_source.py
+      - name: Build shihou unlocked AltStore source
+        run: python scripts/build_shihou_unlocked.py
 
-      - name: Commit shihou sources
+      - name: Commit shihou unlocked sources
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --soft origin/main
-            git add shihou/apps.json shihou/source.json shihou/all-apps.json shihou/locked-apps.json
+            git add shihou/apps.json shihou/source.json shihou/locked-apps.json
             if git diff --cached --quiet; then
               echo "No changes to commit."
               exit 0
             fi
-            git commit -m "chore: rebuild shihou source [skip ci]"
+            git commit -m "chore: rebuild shihou unlocked source [skip ci]"
             if git push origin HEAD:main; then
               exit 0
             fi
