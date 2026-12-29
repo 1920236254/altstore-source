@@ -1,0 +1,61 @@
+name: Update Shihou Usable Source
+
+on:
+  # 每周一 14:17 UTC（22:17 北京时间）自动重建「227/300 可用直链版」
+  schedule:
+    - cron: "17 14 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - scripts/build_shihou_usable.py
+      - .github/workflows/update-shihou-usable.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-shihou-usable
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      SHIHOU_USABLE_OUT: shihou
+      SHIHOU_CHECK: "1"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build usable AltStore source
+        run: python scripts/build_shihou_usable.py
+
+      - name: Commit usable source files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --soft origin/main
+            git add shihou/usable-apps.json shihou/usable-report.json
+            if git diff --cached --quiet; then
+              echo "No changes to commit."
+              exit 0
+            fi
+            git commit -m "chore: rebuild shihou usable source [skip ci]"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "push rejected, retrying..."
+            sleep 5
+          done
+          echo "failed to push after 3 attempts"
+          exit 1
