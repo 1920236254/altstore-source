@@ -1,0 +1,1535 @@
+{
+ "generatedAt": "2026-12-29T10:20:26Z",
+ "source": "https://repo.lxq519.xyz/appstore",
+ "total": 326,
+ "resolved": [
+  {
+   "name": "HDmanager",
+   "src": "altgallery::HDmanager",
+   "version": "0.7.3",
+   "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa"
+  },
+  {
+   "name": "WQ Files",
+   "src": "braless::WQ Files",
+   "version": "0.9.95",
+   "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa"
+  },
+  {
+   "name": "WCLab",
+   "src": "altgallery::WCLab",
+   "version": "2.0.5",
+   "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa"
+  },
+  {
+   "name": "Koloro",
+   "src": "baka::[其他] Koloro (2026-12-24)",
+   "version": "4.6.1",
+   "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Koloro_4.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa"
+  },
+  {
+   "name": "LCSign",
+   "src": "jls::LCSign",
+   "version": "1.6",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v66/LCSign-1.6-4.ipa"
+  },
+  {
+   "name": "Shu",
+   "src": "baka::[系统工具] Shu文件管理器_1.2.4全权限 (2023-12-14)",
+   "version": "1.2.4",
+   "downloadURL": "https://wp.iosqh.top/d/iOS%E8%B5%84%E6%BA%90%E4%B8%93%E5%8C%BA/Shu%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86%E5%99%A8_1.2.4%E5%85%A8%E6%9D%83%E9%99%90.ipa?sign=iQ_L1sNa_bMUwLH1dHrIa12zRzUsKz9dZaWXcIUGHnI%3D%3A0"
+  },
+  {
+   "name": "锤子计算器",
+   "src": "jls::锤子计算器",
+   "version": "0.1.0",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v65/HammerCalculator-0.1.0.ipa"
+  },
+  {
+   "name": "Filza",
+   "src": "braless::Filza",
+   "version": "3.8",
+   "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa"
+  },
+  {
+   "name": "Uplens",
+   "src": "baka::[其他] Uplens (2026-12-25)",
+   "version": "4.5.2",
+   "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Uplens_4.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa"
+  },
+  {
+   "name": "红果短剧",
+   "src": "baka::[影音] 红果短剧 (2025-01-26)",
+   "version": "6.5.7",
+   "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/%E6%88%91%E7%9A%84%E5%BA%94%E7%94%A8/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_6.5.7_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=WCF-nLCcny0jNmuaSJ199Wdjcl99vkwyYNof-y3G5Dw=:0"
+  },
+  {
+   "name": "玻璃助手",
+   "src": "jls::玻璃助手",
+   "version": "1.6.9",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v42/GlassHelper-1.6.9.ipa"
+  },
+  {
+   "name": "Wallcraft",
+   "src": "baka::[其他] Wallcraft (2026-12-25)",
+   "version": "3.45",
+   "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Wallcraft_3.45_Pro_%40thisismanpreets_apptesters.org.ipa"
+  },
+  {
+   "name": "Infuse",
+   "src": "braless::Infuse",
+   "version": "8.3.5",
+   "downloadURL": "https://raw.githubusercontent.com/braless/soft_collections/refs/heads/main/apps/Local/Infuse_8.3.5.ipa"
+  },
+  {
+   "name": "iScreen",
+   "src": "baka::[其他] iScreen (2026-12-26)",
+   "version": "5.1.51",
+   "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/iScreen_5.1.51_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa"
+  },
+  {
+   "name": "Varlens",
+   "src": "baka::[其他] Varlens (2026-04-24)",
+   "version": "7.4.14",
+   "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-04-2026/Varlens_7.4.14_Premium_%40thisismanpreets_apptesters.org.ipa"
+  },
+  {
+   "name": "彩云天气Pro",
+   "src": "baka::[生活] 彩云天气Pro (2024-01-06)",
+   "version": "1.0.0",
+   "downloadURL": "https://wp.iosqh.top/d/iOS%E8%B5%84%E6%BA%90%E4%B8%93%E5%8C%BA/%E5%BD%A9%E4%BA%91%E5%A4%A9%E6%B0%94Pro.ipa?sign=tR4Mq9LjUyMFqcKjDrqR9J5PLHJqxiflLSJql2agHcc%3D%3A0"
+  },
+  {
+   "name": "PeakVisor",
+   "src": "baka::[其他] PeakVisor (2026-12-26)",
+   "version": "5.135",
+   "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/PeakVisor_5.135_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa"
+  },
+  {
+   "name": "番茄小说",
+   "src": "baka::[阅读] 番茄小说 (2025-06-18)",
+   "version": "6.7.3",
+   "downloadURL": "https://wp.tianshio.cn/d/%E4%BB%A3%E7%90%863/6.10%E5%BA%94%E7%94%A8/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_6.7.3_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa?sign=2fuBQ1R6d94fDwGwT6a0PsDsGWZ-DPQ99FsvOV6JHvc=:0"
+  },
+  {
+   "name": "小明计算器",
+   "src": "baka::[系统工具] 小明计算器 (2024-02-03)",
+   "version": "1.0.0",
+   "downloadURL": "https://wp.iosqh.top/d/iOS%E8%B5%84%E6%BA%90%E4%B8%93%E5%8C%BA/%E5%B0%8F%E6%98%8E%E8%AE%A1%E7%AE%97%E5%99%A8.ipa?sign=i6g6Ama4sjg6I6YfmZAu5ggX9hSL6BPRGpCCPDKfKrA%3D%3A0"
+  },
+  {
+   "name": "3uFPSync-iOS",
+   "src": "laincat::3uFPSync-iOS",
+   "version": "1.1.0",
+   "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa"
+  },
+  {
+   "name": "Account Atlas",
+   "src": "altgallery::Account Atlas",
+   "version": "3.0.1",
+   "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v3.0.1/Atlas.ipa"
+  },
+  {
+   "name": "AerioTV",
+   "src": "laincat::AerioTV",
+   "version": "1.8.45",
+   "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa"
+  },
+  {
+   "name": "AetherPS4",
+   "src": "github:Leviidev/AetherPS4@v1.2",
+   "version": "1.2",
+   "downloadURL": "https://github.com/Leviidev/AetherPS4/releases/download/v1.2/AetherPS4-iOS.ipa"
+  },
+  {
+   "name": "Aidoku",
+   "src": "laincat::Aidoku",
+   "version": "0.9.1",
+   "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa"
+  },
+  {
+   "name": "AirBeep",
+   "src": "braless::AirBeep",
+   "version": "3.0.8",
+   "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa"
+  },
+  {
+   "name": "AirCard-iOS",
+   "src": "braless::AirCard-iOS",
+   "version": "1.3.2",
+   "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa"
+  },
+  {
+   "name": "Aloha",
+   "src": "baka::[其他] Aloha (2026-12-08)",
+   "version": "8.14.1",
+   "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Aloha_8.14.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa"
+  },
+  {
+   "name": "AltLoad",
+   "src": "baka::[系统工具] AltLoad (2026-12-27)",
+   "version": "3.2.0",
+   "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.2.0/AltLoad.ipa"
+  },
+  {
+   "name": "AniBaka",
+   "src": "laincat::AniBaka",
+   "version": "5.3.1",
+   "downloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.3.1%2B261226/baka-5.3.1%2B261226-ios-unsigned.ipa"
+  },
+  {
+   "name": "AniBee",
+   "src": "laincat::AniBee",
+   "version": "2.5.0",
+   "downloadURL": "https://github.com/sezkc16/anibee/releases/download/v2.5.0/AniBee-2.5.0-unsigned.ipa"
+  },
+  {
+   "name": "AniCh",
+   "src": "laincat::AniCh",
+   "version": "1.5.32",
+   "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa"
+  },
+  {
+   "name": "AnimeFlow",
+   "src": "laincat::AnimeFlow",
+   "version": "2.8.2",
+   "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa"
+  },
+  {
+   "name": "Animeko",
+   "src": "laincat::Animeko",
+   "version": "6.5.0",
+   "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0-beta01/ani-6.5.0-beta01.ipa"
+  },
+  {
+   "name": "Antunes",
+   "src": "altgallery::Antunes",
+   "version": "5.6",
+   "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.6/Antunes-5.6.ipa"
+  },
+  {
+   "name": "Aperature",
+   "src": "github:txslicknick/aperature-ios@v1.0.128",
+   "version": "1.0.128",
+   "downloadURL": "https://github.com/txslicknick/aperature-ios/releases/download/v1.0.128/Aperature-iOS.ipa"
+  },
+  {
+   "name": "ApexDrama",
+   "src": "baka::[影音] open-apex-drama (2026-12-26)",
+   "version": "1.11.0",
+   "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0_ios_unsigned.ipa"
+  },
+  {
+   "name": "APP",
+   "src": "altgallery::APP",
+   "version": "3.3.6",
+   "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.6/APP_3.3.6.ipa"
+  },
+  {
+   "name": "Appwright",
+   "src": "github:blackpaw-studio/appwright@v1.0+59",
+   "version": "1.0+59",
+   "downloadURL": "https://github.com/blackpaw-studio/appwright/releases/download/v1.0%2B59/Appwright-v1.0-59.ipa"
+  },
+  {
+   "name": "ARMSX2",
+   "src": "altgallery::ARMSX2",
+   "version": "2.7.0-nightly.20261220.1041",
+   "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa"
+  },
+  {
+   "name": "ARMSX3",
+   "src": "laincat::ARMSX3",
+   "version": "0.0.5",
+   "downloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.5/ARMSX3-0.0.5.ipa"
+  },
+  {
+   "name": "Asspp",
+   "src": "laincat::Asspp",
+   "version": "4.2.0",
+   "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa"
+  },
+  {
+   "name": "Atelier",
+   "src": "baka::[系统工具] Atelier (2026-11-29)",
+   "version": "0.8.1",
+   "downloadURL": "https://github.com/atelierstore/Atelier/releases/download/v0.8.1-alpha/Atelier-0.8.1-alpha.ipa"
+  },
+  {
+   "name": "Audion",
+   "src": "github:dupitydumb/Audion@v1.6.5-6",
+   "version": "1.6.5-6",
+   "downloadURL": "https://github.com/dupitydumb/Audion/releases/download/v1.6.5-6/Audion-1.6.5-6-ios-unsigned.ipa"
+  },
+  {
+   "name": "AutoSign Store",
+   "src": "github:tignioj/auto-sign-store@v1.6.0",
+   "version": "1.6.0",
+   "downloadURL": "https://github.com/tignioj/auto-sign-store/releases/download/v1.6.0/AutoSignStore.ipa"
+  },
+  {
+   "name": "AvPlay",
+   "src": "laincat::AvPlay",
+   "version": "2.3.4",
+   "downloadURL": "https://dl.javrocket.top/v2.3.4/AvPlay-2.3.4.ipa"
+  },
+  {
+   "name": "Bangumi",
+   "src": "baka::[影音] Bangumi (2026-12-02)",
+   "version": "8.42.4",
+   "downloadURL": "https://github.com/czy0729/Bangumi/releases/download/8.42.4/bangumi_v8.42.4.ipa"
+  },
+  {
+   "name": "BattLab",
+   "src": "jls::BattLab",
+   "version": "0.1.2",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v25/BattLab_0.1.2.ipa"
+  },
+  {
+   "name": "BiliFast",
+   "src": "altgallery::BiliFast",
+   "version": "1.6.2",
+   "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa"
+  },
+  {
+   "name": "BiliPlus",
+   "src": "baka::[其他] BiliPlus (2026-12-27)",
+   "version": "0.3.8",
+   "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v0.3.8/BiliPlus-unsigned.ipa"
+  },
+  {
+   "name": "BiliSail",
+   "src": "altgallery::BiliSail",
+   "version": "1.3.4",
+   "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B7/BiliSail-1.3.4%2B7-ios-arm64-unsigned.ipa"
+  },
+  {
+   "name": "BatSign",
+   "src": "baka::[系统工具] BatSign (2026-12-27)",
+   "version": "0.0.7",
+   "downloadURL": "https://github.com/8yy/BatSign/releases/download/v0.0.7/BatSign.ipa"
+  },
+  {
+   "name": "Beans Music",
+   "src": "altgallery::Beans Music",
+   "version": "1.6.6",
+   "downloadURL": "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa"
+  },
+  {
+   "name": "BitChord",
+   "src": "altgallery::BitChord",
+   "version": "1.3",
+   "downloadURL": "https://github.com/maanya145/BitChord-iOS/releases/download/v1.3/BitChord-1.3-10.ipa"
+  },
+  {
+   "name": "Blazify",
+   "src": "baka::[影音] blazify-ios (2026-12-13)",
+   "version": "0.6.0",
+   "downloadURL": "https://github.com/rajendra7169/blazify-ios/releases/download/v0.6.0/Blazify.ipa"
+  },
+  {
+   "name": "Breeze",
+   "src": "laincat::Breeze",
+   "version": "3.1.5",
+   "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa"
+  },
+  {
+   "name": "BuildBox",
+   "src": "baka::[其他] BuildBox (2026-12-26)",
+   "version": "2.3.0",
+   "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.3.0.ipa"
+  },
+  {
+   "name": "CarCanvas",
+   "src": "altgallery::CarCanvas",
+   "version": "3.0.4",
+   "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.4/CarCanvas-v3.0.4-unsigned.ipa"
+  },
+  {
+   "name": "CarWithin",
+   "src": "altgallery::CarWithin",
+   "version": "1.4.0",
+   "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.4.0/CarWithin-1.4.0-unsigned.ipa"
+  },
+  {
+   "name": "CatLoc",
+   "src": "braless::CatLoc",
+   "version": "1.0",
+   "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa"
+  },
+  {
+   "name": "Chirp",
+   "src": "github:YouZiFeiLe/Chirp@2026.12.6.B1-alpha",
+   "version": "2026.12.6.B1-alpha",
+   "downloadURL": "https://github.com/YouZiFeiLe/Chirp/releases/download/2026.12.6.B1-alpha/Chirp-iOS-2026.12.6.B1-alpha.ipa"
+  },
+  {
+   "name": "Chogumi",
+   "src": "github:TouhouGO/Chogumi-iOS@v0.3.0",
+   "version": "0.3.0",
+   "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.3.0/Chogumi-0.3.0-Release-unsigned.ipa"
+  },
+  {
+   "name": "cilicili",
+   "src": "braless::CiliCili",
+   "version": "2.3.1",
+   "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa"
+  },
+  {
+   "name": "Cloudn",
+   "src": "altgallery::Cloudn",
+   "version": "1.4.2",
+   "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa"
+  },
+  {
+   "name": "Coda",
+   "src": "agadded::Coda",
+   "version": "0.1.5",
+   "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Coda/Coda-iOS-0.1.5.ipa"
+  },
+  {
+   "name": "Code2Video",
+   "src": "baka::[影音] code2video (2026-12-27)",
+   "version": "0.1.8",
+   "downloadURL": "https://github.com/xexel-dev/code2video/releases/download/v0.1.8-beta/Code2Video-0.1.8-beta.ipa"
+  },
+  {
+   "name": "CoolapkDesktop",
+   "src": "altgallery::CoolapkDesktop",
+   "version": "1.51.3",
+   "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa"
+  },
+  {
+   "name": "Coop",
+   "src": "baka::[系统工具] Coop-release (2026-12-26)",
+   "version": "1.3.0",
+   "downloadURL": "https://github.com/zhdsmy/Coop-release/releases/download/v1.3.0/Coop-1.3.0-unsigned.ipa"
+  },
+  {
+   "name": "Crest",
+   "src": "baka::[系统工具] crest (2026-12-24)",
+   "version": "1.2.1",
+   "downloadURL": "https://github.com/Jond-ie/crest/releases/download/v1.2.1/Crest_1.2.1_Sideload_1.ipa"
+  },
+  {
+   "name": "CrossDesk Mobile",
+   "src": "github:DDSRem-Dev/crossdesk-mobile@v1.7.13.9",
+   "version": "1.7.13.9",
+   "downloadURL": "https://github.com/DDSRem-Dev/crossdesk-mobile/releases/download/v1.7.13.9/crossdesk-mobile-ios-arm64-unsigned-v1.7.13-9-20261224.ipa"
+  },
+  {
+   "name": "CupO-X",
+   "src": "laincat::CupO-X",
+   "version": "1.0.37",
+   "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa"
+  },
+  {
+   "name": "CyIME",
+   "src": "github:Varusteki/cyime-ios@v0.1.0",
+   "version": "0.1.0",
+   "downloadURL": "https://github.com/Varusteki/cyime-ios/releases/download/v0.1.0/CyIME-unsigned.ipa"
+  },
+  {
+   "name": "DarkSpeed",
+   "src": "baka::[其他] DarkSpeed (2026-08-08)",
+   "version": "1.0",
+   "downloadURL": "https://github.com/huami1314/DarkSpeed/releases/download/v1.0-1/DarkSpeed_1.0-1.ipa"
+  },
+  {
+   "name": "DefaultNotes",
+   "src": "github:Defaultuesr/DefaultNotes@v2.0.0-kmp",
+   "version": "2.0.0-kmp",
+   "downloadURL": "https://github.com/Defaultuesr/DefaultNotes/releases/download/v2.0.0-kmp/DefaultNotes-v2.0.0-unsigned.ipa"
+  },
+  {
+   "name": "DLiPA",
+   "src": "laincat::DLiPA",
+   "version": "1.4",
+   "downloadURL": "https://github.com/AhmedBafkir/DLiPA/releases/download/v1.4/DLiPA_v1.4.ipa"
+  },
+  {
+   "name": "Doer",
+   "src": "laincat::Doer",
+   "version": "1.8.8.1",
+   "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa"
+  },
+  {
+   "name": "DouDuo",
+   "src": "altgallery::DouDuo",
+   "version": "3.3.0",
+   "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa"
+  },
+  {
+   "name": "Dragonfly 蜻蜓",
+   "src": "github:EventHorizonXT/Dragonfly@v26.12.28",
+   "version": "26.12.28",
+   "downloadURL": "https://github.com/EventHorizonXT/Dragonfly/releases/download/v26.12.28/Dragonfly-v26.12.28-ios-universal.ipa"
+  },
+  {
+   "name": "Dramora 果幕",
+   "src": "baka::[网络工具] Dramora (2026-12-14)",
+   "version": "1.4.40",
+   "downloadURL": "https://github.com/DearLicy/Dramora/releases/download/v1.4.40/Dramora-1.4.40-unsigned.ipa"
+  },
+  {
+   "name": "DSMgr",
+   "src": "altgallery::DSMgr",
+   "version": "1.8.10",
+   "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.10/DSMgr-1.8.10.ipa"
+  },
+  {
+   "name": "Dylix",
+   "src": "altgallery::Dylix",
+   "version": "1.1.4",
+   "downloadURL": "https://github.com/yangokok886/dylix/releases/download/v1.1.4/Dylix-1.1.4-build284-opensource-unsigned.ipa"
+  },
+  {
+   "name": "Eagle",
+   "src": "baka::[系统工具] Eagle (2026-11-02)",
+   "version": "1.0.7",
+   "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.7/Eagle-1.0.7-102.ipa"
+  },
+  {
+   "name": "EasyTier",
+   "src": "github:EasyTier/EasyTier-iOS@nightly",
+   "version": "nightly",
+   "downloadURL": "https://github.com/EasyTier/EasyTier-iOS/releases/download/nightly/EasyTier-nightly-trollstore.ipa"
+  },
+  {
+   "name": "EchoKeep",
+   "src": "github:tony-wang1992/EchoKeep@v1.1.1",
+   "version": "1.1.1",
+   "downloadURL": "https://github.com/tony-wang1992/EchoKeep/releases/download/v1.1.1/EchoKeep-v1.1.1.ipa"
+  },
+  {
+   "name": "EhPanda",
+   "src": "laincat::EhPanda",
+   "version": "3.1.0",
+   "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa"
+  },
+  {
+   "name": "EirenYu",
+   "src": "baka::[阅读] EirenYu (2026-12-12)",
+   "version": "2.0.0",
+   "downloadURL": "https://github.com/Brainer-00/EirenYu/releases/download/v2.0.0/EirenYu-v2.0.0-unsigned.ipa"
+  },
+  {
+   "name": "Elixor",
+   "src": "github:ElixorApp/Elixor@v1.1",
+   "version": "1.1",
+   "downloadURL": "https://github.com/ElixorApp/Elixor/releases/download/v1.1/Elixor-v1.1-build812-unsigned.ipa"
+  },
+  {
+   "name": "Enji",
+   "src": "baka::[系统工具] Enji (2026-12-27)",
+   "version": "0.7.7",
+   "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.7.7/Enji-0.7.7-ios.ipa"
+  },
+  {
+   "name": "ePhone",
+   "src": "altgallery::ePhone",
+   "version": "2.2.6",
+   "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa"
+  },
+  {
+   "name": "EscapeOS",
+   "src": "altgallery::EscapeOS",
+   "version": "0.3.2",
+   "downloadURL": "https://github.com/pwnapplehat/EscapeOS/releases/download/v0.3.2/EscapeOS-0.3.2.ipa"
+  },
+  {
+   "name": "EvictLib",
+   "src": "baka::[其他] EvictLib (2026-11-25)",
+   "version": "1.0",
+   "downloadURL": "https://github.com/vassilidev/EvictLib/releases/download/v1.0/EvictLib.ipa"
+  },
+  {
+   "name": "Facet",
+   "src": "braless::Facet",
+   "version": "0.2.6",
+   "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa"
+  },
+  {
+   "name": "Feather",
+   "src": "laincat::Feather",
+   "version": "2.10.0",
+   "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa"
+  },
+  {
+   "name": "FlyEQ",
+   "src": "github:janhurn9400/FlyEQ@v0.9.23",
+   "version": "0.9.23",
+   "downloadURL": "https://github.com/janhurn9400/FlyEQ/releases/download/v0.9.23/FlyEQ-0.9.23.ipa"
+  },
+  {
+   "name": "FrankenMix 缝合怪",
+   "src": "github:ianewkay-byte/frankenmix@ios-v1.0.7",
+   "version": "v1.0.7",
+   "downloadURL": "https://github.com/ianewkay-byte/frankenmix/releases/download/ios-v1.0.7/FrankenMix.ipa"
+  },
+  {
+   "name": "FullGram",
+   "src": "laincat::FullGram",
+   "version": "13.3",
+   "downloadURL": "https://github.com/shermanko/FullGram/releases/download/build-3861/Telegram.ipa"
+  },
+  {
+   "name": "GDecrypted",
+   "src": "baka::[系统工具] GDecrypted (2026-12-22)",
+   "version": "1.2.0",
+   "downloadURL": "https://github.com/404turkh/GDecrypted/releases/download/1.2.0/GDecrypted.ipa"
+  },
+  {
+   "name": "GestaltEdit",
+   "src": "baka::[其他] GestaltEdit (2026-12-24)",
+   "version": "3.0.4",
+   "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa"
+  },
+  {
+   "name": "GestaltX",
+   "src": "laincat::GestaltX",
+   "version": "1.2.4",
+   "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.4.ipa"
+  },
+  {
+   "name": "Ghost Remote",
+   "src": "baka::[其他] Ghost Remote (2026-12-28)",
+   "version": "1.7.5",
+   "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-476/GhostRemote-1.7.5-476.ipa"
+  },
+  {
+   "name": "GitHub 商店",
+   "src": "github:dlyuanfen/github-store-ios@v1.2.0",
+   "version": "1.2.0",
+   "downloadURL": "https://github.com/dlyuanfen/github-store-ios/releases/download/v1.2.0/GitHubStore.ipa"
+  },
+  {
+   "name": "GitStore",
+   "src": "github:batmanut801-sketch/GitStore@1.0.15",
+   "version": "1.0.15",
+   "downloadURL": "https://github.com/batmanut801-sketch/GitStore/releases/download/1.0.15/GitStore.ipa"
+  },
+  {
+   "name": "GlassData",
+   "src": "github:Tyty97299/glassdata@v2.0.1",
+   "version": "2.0.1",
+   "downloadURL": "https://github.com/Tyty97299/glassdata/releases/download/v2.0.1/GlassData_v2.0.1.ipa"
+  },
+  {
+   "name": "GlobalRefresh",
+   "src": "altgallery::GlobalRefresh",
+   "version": "1.1.2",
+   "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa"
+  },
+  {
+   "name": "GuoDuo",
+   "src": "altgallery::GuoDuo",
+   "version": "2.3",
+   "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa"
+  },
+  {
+   "name": "Hackers",
+   "src": "altgallery::Hackers",
+   "version": "5.7.0",
+   "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.7.0%2B183/Hackers.ipa"
+  },
+  {
+   "name": "Hassle Kam CN",
+   "src": "github:Daijincy/Hassle-Kam-CN-iOS@v1.1.7",
+   "version": "1.1.7",
+   "downloadURL": "https://github.com/Daijincy/Hassle-Kam-CN-iOS/releases/download/v1.1.7/Hassle-Kam-CN-iOS-unsigned.ipa"
+  },
+  {
+   "name": "Henge",
+   "src": "laincat::Henge",
+   "version": "0.3.0",
+   "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa"
+  },
+  {
+   "name": "HGhub",
+   "src": "github:Kepler16f/HGhub@v1.3.1",
+   "version": "1.3.1",
+   "downloadURL": "https://github.com/Kepler16f/HGhub/releases/download/v1.3.1/HGhub_1.3.1_ios.ipa"
+  },
+  {
+   "name": "HGhubX",
+   "src": "laincat::HGhubX",
+   "version": "3.10.0",
+   "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa"
+  },
+  {
+   "name": "Hoardy",
+   "src": "github:a126800/hoardy-ios@v1.0.1",
+   "version": "1.0.1",
+   "downloadURL": "https://github.com/a126800/hoardy-ios/releases/download/v1.0.1/hoardy-1.0.1-unsigned.ipa"
+  },
+  {
+   "name": "HuaSideload",
+   "src": "baka::[系统工具] huawei-watch-sideload-ios (2026-12-21)",
+   "version": "1.5.4",
+   "downloadURL": "https://github.com/burak4arslan/huawei-watch-sideload-ios/releases/download/v1.5.4/HuaSideload-1.5.4.ipa"
+  },
+  {
+   "name": "iDesk",
+   "src": "baka::[系统工具] iDesk (2026-12-14)",
+   "version": "1.0.0",
+   "downloadURL": "https://github.com/Kryvanta/iDesk/releases/download/v1.0.0/iDesk-1.0.0.ipa"
+  },
+  {
+   "name": "iLoader X",
+   "src": "baka::[其他] iLoaderX (2026-12-26)",
+   "version": "1.8.1",
+   "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.1/iLoaderX.tipa"
+  },
+  {
+   "name": "iosdm",
+   "src": "baka::[网络工具] iosdm (2026-11-22)",
+   "version": "1.0",
+   "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa"
+  },
+  {
+   "name": "iPadn",
+   "src": "laincat::iPadn",
+   "version": "2.3.5",
+   "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa"
+  },
+  {
+   "name": "iPadn 新版",
+   "src": "jls::iPadn",
+   "version": "2.3.5",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v2/iPadn-2.3.5-unsigned.ipa"
+  },
+  {
+   "name": "iRAM+",
+   "src": "altgallery::iRAM+",
+   "version": "1.3.2",
+   "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa"
+  },
+  {
+   "name": "iReloc",
+   "src": "braless::iReloc",
+   "version": "1.1.0",
+   "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa"
+  },
+  {
+   "name": "iSH",
+   "src": "laincat::iSH",
+   "version": "1.3.3",
+   "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa"
+  },
+  {
+   "name": "iTorrent",
+   "src": "laincat::iTorrent",
+   "version": "2.3.0",
+   "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa"
+  },
+  {
+   "name": "i短剧",
+   "src": "altgallery::i短剧",
+   "version": "1.0.38",
+   "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa"
+  },
+  {
+   "name": "Jasmine",
+   "src": "baka::[阅读] jasmine (2023-11-01)",
+   "version": "1.5.5",
+   "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.5.5/jasmine-v1.5.5-nosign.ipa"
+  },
+  {
+   "name": "Jellume",
+   "src": "altgallery::Jellume",
+   "version": "1.30.4",
+   "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.4%2B160-g63705b967398/Jellume-1.30.4-ios-unsigned.ipa"
+  },
+  {
+   "name": "Kazumi",
+   "src": "laincat::Kazumi",
+   "version": "2.5.2",
+   "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa"
+  },
+  {
+   "name": "Kazumi-Swift",
+   "src": "altgallery::Kazumi-Swift",
+   "version": "3.2.2",
+   "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa"
+  },
+  {
+   "name": "keneI Nest",
+   "src": "github:pjfbdjpb5r-alt/keneI-Nest@ios-v1.4",
+   "version": "v1.4",
+   "downloadURL": "https://github.com/pjfbdjpb5r-alt/keneI-Nest/releases/download/ios-v1.4/keneINest-ios-v1.4-unsigned.ipa"
+  },
+  {
+   "name": "Kite Maps",
+   "src": "github:MatteoFX1/kite-maps@v0.9.2",
+   "version": "0.9.2",
+   "downloadURL": "https://github.com/MatteoFX1/kite-maps/releases/download/v0.9.2/Kite.ipa"
+  },
+  {
+   "name": "Klover",
+   "src": "baka::[阅读] Klover-Kavita-IOS (2026-12-27)",
+   "version": "1.0.1",
+   "downloadURL": "https://github.com/AnRomanianGuy/Klover-Kavita-IOS/releases/download/v1.0.1/Klover-1.0.1.ipa"
+  },
+  {
+   "name": "KMusic",
+   "src": "laincat::KMusic",
+   "version": "2.3.0",
+   "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa"
+  },
+  {
+   "name": "Koma",
+   "src": "github:yizhimao213/koma@v0.1.0",
+   "version": "0.1.0",
+   "downloadURL": "https://github.com/yizhimao213/koma/releases/download/v0.1.0/Koma.ipa"
+  },
+  {
+   "name": "Ksign",
+   "src": "github:Nyasami/Ksign@v1.6",
+   "version": "1.6",
+   "downloadURL": "https://github.com/Nyasami/Ksign/releases/download/v1.6/Ksign.ipa"
+  },
+  {
+   "name": "Kumone",
+   "src": "laincat::Kumone",
+   "version": "0.4.2",
+   "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa"
+  },
+  {
+   "name": "LaunchShield",
+   "src": "github:soci-art/LaunchShield@v0.4.5",
+   "version": "0.4.5",
+   "downloadURL": "https://github.com/soci-art/LaunchShield/releases/download/v0.4.5/LaunchShield-0.4.5-unsigned.ipa"
+  },
+  {
+   "name": "LightNovelShelf",
+   "src": "laincat::LightNovelShelf",
+   "version": "1.13.3",
+   "downloadURL": "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.3/app-ios-unsigned.ipa"
+  },
+  {
+   "name": "LiLite",
+   "src": "altgallery::LiLite",
+   "version": "1.0.80",
+   "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.80/LiLite-1.0.80-unsigned.ipa"
+  },
+  {
+   "name": "Lily",
+   "src": "baka::[影音] Lily-ios (2026-12-22)",
+   "version": "1.1.0",
+   "downloadURL": "https://github.com/Visxoz/Lily-ios/releases/download/v1.1.0/Lily.ipa"
+  },
+  {
+   "name": "LiquidGlassHelper",
+   "src": "altgallery::LiquidGlassHelper",
+   "version": "1.0.6",
+   "downloadURL": "https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.6/LiquidGlassHelper-1.0.6.ipa"
+  },
+  {
+   "name": "LiquidMusic",
+   "src": "github:bain46299-creator/LiquidMusic-iOS@v1.1.6",
+   "version": "1.1.6",
+   "downloadURL": "https://github.com/bain46299-creator/LiquidMusic-iOS/releases/download/v1.1.6/LiquidMusic-1.1.6-unsigned.ipa"
+  },
+  {
+   "name": "Livebox",
+   "src": "baka::[系统工具] Livebox (2026-12-19)",
+   "version": "2.9.6",
+   "downloadURL": "https://github.com/noneedtobesad7-sketch/Livebox/releases/download/v2.9.6/Livebox-2.9.6-unsigned.ipa"
+  },
+  {
+   "name": "Local Typeless",
+   "src": "github:hyc1743/local-typeless@v0.1.1",
+   "version": "0.1.1",
+   "downloadURL": "https://github.com/hyc1743/local-typeless/releases/download/v0.1.1/LocalTypeless-0.1.1-unsigned.ipa"
+  },
+  {
+   "name": "Locus",
+   "src": "altgallery::Locus",
+   "version": "1.0.3",
+   "downloadURL": "https://github.com/ChrisMack32/Locus/releases/download/v1.0.3/Locus-1.0.3.ipa"
+  },
+  {
+   "name": "LoopSign 回环签",
+   "src": "github:kar-liang/LoopSign@v0.3.0",
+   "version": "0.3.0",
+   "downloadURL": "https://github.com/kar-liang/LoopSign/releases/download/v0.3.0/LoopSign-0.3.0-unsigned.ipa"
+  },
+  {
+   "name": "Loxis",
+   "src": "github:geclon/Loxis@v1.0.0-beta.3",
+   "version": "1.0.0-beta.3",
+   "downloadURL": "https://github.com/geclon/Loxis/releases/download/v1.0.0-beta.3/Loxis.ipa"
+  },
+  {
+   "name": "Luma Music",
+   "src": "altgallery::Luma Music",
+   "version": "1.0",
+   "downloadURL": "https://github.com/GimGyumin/Luma-Music/releases/download/v1.0.0-rc4/Luma-1.0-RC4.ipa"
+  },
+  {
+   "name": "LumenTV",
+   "src": "github:ItsA13c/LumenTV@v1.0.0",
+   "version": "1.0.0",
+   "downloadURL": "https://github.com/ItsA13c/LumenTV/releases/download/v1.0.0/LumenTV-1.0.0-unsigned.ipa"
+  },
+  {
+   "name": "LumiTV",
+   "src": "github:m17y/LumiTV@v1.2.21",
+   "version": "1.2.21",
+   "downloadURL": "https://github.com/m17y/LumiTV/releases/download/v1.2.21/LumiTV-iOS-1.2.21-unsigned.ipa"
+  },
+  {
+   "name": "Lyrenne",
+   "src": "baka::[影音] Lyrenne-iPad (2026-12-28)",
+   "version": "0.8.0",
+   "downloadURL": "https://github.com/Doctordefector/Lyrenne-iPad/releases/download/v0.8.0/Lyrenne-0.8.0.ipa"
+  },
+  {
+   "name": "MambaKey",
+   "src": "baka::[其他] mambakey (2026-12-28)",
+   "version": "1.9.22",
+   "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.22/MambaKey_v1.9.22_iOS_b26122812_unsigned.ipa"
+  },
+  {
+   "name": "MarcoMovie",
+   "src": "laincat::MarcoMovie",
+   "version": "0.9.4",
+   "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.4/MarcoMovie-0.9.4-ios-iphone-ipad-unsigned.ipa"
+  },
+  {
+   "name": "MD3Music",
+   "src": "altgallery::MD3Music",
+   "version": "6.4.1",
+   "downloadURL": "https://github.com/EPXiaohua/MD3Music-iOS/releases/download/v6.4.1%2B56/MD3Music-3D-unsigned.ipa"
+  },
+  {
+   "name": "MeloX",
+   "src": "laincat::MeloX",
+   "version": "2.0",
+   "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-unsigned.ipa"
+  },
+  {
+   "name": "MetricMeasurement",
+   "src": "jls::MetricMeasurement",
+   "version": "0.1.0",
+   "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa"
+  },
+  {
+   "name": "MiniWatts",
+   "src": "laincat::MiniWatts",
+   "version": "1.8.0",
+   "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa"
+  },
+  {
+   "name": "MIOS Flasher",
+   "src": "github:xmgzxmgz/mios-flasher-ios@v1.7.1",
+   "version": "1.7.1",
+   "downloadURL": "https://github.com/xmgzxmgz/mios-flasher-ios/releases/download/v1.7.1/MiOSFlasher-1.7.1-adhoc-hotspot.ipa"
+  },
+  {
+   "name": "Mirarr",
+   "src": "laincat::Mirarr",
+   "version": "3.3.7",
+   "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.7/mirarr.ipa"
+  },
+  {
+   "name": "MLoc",
+   "src": "jls::MLoc",
+   "version": "1.4",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v56/MLoc_1.4.ipa"
+  },
+  {
+   "name": "Mori",
+   "src": "altgallery::Mori",
+   "version": "4.10.0",
+   "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa"
+  },
+  {
+   "name": "Mornye",
+   "src": "laincat::Mornye",
+   "version": "5.6.1",
+   "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.1/Mornye-v5.6.1-ios-unsigned.ipa"
+  },
+  {
+   "name": "MOTO-HUB",
+   "src": "github:vincenzobpt/MOTO-HUB-IOS-releases@v1.38.4",
+   "version": "1.38.4",
+   "downloadURL": "https://github.com/vincenzobpt/MOTO-HUB-IOS-releases/releases/download/v1.38.4/MOTO-HUB-iOS.ipa"
+  },
+  {
+   "name": "MoviePilot",
+   "src": "baka::[其他] MoviePilot (2026-12-27)",
+   "version": "2.2.1",
+   "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-ios-legacy-unsigned.ipa"
+  },
+  {
+   "name": "MoviePilotLite",
+   "src": "laincat::MoviePilotLite",
+   "version": "1.3.3",
+   "downloadURL": "https://github.com/singleton-altman/MoviePilotLite/releases/download/release-v1.3.3-2026-12-04/ios-v1.3.3-2026-12-04.ipa"
+  },
+  {
+   "name": "MTune",
+   "src": "github:WeiDongTang/MTune-iOS@v2.1.1-build20",
+   "version": "2.1.1-build20",
+   "downloadURL": "https://github.com/WeiDongTang/MTune-iOS/releases/download/v2.1.1-build20/MTune-unsigned-v2.1.1-build20.ipa"
+  },
+  {
+   "name": "MusicDL",
+   "src": "laincat::MusicDL",
+   "version": "1.1.13",
+   "downloadURL": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-ios-unsigned.ipa"
+  },
+  {
+   "name": "MyDouyin",
+   "src": "laincat::MyDouyin",
+   "version": "0.4.22",
+   "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.22/mydouyin-ios-0.4.22-unsigned.ipa"
+  },
+  {
+   "name": "Netcatty",
+   "src": "github:wxte/Netcatty-iOS@v0.1.0-alpha.4",
+   "version": "0.1.0-alpha.4",
+   "downloadURL": "https://github.com/wxte/Netcatty-iOS/releases/download/v0.1.0-alpha.4/Netcatty-iOS-unsigned.ipa"
+  },
+  {
+   "name": "NinebotMirror",
+   "src": "github:caihm98/ninebot-mirror@v1.1.1",
+   "version": "1.1.1",
+   "downloadURL": "https://github.com/caihm98/ninebot-mirror/releases/download/v1.1.1/NinebotMirror-1.1.1-build4-unsigned.ipa"
+  },
+  {
+   "name": "Novelia",
+   "src": "baka::[阅读] novelia-swift (2026-12-11)",
+   "version": "1.7.1",
+   "downloadURL": "https://github.com/Guanine000/novelia-swift/releases/download/v1.7.1/novelia-1.7.1-build258-ios15-unsigned.ipa"
+  },
+  {
+   "name": "OmniDive",
+   "src": "github:dragonemprorx90/omnidive@v1.5.1",
+   "version": "1.5.1",
+   "downloadURL": "https://github.com/dragonemprorx90/omnidive/releases/download/v1.5.1/OmniDive.ipa"
+  },
+  {
+   "name": "Onside TV",
+   "src": "baka::[影音] OnsideTV (2026-02-03)",
+   "version": "2.3",
+   "downloadURL": "https://github.com/mongoosemonke504/OnsideTV/releases/download/V2.3/Nebulo_V2.3_Backup.ipa"
+  },
+  {
+   "name": "Opaline",
+   "src": "laincat::Opaline",
+   "version": "1.13.0",
+   "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa"
+  },
+  {
+   "name": "Open Screen Sharing",
+   "src": "altgallery::Open Screen Sharing",
+   "version": "1.1.1",
+   "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa"
+  },
+  {
+   "name": "Apparition",
+   "src": "baka::[系统工具] Apparition (2026-12-05)",
+   "version": "1.2.3",
+   "downloadURL": "https://github.com/illixion/Apparition/releases/download/v1.2.3/Apparition-1.2.3-iOS.ipa"
+  },
+  {
+   "name": "CarLyrics",
+   "src": "github:ItsDavit/carlyrics@v1.0",
+   "version": "1.0",
+   "downloadURL": "https://github.com/ItsDavit/carlyrics/releases/download/v1.0/CarLyrics.ipa"
+  },
+  {
+   "name": "OpenParsec",
+   "src": "laincat::OpenParsec",
+   "version": "2.1.0",
+   "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa"
+  },
+  {
+   "name": "Orca",
+   "src": "altgallery::Orca",
+   "version": "0.2.1",
+   "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa"
+  },
+  {
+   "name": "Orchard",
+   "src": "laincat::Orchard",
+   "version": "0.2",
+   "downloadURL": "https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa"
+  },
+  {
+   "name": "Paper Comic Reader",
+   "src": "baka::[阅读] paper-comic-reader (2026-12-26)",
+   "version": "1.4.7",
+   "downloadURL": "https://github.com/Wiredframe/paper-comic-reader/releases/download/v1.4.7/PaperComicReader-1.4.7.ipa"
+  },
+  {
+   "name": "Pexiov",
+   "src": "github:Akina114/Pexiov-iOS@v2.3.0",
+   "version": "2.3.0",
+   "downloadURL": "https://github.com/Akina114/Pexiov-iOS/releases/download/v2.3.0/Pexiov-2.3.0-unsigned.ipa"
+  },
+  {
+   "name": "Phonebox for iOS",
+   "src": "github:boyjeffrey95698-lgtm/Phonebox-for-iOS@v0.1.7",
+   "version": "0.1.7",
+   "downloadURL": "https://github.com/boyjeffrey95698-lgtm/Phonebox-for-iOS/releases/download/v0.1.7/Phonebox-for-iOS-0.1.7-unsigned.ipa"
+  },
+  {
+   "name": "PicaComic",
+   "src": "laincat::PicaComic",
+   "version": "5.1.3",
+   "downloadURL": "https://github.com/ccbkv/PicaComic/releases/download/5.1.3/PicaComic-5.1.3-app-ios-build_no_sign.ipa"
+  },
+  {
+   "name": "Pikapika",
+   "src": "altgallery::Pikapika",
+   "version": "1.8.32",
+   "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa"
+  },
+  {
+   "name": "Pilah",
+   "src": "github:LeebSite/PilahApp@v0.5.0",
+   "version": "0.5.0",
+   "downloadURL": "https://github.com/LeebSite/PilahApp/releases/download/v0.5.0/Pilah-unsigned.ipa"
+  },
+  {
+   "name": "PiliNara",
+   "src": "altgallery::PiliNara",
+   "version": "2.2.2",
+   "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.2/PiliNara_ios_2.2.2%2B6344.ipa"
+  },
+  {
+   "name": "PiliPod",
+   "src": "baka::[影音] PiliPod (2026-12-28)",
+   "version": "0.4.3",
+   "downloadURL": "https://github.com/BPTPW/PiliPod/releases/download/0.4.3/PiliPod.0.4.3%2B505.ipa"
+  },
+  {
+   "name": "Pinna",
+   "src": "github:ZASAonSK/Pinna@v1.12.2.1",
+   "version": "1.12.2.1",
+   "downloadURL": "https://github.com/ZASAonSK/Pinna/releases/download/v1.12.2.1/Pinna.ipa"
+  },
+  {
+   "name": "PiPixiv",
+   "src": "baka::[阅读] PiPixiv (2026-12-28)",
+   "version": "2.9.3",
+   "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.3/PiPixiv-v2.9.3-ios.ipa"
+  },
+  {
+   "name": "PixAP",
+   "src": "laincat::PixAP",
+   "version": "3.0.3",
+   "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa"
+  },
+  {
+   "name": "Pixiv-SwiftUI",
+   "src": "laincat::Pixiv-SwiftUI",
+   "version": "0.17.2",
+   "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa"
+  },
+  {
+   "name": "Placard",
+   "src": "laincat::Placard",
+   "version": "2.0.3",
+   "downloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa"
+  },
+  {
+   "name": "Plozz",
+   "src": "baka::[影音] Plozz (2026-12-23)",
+   "version": "1.0",
+   "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/081/Plozz-ios-unsigned.ipa"
+  },
+  {
+   "name": "Polaris",
+   "src": "altgallery::Polaris",
+   "version": "0.6.0",
+   "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.6.0/polaris-v0.6.0-unsigned.ipa"
+  },
+  {
+   "name": "Prisim",
+   "src": "baka::[其他] PrisimBrowser (2026-12-17)",
+   "version": "1.0.4.1",
+   "downloadURL": "https://github.com/Alzaden/PrisimBrowser/releases/download/v1.0.4.1/Prisim-v1.0.4.1-Old-UI.ipa"
+  },
+  {
+   "name": "Proxly",
+   "src": "github:CanMoqiu/Proxly@v26.14.0",
+   "version": "26.14.0",
+   "downloadURL": "https://github.com/CanMoqiu/Proxly/releases/download/v26.14.0/Proxly-iOS-26.14.ipa"
+  },
+  {
+   "name": "PureLive",
+   "src": "altgallery::PureLive",
+   "version": "3.1.19",
+   "downloadURL": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa"
+  },
+  {
+   "name": "qBitControl",
+   "src": "altgallery::qBitControl",
+   "version": "1.4.1",
+   "downloadURL": "https://github.com/Michael-128/qBitControl/releases/download/release-1.4.1/qBitControl.ipa"
+  },
+  {
+   "name": "RaccoonBuddy",
+   "src": "github:xpeb/RaccoonBuddy@v1.0",
+   "version": "1.0",
+   "downloadURL": "https://github.com/xpeb/RaccoonBuddy/releases/download/v1.0/RaccoonBuddy.ipa"
+  },
+  {
+   "name": "Radar",
+   "src": "baka::[网络工具] Radar-ios (2026-11-21)",
+   "version": "1.0.0",
+   "downloadURL": "https://github.com/zrtnb6/Radar-ios/releases/download/v1.0.0/Radar-ios-1.0.0-unsigned.ipa"
+  },
+  {
+   "name": "Recon Bolt Revived",
+   "src": "laincat::Recon Bolt Revived",
+   "version": "2.7.1",
+   "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.7.1/Recon_Bolt-v2.7.1-Widgets.ipa"
+  },
+  {
+   "name": "ReelFlow",
+   "src": "laincat::ReelFlow",
+   "version": "5.2.5",
+   "downloadURL": "https://github.com/Darklessing/ReelFlow/releases/download/v5.2.5%2B261225/ReelFlow-v5.2.5%2B261225-ios-unsigned.ipa"
+  },
+  {
+   "name": "RepoPocket",
+   "src": "altgallery::RepoPocket",
+   "version": "1.2.9",
+   "downloadURL": "https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa"
+  },
+  {
+   "name": "Roam Control",
+   "src": "laincat::Roam Control",
+   "version": "0.9.9",
+   "downloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa"
+  },
+  {
+   "name": "RoleChat",
+   "src": "github:xVanDat/RoleChat@v1.1",
+   "version": "1.1",
+   "downloadURL": "https://github.com/xVanDat/RoleChat/releases/download/v1.1/RoleChat.ipa"
+  },
+  {
+   "name": "Roost",
+   "src": "github:yescomputer/Roost@v1.8.0",
+   "version": "1.8.0",
+   "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.8.0/Roost-v1.8.0-unsigned.ipa"
+  },
+  {
+   "name": "RoyM音乐",
+   "src": "github:roysion/RoyM-Music@v2.7.0",
+   "version": "2.7.0",
+   "downloadURL": "https://github.com/roysion/RoyM-Music/releases/download/v2.7.0/RoyM-Music-2.7.0-unsigned.ipa"
+  },
+  {
+   "name": "RyukSign",
+   "src": "altgallery::RyukSign",
+   "version": "4.8.0",
+   "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa"
+  },
+  {
+   "name": "Samae",
+   "src": "baka::[系统工具] Samae (2026-12-27)",
+   "version": "3.0.2",
+   "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa"
+  },
+  {
+   "name": "ServerBox",
+   "src": "baka::[其他] ServerBox (2026-12-24)",
+   "version": "1.0.2209",
+   "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2209/ServerBox_v1.0.2209_NoSign.ipa"
+  },
+  {
+   "name": "Shazarr",
+   "src": "github:cstaelen/shazarr@v0.3.10",
+   "version": "0.3.10",
+   "downloadURL": "https://github.com/cstaelen/shazarr/releases/download/v0.3.10/shazarr-unsigned.ipa"
+  },
+  {
+   "name": "Shirox",
+   "src": "altgallery::Shirox",
+   "version": "1.0.6",
+   "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa"
+  },
+  {
+   "name": "SideInstaller",
+   "src": "baka::[其他] SideInstaller (2026-12-28)",
+   "version": "2.7.3",
+   "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.3/SideInstaller.ipa"
+  },
+  {
+   "name": "SideKick",
+   "src": "github:huzaifah1530-bot/SideKick@v0.11.0",
+   "version": "0.11.0",
+   "downloadURL": "https://github.com/huzaifah1530-bot/SideKick/releases/download/v0.11.0/SideKick.ipa"
+  },
+  {
+   "name": "语音计算器",
+   "src": "jls::语音计算器",
+   "version": "1.4",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v73/VoiceCalculator-1.4.ipa"
+  },
+  {
+   "name": "WQ Files巨魔版",
+   "src": "jls::WQFiles",
+   "version": "0.9.95",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v85/WQFiles_0.9.95.ipa"
+  },
+  {
+   "name": "lara-f2",
+   "src": "jls::lara-f2",
+   "version": "1.0.31",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v76/lara-f2_1.0.31.ipa"
+  },
+  {
+   "name": "SnapEdit",
+   "src": "baka::[其他] SnapEdit (2026-12-26)",
+   "version": "6.35",
+   "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/SnapEdit_6.35_Pro_%40thisismanpreets_apptesters.org.ipa"
+  },
+  {
+   "name": "IPCCWatch",
+   "src": "jls::IPCC守卫",
+   "version": "5.4.0",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v78/IPCCWatch-5.4.0.ipa"
+  },
+  {
+   "name": "抖多",
+   "src": "baka::[其他] DouDuo (2026-12-25)",
+   "version": "3.3.0",
+   "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa"
+  },
+  {
+   "name": "果多",
+   "src": "laincat::果多",
+   "version": "2.3",
+   "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa"
+  },
+  {
+   "name": "3uFPSync",
+   "src": "jls::3uFPSync-iOS",
+   "version": "1.0.9",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v80/3uFPSync-iOS-1.0.9-unsigned.ipa"
+  },
+  {
+   "name": "Awe",
+   "src": "jls::Awe",
+   "version": "1.1.1",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v79/Awe_1.1.1.ipa"
+  },
+  {
+   "name": "红果",
+   "src": "jls::红果果 第三方红果",
+   "version": "1.3.81",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v81/Hongguo-1.3.81-115-unsigned.ipa"
+  },
+  {
+   "name": "PiliPlus",
+   "src": "laincat::PiliPlus",
+   "version": "2.2.2",
+   "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa"
+  },
+  {
+   "name": "Cyanide",
+   "src": "jls::Cyanide",
+   "version": "2.0.7-beta5",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v83/Cyanide-2.0.7-beta5.ipa"
+  },
+  {
+   "name": "酷安",
+   "src": "braless::酷安",
+   "version": "1.35.0",
+   "downloadURL": "https://github.com/daimiaopeng/coolapk-desktop/releases/download/v1.35.0/coolapk-v1.35.0-ios-arm64-unsigned.ipa"
+  },
+  {
+   "name": "iBox",
+   "src": "baka::[其他] iBox_2.1.8 (2024-10-30)",
+   "version": "2.1.8",
+   "downloadURL": "https://wp.iosqh.top/d/iOS%E8%B5%84%E6%BA%90%E4%B8%93%E5%8C%BA/iBox_2.1.8.ipa?sign=X7WVcj-yfBERr_tkbkQli9XkUCKjyJLJb6YJPvnZ7i0%3D%3A0"
+  },
+  {
+   "name": "玻璃大王",
+   "src": "baka::[其他] GlassKing (2026-12-28)",
+   "version": "1.2.2",
+   "downloadURL": "https://github.com/talltze/GlassKing/releases/download/v1.2.2/GlassKing.ipa"
+  },
+  {
+   "name": "FilzaJailed27",
+   "src": "baka::[系统工具] FilzaJailed27 (2026-12-28)",
+   "version": "3.8",
+   "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.8/FilzaJailed27.ipa"
+  },
+  {
+   "name": "Eider",
+   "src": "baka::[系统工具] eider (2026-12-28)",
+   "version": "0.2.3",
+   "downloadURL": "https://github.com/ayush5harma/eider/releases/download/v0.2.3/Eider-iOS-0.2.3.ipa"
+  },
+  {
+   "name": "ryP0",
+   "src": "baka::[其他] ryP0 (2026-11-12)",
+   "version": "2.3.2",
+   "downloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa"
+  },
+  {
+   "name": "SideStore",
+   "src": "laincat::SideStore",
+   "version": "0.7.0-20261027.1507+cd260851",
+   "downloadURL": "https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa"
+  },
+  {
+   "name": "Signer",
+   "src": "baka::[系统工具] signer (2026-12-27)",
+   "version": "0.3.2",
+   "downloadURL": "https://github.com/llamajose/signer/releases/download/v0.3.2/Signer-0.3.2-unsigned.ipa"
+  },
+  {
+   "name": "Silverphase",
+   "src": "laincat::Silverphase",
+   "version": "1.1.1",
+   "downloadURL": "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa"
+  },
+  {
+   "name": "Simple Live",
+   "src": "jls::SimpleLive",
+   "version": "1.13.5",
+   "downloadURL": "https://github.com/jinleishi92-ctrl/ios-source/releases/download/apps-v48/SimpleLive-iOS-v1.13.5-unsigned.ipa"
+  },
+  {
+   "name": "Spektra Cam",
+   "src": "baka::[游戏] SpektraCam (2026-12-28)",
+   "version": "2.2.5",
+   "downloadURL": "https://github.com/HLyu3/SpektraCam/releases/download/v2.2.5/SpektraCam-2.2.5-unsigned.ipa"
+  },
+  {
+   "name": "Spotube 6",
+   "src": "laincat::Spotube 6",
+   "version": "1.0",
+   "downloadURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa"
+  },
+  {
+   "name": "StikDebug",
+   "src": "laincat::StikDebug",
+   "version": "3.4.0",
+   "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa"
+  },
+  {
+   "name": "Swift C001APK",
+   "src": "braless::Swift C001APK",
+   "version": "3.0.0",
+   "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-v3.0.0-unsigned.ipa"
+  },
+  {
+   "name": "Swiftlili",
+   "src": "baka::[影音] Swiftlili (2026-12-28)",
+   "version": "2.2.1",
+   "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.1/Swiftlili-2.2.1-iOS.ipa"
+  },
+  {
+   "name": "SwiftPili",
+   "src": "baka::[影音] SwiftPili (2026-12-27)",
+   "version": "1.1.0",
+   "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0/SwiftPili-v1.1.0.ipa"
+  }
+ ],
+ "missing": [
+  "WCLiquidGlass.dylib",
+  "WeChatiPad登陆.dylib",
+  "Mac小助手",
+  "快手插件",
+  "黄白助手",
+  "Shadowrocket",
+  "TKFullscreen",
+  "Loon",
+  "DyKit",
+  "抖音侧边底栏",
+  "Loon巨魔版",
+  "小红书插件合集",
+  "AntForest",
+  "小红书红薯液态",
+  "小红书",
+  "快手",
+  "快手赛博版",
+  "Debs",
+  "appicondance",
+  "iosdump",
+  "UU远程",
+  "SenPlayer",
+  "抖音插件合集",
+  "Lifestack",
+  "元书输入法",
+  "Cookie",
+  "kiokuyomi",
+  "appicondance-arm64e",
+  "Minis",
+  "ChatGPTEncoreFix-roothide",
+  "ChatGPTEncoreFix-rootless",
+  "Doka相机",
+  "3106",
+  "AltBridge",
+  "Antigravity 汉化版",
+  "Bluebox",
+  "Bookself",
+  "CF优选",
+  "DF Download Manager",
+  "Eroko",
+  "Icarus",
+  "IPA Icons",
+  "JM Reader",
+  "Ledger",
+  "LibreTV",
+  "Lyric Float",
+  "MOM",
+  "MyVPN",
+  "NeonPlayer",
+  "NS Connect",
+  "Oni",
+  "Clash回环版",
+  "eLoader",
+  "Ferro",
+  "NHShelf",
+  "OpenCode",
+  "OpenCode Mobile",
+  "OSM",
+  "ReelMix",
+  "RemoteDesk",
+  "iPlayer",
+  "SiriProMax arm64",
+  "SiriProMax arm64e",
+  "FakeVersion",
+  "DYYY++",
+  "DyKit roothide",
+  "DyKit rootless",
+  "DYYY302",
+  "Stash",
+  "Loon TF",
+  "Echo",
+  "Quantumult X",
+  "AirBridge",
+  "Dots Bridge",
+  "n2n LAN",
+  "Skerry",
+  "Smart Reminder",
+  "Sonalis",
+  "Songloft",
+  "Sonora",
+  "Spanani Store",
+  "SSH终端",
+  "StarFall",
+  "StarScout",
+  "SteveCFDNS",
+  "StreamLink",
+  "Harbor"
+ ],
+ "notes": {
+  "Harbor": "上游仓库 dynnx/pier-ios 已 404，目录里的 Harbor-iOS v1.7.0 链接失效"
+ },
+ "included": 239,
+ "missingCount": 87
+}
