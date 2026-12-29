@@ -1,0 +1,92 @@
+{
+ "Bluebox": [
+  "aloosely/bluebox",
+  "ipa-1.4.2",
+  "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.2/Bluebox-1.4.2.ipa"
+ ],
+ "Bookself": [
+  "dkleo11/Bookself",
+  "v1.2.1",
+  "https://github.com/dkleo11/Bookself/releases/download/v1.2.1/Bookself-1.2.1.ipa"
+ ],
+ "IPA Icons": [
+  "ItsA13c/ipa-icons-ios",
+  "v1.0.1",
+  "https://github.com/ItsA13c/ipa-icons-ios/releases/download/v1.0.1/IPAIcons.ipa"
+ ],
+ "Lyric Float": [
+  "TristanSibug/LyricFloat",
+  "v2.0.0",
+  "https://github.com/TristanSibug/LyricFloat/releases/download/v2.0.0/LyricFloat.ipa"
+ ],
+ "NeonPlayer": [
+  "kcijseries/NeonPlayer-iOS",
+  "v2.1.0",
+  "https://github.com/kcijseries/NeonPlayer-iOS/releases/download/v2.1.0/NeonPlayer-unsigned.ipa"
+ ],
+ "eLoader": [
+  "czmoku/eLoader",
+  "v0.2.0",
+  "https://github.com/czmoku/eLoader/releases/download/v0.2.0/eLoader.ipa"
+ ],
+ "Ferro": [
+  "lisdassdasdasd/ferro-phone-ios",
+  "ios-unsigned",
+  "https://github.com/lisdassdasdasd/ferro-phone-ios/releases/download/ios-unsigned/ferro-unsigned.ipa"
+ ],
+ "ReelMix": [
+  "Tyty97299/reelmix",
+  "v1.0.8",
+  "https://github.com/Tyty97299/reelmix/releases/download/v1.0.8/MediaPics_v1.0.8.ipa"
+ ],
+ "n2n LAN": [
+  "zgs7157/n2n-lan-ios",
+  "v1.1.0",
+  "https://github.com/zgs7157/n2n-lan-ios/releases/download/v1.1.0/N2NLanShare-unsigned.ipa"
+ ],
+ "Sonalis": [
+  "giulio177/sonalis-ios",
+  "v0.1.14",
+  "https://github.com/giulio177/sonalis-ios/releases/download/v0.1.14/Sonalis.ipa"
+ ],
+ "Spanani Store": [
+  "spananide/spanani-store",
+  "v0.15.0",
+  "https://github.com/spananide/spanani-store/releases/download/v0.15.0/spanani-Store.ipa"
+ ],
+ "SteveCFDNS": [
+  "zxfccmm4/SteveCFDNS",
+  "v1.2.1",
+  "https://github.com/zxfccmm4/SteveCFDNS/releases/download/v1.2.1/SteveCFDNS_v1.2.1.ipa"
+ ],
+ "T3 Code Nitro": [
+  "Nichokas/t3code-nitro-ipa",
+  "build-24515",
+  "https://github.com/Nichokas/t3code-nitro-ipa/releases/download/build-24515/T3CodeNitro-1.0.24515.ipa"
+ ],
+ "TailRemote": [
+  "roysion/tailremote-ios",
+  "v1.1.0",
+  "https://github.com/roysion/tailremote-ios/releases/download/v1.1.0/TailRemote-unsigned.ipa"
+ ],
+ "TreeNB 树应用": [
+  "SheldonJoO/TreeNB",
+  "v1.4.9",
+  "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.9/TreeNB-202612211205-unsigned.ipa"
+ ],
+ "TVS": [
+  "yuluoos/TVBox-tvs",
+  "v1.3.0",
+  "https://github.com/yuluoos/TVBox-tvs/releases/download/v1.3.0/tvs-selfsign-1.3.0.ipa"
+ ],
+ "Uaena Music": [
+  "IU19930516YPF/uaena-music",
+  "v0.6.27",
+  "https://github.com/IU19930516YPF/uaena-music/releases/download/v0.6.27/UaenaMusic-0.6.27-iPad.ipa"
+ ],
+ "VelaIPA": [
+  "qiusan108/VelaIPA",
+  "v0.1.19",
+  "https://github.com/qiusan108/VelaIPA/releases/download/v0.1.19/VelaIPA-v0.1.19-unsigned.ipa"
+ ]
+}

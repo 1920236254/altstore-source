@@ -10,6 +10,7 @@ on:
     paths:
       - scripts/build_shihou_unlocked.py
       - scripts/build_shihou_usable.py
+      - scripts/shihou_picks_v2.json
       - .github/workflows/update-shihou-source.yml
 
 permissions:
@@ -38,7 +39,15 @@ jobs:
           python-version: "3.12"
 
       - name: Build shihou unlocked AltStore source
-        run: python scripts/build_shihou_unlocked.py
+        run: |
+          python - <<'PY'
+          import json, runpy, sys
+          sys.path.insert(0, 'scripts')
+          import build_shihou_usable as U
+          extra = json.load(open('scripts/shihou_picks_v2.json', encoding='utf-8'))
+          U.GITHUB_PICKS.update({k: v for k, v in extra.items() if k not in U.GITHUB_PICKS})
+          runpy.run_path('scripts/build_shihou_unlocked.py', run_name='__main__')
+          PY
 
       - name: Commit shihou unlocked sources
         run: |
