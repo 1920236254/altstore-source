@@ -568,11 +568,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.8.11-r2",
-          "date": "2025-05-20T13:56:35Z",
+          "version": "0.9-r223",
+          "date": "2026-12-29T19:40:57Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.8.11-r2/Paperback.ipa",
-          "size": 13597210,
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.9-r223/Paperback.ipa",
+          "size": 21596658,
           "minOSVersion": "13.0"
         }
       ],
@@ -675,6 +675,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Paperback 0.9-r223",
+      "identifier": "dev.faizandurrani.moe.paperback.app@0.9-r223",
+      "caption": "开源电子书 / 漫画阅读器",
+      "date": "2026-12-29T19:40:57Z",
+      "appID": "dev.faizandurrani.moe.paperback.app"
+    },
     {
       "title": "Madeira 0.3.31",
       "identifier": "com.willfaust.madeora@0.3.31",
