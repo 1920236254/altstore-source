@@ -61,9 +61,27 @@
  },
  {
   "name": "小红书红薯液态",
-  "version": "9.61",
+  "version": "9.61.2",
   "type": 0,
   "reason": "no-candidate"
+ },
+ {
+  "name": "小红书",
+  "version": "9.61",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "快手",
+  "version": "14.11.40",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "红果短剧",
+  "version": "7.5.1",
+  "type": 0,
+  "reason": "all-links-failed"
  },
  {
   "name": "快手赛博版",
@@ -102,10 +120,22 @@
   "reason": "all-links-failed"
  },
  {
+  "name": "彩云天气Pro",
+  "version": "7.65.0",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
   "name": "appicondance-arm64e",
   "version": "0.1.2",
   "type": 1,
   "reason": "no-candidate"
+ },
+ {
+  "name": "番茄小说",
+  "version": "7.5.1",
+  "type": 0,
+  "reason": "all-links-failed"
  },
  {
   "name": "ChatGPTEncoreFix-roothide",
@@ -124,6 +154,12 @@
   "version": "2.13.4",
   "type": 0,
   "reason": "no-candidate"
+ },
+ {
+  "name": "Animeko",
+  "version": "6.5.0",
+  "type": 0,
+  "reason": "all-links-failed"
  },
  {
   "name": "Antigravity 汉化版",
@@ -294,10 +330,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "AirBridge",
-  "version": "0.4.13",
+  "name": "iBox",
+  "version": "2.5.2",
   "type": 0,
-  "reason": "no-candidate"
+  "reason": "all-links-failed"
  },
  {
   "name": "Dots Bridge",
@@ -357,6 +393,4368 @@
   "name": "TumoCompanion",
   "version": "1.13.4",
   "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "VideoParse 快析",
+  "version": "1.6.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "WowType",
+  "version": "16.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "XMGO",
+  "version": "0.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Yatse Remote",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Yorin 夜輪",
+  "version": "0.23.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Z-Library",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ZEENO",
+  "version": "1.0.60",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "互传 HooTransfer",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "亨泰之神",
+  "version": "2.1.30",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "人情簿",
+  "version": "1.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "仪表投屏 DashCast",
+  "version": "1.0.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "净窗",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "去OreUI打包",
+  "version": "1.10.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "听屿 TingYu",
+  "version": "4.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "听歌能弹",
+  "version": "1.5.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "哈威工具箱",
+  "version": "3.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "墨阅",
+  "version": "0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "声浪音乐",
+  "version": "3.5.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "天使动漫 TSDM",
+  "version": "1.71.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "奇瑞车控",
+  "version": "1.2.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "媒体魔盒",
+  "version": "3.21.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "小特盒子",
+  "version": "2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "抖音极简版",
+  "version": "0.24.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "拾云 Shiyun",
+  "version": "1.5.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "拾光",
+  "version": "2.5.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "改名吧",
+  "version": "1.0.21",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "文言阅",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "星坞 StarDock",
+  "version": "3.25.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "晨群聚合",
+  "version": "0.4.21",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "本地汐音",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "栖核 CoreNest",
+  "version": "0.9.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "比亚迪海豚车控",
+  "version": "1.10.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "测音响",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "清爽助手",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "澄影 Lucida",
+  "version": "6.9.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "番茄小说下载器",
+  "version": "1.0.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "盒签",
+  "version": "0.28.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "羊城出行",
+  "version": "1.19.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "觅声",
+  "version": "1.3.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "设备信息",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "轻刻专注",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "轻抖 LiteDouyin",
+  "version": "1.4.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MitmCat巨魔版",
+  "version": "1.1.1",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "阿鸿水印",
+  "version": "1.5.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "番茄净化 rootless",
+  "version": "3.6.2",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MitmCat未签名版",
+  "version": "1.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FlowVPN arm64",
+  "version": "1.0.21",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FlowVPN arm64e",
+  "version": "1.0.21",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "番茄净化 roothide",
+  "version": "3.6.2",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "知简",
+  "version": "1.1.41",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "APK Lab",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Beacon",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "OmniBox",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Tunyung",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Vela",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "WireLens",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "枫阅 Fengyue",
+  "version": "0.8.40",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "青龙助手",
+  "version": "1.0.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "领克08数字钥匙",
+  "version": "0.3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Venera",
+  "version": "1.17.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Anx Reader",
+  "version": "1.14.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Kelivo",
+  "version": "1.3.11",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "v2Explore",
+  "version": "1.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SayoSign",
+  "version": "1.3.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ReadAware",
+  "version": "0.7.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Streamyfin",
+  "version": "0.56.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Cinetry",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "虎扑X",
+  "version": "1.8.19",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FluxDown",
+  "version": "0.6.14",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Saber",
+  "version": "1.38.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "文析助手",
+  "version": "2.6.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Gester",
+  "version": "2.4.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Podium",
+  "version": "0.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NeriPlayer",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Accretion",
+  "version": "1.0.48",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Dopamine",
+  "version": "3.0.13",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "OVinfoPro",
+  "version": "2.0.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RemoteMousePro",
+  "version": "5.312",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "Stremio-1.3.6",
+  "version": "1.3.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Stremio-2.0.7",
+  "version": "2.0.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Vesc_Tool_6.06.2",
+  "version": "6.06.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Violyn_1_4_4-2",
+  "version": "1.4.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "191 壁纸",
+  "version": "3.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "1998 Vintage Camera",
+  "version": "2.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "2 Ship 2 Harkinian",
+  "version": "1.1.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "365Scores No Ads – 365Scores++",
+  "version": "6.4.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "3D Datum",
+  "version": "0.1.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "3D Hajj Full – 3D Hajj++",
+  "version": "2.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "3X-UI Manager",
+  "version": "26.12.7.87",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "4 Walls",
+  "version": "1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "4K HDR Video Recorder – 4K Recorder++",
+  "version": "2.3.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "8mm Vintage Camera",
+  "version": "4.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Acapella Premium – Acapella++",
+  "version": "4.41",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ACDSee Pro",
+  "version": "4.5.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Activity Moniter",
+  "version": "11.00",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AdGuardHomeRemote",
+  "version": "7.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AdGuardPro_TS",
+  "version": "4.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AeroStore",
+  "version": "1.1.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AI Engine",
+  "version": "0.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AI Interior & Home Design",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AI Math Solver",
+  "version": "1.0.47",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AI Talk",
+  "version": "1.0.15",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AI Video Generator ⋅ AI Photo",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AI_Chat_1.0.2",
+  "version": "1.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Airclone",
+  "version": "1.4.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AirDash",
+  "version": "1.0.17",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AirTroller-1.1.1_TS",
+  "version": "1.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Alembic",
+  "version": "1.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Altos Adventure",
+  "version": "1.0.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AltStore Classic",
+  "version": "2.3b3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Alyn ReSA Multiplayer",
+  "version": "1.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AmethystTS_1.0",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Ampersand",
+  "version": "0.3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "An1me Tracker",
+  "version": "8.4.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AniHyou",
+  "version": "1.8.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Animation_Speed_1.0.1",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Animations",
+  "version": "1.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Anime Land - Official App",
+  "version": "3.10.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Anime starz",
+  "version": "16.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Animeko (Legacy)",
+  "version": "5.3.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Anker",
+  "version": "0.7.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Anonymizer",
+  "version": "1.0.194",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AntiLost",
+  "version": "1.9.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AnymeX",
+  "version": "3.2.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Aphrodite_TS",
+  "version": "0.6.12",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "App Installer",
+  "version": "1.0.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Appabetical-0.9_TS",
+  "version": "0.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AppCake6_TS",
+  "version": "6.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AppCake7_TS",
+  "version": "7.2.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AppInstalleriOS_TS",
+  "version": "6.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AppLockerPlus",
+  "version": "1.4.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AppsManagerCracked_1.8.1",
+  "version": "1.8.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Arc TV",
+  "version": "2.6.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AreaAndVolumeCalc",
+  "version": "1.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Aria",
+  "version": "1.5.17",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Arrmate",
+  "version": "2.15.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ATBA",
+  "version": "0.12.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "atolla",
+  "version": "0.17.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AuraLyrics",
+  "version": "0.11.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AuroraPWmanager_TS",
+  "version": "0.9.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AutoVideoBlur",
+  "version": "2.2.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Aventuras",
+  "version": "0.7.14",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BackupAZ4_Crack_TS",
+  "version": "1.3.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BamBoozled",
+  "version": "1.9.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BatteryLife_TS",
+  "version": "3.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Battman",
+  "version": "1.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Benefit Motors",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Better Mi Fitness Sync",
+  "version": "1.3.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BetterAttend",
+  "version": "1.9.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BIDFetcher_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Billy Goats",
+  "version": "3.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Blare",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Blinker Fluid",
+  "version": "0.3.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Bo1ZPocket",
+  "version": "0.3.46",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BOB PLAYER",
+  "version": "1.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Boorusama",
+  "version": "4.7.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Bootie Mashup Radio",
+  "version": "2.4.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BrailleAcademy",
+  "version": "2.4.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BrewCurve",
+  "version": "3.10.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BrownBear",
+  "version": "0.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Brushes for Procreate",
+  "version": "2.4.11",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Bundlr_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Bunny",
+  "version": "2.60",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Calcbot 2",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CAM Ai",
+  "version": "1.7.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CamGrid",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CamScannerGold_TS",
+  "version": "6.27.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Car Bridge Pro",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Cardio_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CarrotUltra_TS",
+  "version": "5.8.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CarTube",
+  "version": "1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CertificateCheck",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Charging",
+  "version": "0.2.41",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Charging Fun Screen Animation",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Charging Play",
+  "version": "3.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ChopPad",
+  "version": "0.37.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Chroma Hue",
+  "version": "1.0",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "Chromasmith",
+  "version": "1.2.11",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ClassicPlayer",
+  "version": "2.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ClassicPlayer_TS",
+  "version": "1.0.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Clean Pro Unlock",
+  "version": "1.2.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ClearResidue_1.0",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Climbah: Bouldering & Climb AI",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Clip_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Clipboard Manager – PastePal",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CocoaTop_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Color Gear X",
+  "version": "1.3.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Color Palettes",
+  "version": "1.0.264",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Comical",
+  "version": "0.11.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Compress Videos & Resize Video",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Concat",
+  "version": "0.2.12",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ControlConfig",
+  "version": "0.1.0-alpha",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CPU Dasher Mobile Master Tools",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Cresca",
+  "version": "2.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CrisperWeaver",
+  "version": "1.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Crumb",
+  "version": "2.0.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Cuda",
+  "version": "1.1.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Cupola",
+  "version": "1.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Custom Crosshair",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CutEdge",
+  "version": "3.7.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "DarkReader",
+  "version": "1.4.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Dayline",
+  "version": "1.10.17",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "DebToIPA_TS",
+  "version": "1.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Decibel X",
+  "version": "9.9.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Dieter",
+  "version": "0.7.483",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "dirtyZero",
+  "version": "1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "DowngradeApp - TrollStore",
+  "version": "1.2-1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "DowngradeApp_TS",
+  "version": "1.1-7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Draw Gestures : Figure Drawing",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Dream Catcher",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "DreamPlayer",
+  "version": "0.5.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Drugs.com Medication Guide",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "DSH Helm",
+  "version": "0.3.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Dungeon Crusher",
+  "version": "7.3.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Dungeon Master Tool",
+  "version": "20.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "DynaWall_TS",
+  "version": "4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "E1547",
+  "version": "21.2.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Eclipse",
+  "version": "2.3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Edge",
+  "version": "0.15.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "eFHUB 26",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Electra",
+  "version": "2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "EngiNote Native",
+  "version": "3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Enhance it – AI Photo Editor",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Enki: Learn Coding/Programming",
+  "version": "2.36.10",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "EnsWilde",
+  "version": "EnsWilde3.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "EXP AI - Chatbot AI Asistant",
+  "version": "2.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Expo Go SDK 58",
+  "version": "58.0.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ezbeq",
+  "version": "2.13.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Faces",
+  "version": "1.1.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Factorio",
+  "version": "2.4.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Familiar",
+  "version": "1.7.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FaztaaDict",
+  "version": "1.3.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FBGet",
+  "version": "1.0.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ffmpeg",
+  "version": "1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "fGet - File Manager & Browser",
+  "version": "1.5.19",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Fiery Feeds",
+  "version": "2.12.15",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FilterApp",
+  "version": "2.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Filza-NoURL_3.9.8_TS",
+  "version": "3.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FilzaCracked_4.0.0_TS",
+  "version": "4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FilzaEscaped 13.4.1",
+  "version": "13.4.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FineReaderPDFPro_15.5.2_TS",
+  "version": "15.5.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Flixor",
+  "version": "2.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Flowdia Diagrams",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FlowDownload",
+  "version": "3.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Flux",
+  "version": "0.22.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FMHY",
+  "version": "1.7.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FmRadio",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Framewise",
+  "version": "1.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "freepiv",
+  "version": "0.5.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Fretline",
+  "version": "0.6.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Fuel",
+  "version": "0.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Fugu15_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Fur Affinity",
+  "version": "1.19",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Fusion",
+  "version": "1.2026.192",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FXseek",
+  "version": "1.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FyTube – YouTube Without Ads",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Gallery Cleaner",
+  "version": "6.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Garena",
+  "version": "2.9.12",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Genral Pro",
+  "version": "1.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Get More Ram",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "GetFree - Discover Free Apps",
+  "version": "1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Gevun",
+  "version": "0.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "GIFDeck Fresh",
+  "version": "1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "GitWriter",
+  "version": "1.2.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "GlassForSlabs",
+  "version": "2.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Glaze",
+  "version": "26.12.12",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "GOAT: اخبار رياضية تغطيات حية",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "gramX",
+  "version": "1.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "gterm",
+  "version": "1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Halal Scanner",
+  "version": "1.2.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Hand Mouse",
+  "version": "1.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Hand Tracker",
+  "version": "1.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Haptics",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "HarpyReloaded_TS",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Hermes Mobile",
+  "version": "1.18",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "HjDramas",
+  "version": "1.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "HlTV",
+  "version": "5.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Home Workout",
+  "version": "1.4.13",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "home workout for men",
+  "version": "2.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Homelabarr",
+  "version": "1.2.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Horizon",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "HorizonCamera",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Hotline Navigator",
+  "version": "0.3.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Humanize AI – Text Humanizer",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Hydra",
+  "version": "4.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "iContain",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "iCTRL",
+  "version": "1.98.26",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "iCTRL Runner",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Idle Dino Zoo",
+  "version": "1.0.11",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "IKEMEN Go",
+  "version": "1.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "IMemScan_TS",
+  "version": "1.2.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ImgAI",
+  "version": "6.01",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ImmortalizerTS.1.0b",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "iNFi",
+  "version": "2.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "INFOPLIST_KEY_CFBundleDisplayName",
+  "version": "1.1.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "InputLine",
+  "version": "0.3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "InstaSpring_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "instdown",
+  "version": "29",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "IPAOMTK",
+  "version": "1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "iPGMail",
+  "version": "2025.02.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "iPlayPC",
+  "version": "0.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "IPSW_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "island + Charging",
+  "version": "3.7.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ISPlayer",
+  "version": "0.12.04",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ITheosMaker_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Ito",
+  "version": "1.12.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Jaility_TS",
+  "version": "3.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Jellify",
+  "version": "2.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "JellyBook",
+  "version": "1.4.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Journey AI",
+  "version": "1.1.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "JoyComic",
+  "version": "2.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Just 6 Weeks",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Kage",
+  "version": "3.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Kant",
+  "version": "0.7.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Kavi",
+  "version": "3.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "KetoDiet",
+  "version": "10.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Keyboard GPT",
+  "version": "1.22",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Kikoto",
+  "version": "0.13.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "KillMyOTA",
+  "version": "1.0",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "KinoHome",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "KittenTTS",
+  "version": "0.9.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "KnowDrugs",
+  "version": "3.9.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Kodi_TS",
+  "version": "18.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Kryptos",
+  "version": "3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Kudos",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Lampcord",
+  "version": "1.0.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LastStats",
+  "version": "5.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LatentJam",
+  "version": "0.9.10",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LecCheck",
+  "version": "2.6.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LegacyPadDisplay",
+  "version": "0.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Lensa: Photo Editor",
+  "version": "2.0.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LetsChat",
+  "version": "4.3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LFssh",
+  "version": "8.5.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Lingora",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Linkwarden",
+  "version": "2.16.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LiveRedirect",
+  "version": "1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Lloyd AI",
+  "version": "18.134",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Lock Screen 26",
+  "version": "1.6.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LocSim1.3.7_TS",
+  "version": "1.3.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LogForge",
+  "version": "1.3.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Logo Maker & AI Logo Generator",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LokΙok",
+  "version": "2.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Lottery Ticket Scanner | Lotto",
+  "version": "2.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Lumia AI",
+  "version": "1.0.36",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Lyra",
+  "version": "0.9.34",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "macOS Icons",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Madari Media",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Maestro Mobile",
+  "version": "0.21.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MagiCut – Cartoon Photo Editor",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MangaBaka iOS",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Mango Demo",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Mangu",
+  "version": "2.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MapPlus",
+  "version": "2.9.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Masterpiece",
+  "version": "0.11.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MayaIPTV",
+  "version": "1.71.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MCLA",
+  "version": "1.0.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Mealime Meal Plans & Recipes",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Meowstache",
+  "version": "1.2.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Mesh Gradient",
+  "version": "1.12",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Messenger 2",
+  "version": "441.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Meteored",
+  "version": "7.5.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "metoo",
+  "version": "1.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Mi Remote",
+  "version": "2.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MindSpace",
+  "version": "3.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Mini Metro",
+  "version": "2.52.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MiruShin",
+  "version": "3.3.38",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "mLabeler",
+  "version": "0.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MobileTSS_TS",
+  "version": "2.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Modded Spotify tvOS ONLY!! (9.1.88 - No Ads) TubeVault",
+  "version": "9.1.98",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Modu",
+  "version": "1.3.18",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Money Tracker",
+  "version": "4.1.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Moneyboard",
+  "version": "7.5.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Monkey City",
+  "version": "1.13.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "mood",
+  "version": "1.8.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Moonfin",
+  "version": "3.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Moshi: SSH & MOSH Terminal",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Motion Camera",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MovieBox TV",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MovieClaw",
+  "version": "0.14.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Muguet",
+  "version": "8.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Mugunghwa_TS",
+  "version": "3.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Mute Video – Edit Clip Sound",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "My Weather",
+  "version": "1.4.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MyFitnessPal_TS",
+  "version": "22.20.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Myth Reborn: Merge Master",
+  "version": "2.0.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Nado TV",
+  "version": "1.0.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Namma Wallet",
+  "version": "0.0.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Naviamp",
+  "version": "2.14.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NCT-NhacCuaTui",
+  "version": "8.4.17",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Nectar",
+  "version": "0.3.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Neechan X",
+  "version": "2.5.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Neon Draw – Glow Doodle Art",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NepTune",
+  "version": "1.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NetflixChecker_TS",
+  "version": "0.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NetflixVIP",
+  "version": "3.3.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NetworkManager - TrollStore",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NetworkManager1.1-2_TS",
+  "version": "1.1-2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NewTerm3_for_Xina_TS",
+  "version": "3.0b1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Newtube",
+  "version": "0.31.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NexStore",
+  "version": "1.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NFCove",
+  "version": "0.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Nightflix",
+  "version": "3.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Nightshift",
+  "version": "1.3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "nikcli",
+  "version": "1.434.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Nobitex",
+  "version": "3.3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NOOP",
+  "version": "12.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Notes:",
+  "version": "1.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Novella",
+  "version": "2.7.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NovusPhone_36-b1_arm64_TS",
+  "version": "36",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NovusPhone_36-b1_arm64e_TS",
+  "version": "36",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Nudge",
+  "version": "1.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Nyora",
+  "version": "2.7.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Odysseus",
+  "version": "1.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Offdesk",
+  "version": "2026.1229.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "OfficeSuite",
+  "version": "10.9.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Omni for pyLoad",
+  "version": "0.3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Onion Browser",
+  "version": "3.5.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "OpenAgentd",
+  "version": "3.48.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Opener_1.11.9_TS",
+  "version": "1.11.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Opentify",
+  "version": "0.1.155",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Orbit",
+  "version": "1.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Orbot",
+  "version": "1.14.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Osushi - TrollStore",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "OTOMOTO",
+  "version": "2.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "OtoolsGG_1.3",
+  "version": "1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "OwLens",
+  "version": "2.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Ozen",
+  "version": "0.4.130",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pageturner",
+  "version": "2.20.515",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Paicord",
+  "version": "0.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pal",
+  "version": "2.0.56",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PancakeStore",
+  "version": "1.3.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Netfish",
+  "version": "0.9.21",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NicotinD",
+  "version": "0.8.149",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PakePlus",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Palettify",
+  "version": "0.7.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NiceBattery_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pandolife_TS",
+  "version": "2211.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PandolifeApp_TS",
+  "version": "1.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pansy",
+  "version": "0.0.11",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Paperand",
+  "version": "0.0.33",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pawse",
+  "version": "1.18.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PeonPad",
+  "version": "0.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Phoebe",
+  "version": "2026.1228.2047",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Phoebus",
+  "version": "0.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PicGuard",
+  "version": "5.7.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PicGuard Pro",
+  "version": "6.0.1.503",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pickup",
+  "version": "1.8.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PicStrip",
+  "version": "1.7.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PictAI",
+  "version": "1.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Picture Collage Maker – Frames",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PikaTorrent",
+  "version": "0.15.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pipes",
+  "version": "5.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pirates Fight",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "pixel3d",
+  "version": "1.3.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pixelcut",
+  "version": "0.36.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PKG Sender",
+  "version": "2.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Plant Identifier: Plantiary",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Plezy",
+  "version": "2.26.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pngo",
+  "version": "1.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PocketPilot",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PodWalk",
+  "version": "2.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pomly",
+  "version": "1.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PostBox-Pocket_TS",
+  "version": "0.8.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "PostBox_TS",
+  "version": "0.8.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Presets & Filters – Koloro",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Private Music",
+  "version": "3.31.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pro Camera-Omnipotent Camera",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ProCraft",
+  "version": "0.11.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Proton Stream",
+  "version": "2.15.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pulso",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Python Coding Editor 3 IDE App",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "qBitController",
+  "version": "2.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "QR Scanner",
+  "version": "1.0.22",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Quran Pro",
+  "version": "5.1.14",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RainTweak 0.10.0 (Discord 350.0 - Patched) IPAVault",
+  "version": "350.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ramus",
+  "version": "2.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Recly",
+  "version": "0.3.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Recto",
+  "version": "1.0.56",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RedDot_TS",
+  "version": "0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Redmi Buds",
+  "version": "0.6.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Reloc",
+  "version": "1.0.7",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "RemSound",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RenpyReader",
+  "version": "1.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Repo4Tweak_4.0.3",
+  "version": "4.0.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ResolutionSetter_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Resonus",
+  "version": "0.8.15",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Reverse Panels",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Reverse Search",
+  "version": "1.0.284",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RhythmBot",
+  "version": "1.0.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Riffhouse",
+  "version": "1.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RingTonesManager_TS",
+  "version": "1.1-2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RisuNest",
+  "version": "1.7.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Rizz God",
+  "version": "2.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RNGTool",
+  "version": "3.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Robo-Boy",
+  "version": "0.22.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RPGViewer",
+  "version": "1.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RRS EQ3",
+  "version": "2.5.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RRS EQ560",
+  "version": "2.5.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RRS Passive EQ Collection",
+  "version": "3.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Ruby",
+  "version": "1.3.0",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "Rust DICOM Station",
+  "version": "0.12.20",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RustRadar",
+  "version": "1.1.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Röam",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Rổ Phim X",
+  "version": "1.0.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SakayoriMusic",
+  "version": "2.1.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ScanKit",
+  "version": "1.0.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Routinist",
+  "version": "2020.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Scanner REA",
+  "version": "0.3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Scarlet_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Screenshot PRO",
+  "version": "3.7.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ScreenshotX_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Scripta",
+  "version": "1.3.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Scyphomote",
+  "version": "1.21.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SealSkin",
+  "version": "0.6.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Seanime",
+  "version": "0.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Seanime Server",
+  "version": "0.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Seed Seeker",
+  "version": "0.25.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Seekarr",
+  "version": "0.8.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Serial_TS",
+  "version": "1.0.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Session",
+  "version": "2.15.10",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SF_Symbols_51.2",
+  "version": "51.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SHAREit Pro",
+  "version": "2.8.76",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Shefu",
+  "version": "4.6.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Shift Work Calendar PunchClock",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SignForge Mobile",
+  "version": "2.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SignOs",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Similar Photos",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SimLoc_1.8.5",
+  "version": "1.8.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SimpleKFD",
+  "version": "1.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Skate 3",
+  "version": "2.7.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Skein",
+  "version": "1.0.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Sketch Tree Pro",
+  "version": "2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SkyStream",
+  "version": "2.9.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SmartShot",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SmartTube",
+  "version": "5.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SNAP",
+  "version": "1.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SnapBG: Remove Background AI",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Softify",
+  "version": "3.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Solstice",
+  "version": "2026.12.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SolveThis",
+  "version": "1.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Sonar",
+  "version": "1.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Sortshot",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Spartan MMA & HIIT Workouts",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Spectra",
+  "version": "1.5.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Speechy",
+  "version": "1.0.271",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SpeedGG",
+  "version": "3.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SpeedSmart",
+  "version": "9.3.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Sphere",
+  "version": "1.6.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Spor",
+  "version": "1.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SpotiFLAC Mobile",
+  "version": "5.2.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Squirrel",
+  "version": "1.10.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "sqzd",
+  "version": "1.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Stable Action",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Star VPN – Super Fast Proxy",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "StashTube",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Status Magic",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Status Saver",
+  "version": "3.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "StatusMagic",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Stepinator – Step counter",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Stickreate",
+  "version": "0.20.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Strata 远程",
+  "version": "5.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Streameast",
+  "version": "1.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Streeme",
+  "version": "2.0.10",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Sunrise VPN",
+  "version": "2.8.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Superlook: AI Video & Photo",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Supervise_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Surge5",
+  "version": "5.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Suwatte",
+  "version": "6.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Sweet Lyrics",
+  "version": "0.6.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Swift Radio",
+  "version": "4.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SwiftKey_TS",
+  "version": "2.9.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SwiftyBox",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SwitchedOn – Reaction Training",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SymbiosSettings",
+  "version": "1.9.24",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Syncara",
+  "version": "0.1.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SyncTasks",
+  "version": "2.4.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Synkplay",
+  "version": "0.28.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Table Habit",
+  "version": "1.27.30",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Taima",
+  "version": "1.11",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Talkpal",
+  "version": "2.5.13",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TapStub",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TeamSpeak 3",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TeleBox",
+  "version": "1.40.00",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Teleprompter",
+  "version": "3.9.19",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "TendiesWallpaper",
+  "version": "3.5.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TessyDL",
+  "version": "1.6.17",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TessyTV",
+  "version": "1.2.24",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Tethercam",
+  "version": "0.1.19",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Text Capture",
+  "version": "2.5.181",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Textastic_TS",
+  "version": "9.8.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Textro",
+  "version": "3.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "The Tanuki's Stash",
+  "version": "0.4.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TheBall_2.7",
+  "version": "2.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TheBallz",
+  "version": "3.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TheosTips_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Thera AI Mental Health Journal",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Thermometer",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ThunderCatch",
+  "version": "1.3.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Tide-Forecast.com",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Tikcd",
+  "version": "2.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Timeglass",
+  "version": "1.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Timestamp Camera",
+  "version": "1.150",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TinyFrens",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TLDW",
+  "version": "1.2.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "to Stories",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Toko",
+  "version": "1.1.930",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Torrent Control",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TotPocket_TS",
+  "version": "1.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Tour Planner",
+  "version": "1.17.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Transcriber",
+  "version": "2.9.11",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Transitions: Video Effects",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TrollNonce_TS",
+  "version": "1.1.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TrollSign_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TrollTools_TS",
+  "version": "2.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Trop",
+  "version": "0.0.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TrueCamera",
+  "version": "0.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TryBox",
+  "version": "1.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TSstore_TS",
+  "version": "3.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Tsuzuri",
+  "version": "2.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TTStore - TrollStore",
+  "version": "2.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TU Test",
+  "version": "1.7.157",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TweakSettings_for_Xina_TS",
+  "version": "1.0.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Tweeload – Twitter Video Saver",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Twip Video Player for Twitter",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "UiharuX Free - TrollStore",
+  "version": "2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Ultra Player",
+  "version": "1.7.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ULTRAKILL",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Unbill",
+  "version": "0.0.10",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Unc0ver_TS",
+  "version": "8.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "UniSSH",
+  "version": "0.7.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "UnrealChemist",
+  "version": "1000.768",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "US Citizenship Test 2025 – Pro",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ValWiki",
+  "version": "2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "VansonMod_2.3",
+  "version": "2.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Vantage",
+  "version": "3.8.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Vartagram",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Vellum",
+  "version": "1.7.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Velunivo",
+  "version": "2.8.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Vidax",
+  "version": "1.3.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Video Captions: Auto Subtitles",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "video cut split",
+  "version": "1.1.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Video Looper",
+  "version": "1.0.299",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Violetta",
+  "version": "1.1.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Vivarium",
+  "version": "2.20.616",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Vocabulary Builder by Atlas",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Voice Changer With Effects",
+  "version": "4.3.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Voice Translator",
+  "version": "3.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Voicemod",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "VortX",
+  "version": "0.5.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "VOXA PRO",
+  "version": "1.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Voxline",
+  "version": "1.8.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "VVebo",
+  "version": "3.3.31",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Vzor",
+  "version": "2.9.19-beta.20",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Walli Cool WallpapersHD",
+  "version": "1.72",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "WallpaperSetter_TS",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Wallpics",
+  "version": "3.0.45",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "Wappear",
+  "version": "1.0.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "WarpScout-X",
+  "version": "2.6.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Watch Faces",
+  "version": "1.2.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Waypage",
+  "version": "1.80.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Weather Flutter",
+  "version": "5.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Webink",
+  "version": "20261202",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Whitelist",
+  "version": "1.1.0",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "WiFiFoFumPro_TS",
+  "version": "1.1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "WiFiScanner_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "WolframAlpha Classic",
+  "version": "2.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Words",
+  "version": "4.7.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "WP-Loader_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "WP-Maker_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "WrapPin Tunnel",
+  "version": "1.0.30",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Writing Space",
+  "version": "3.5.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "XColor",
+  "version": "5.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Yaabsa",
+  "version": "1.20.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "YahooMailNoAds_7.18.0_TS",
+  "version": "7.18.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Yet Another LuCI App",
+  "version": "2.11.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Yorin Friends",
+  "version": "0.23.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Yorin Nightly",
+  "version": "0.22.32",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "YouCam AI Pro",
+  "version": "1.14.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "YouSum",
+  "version": "1.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "YT-TV",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Zanzibarr",
+  "version": "2.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Zebra_TS",
+  "version": "1.1.28",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ZipMaster – Zip Rar Extractor",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Zomigle - TrollStore",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "الدليلة",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "∞Sideload",
+  "version": "0.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "书蘅 Chat",
+  "version": "0.2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "互动教程 for iOS开发",
+  "version": "13.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "囧次元",
+  "version": "1.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "慧生活",
+  "version": "1.3.0.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "航映",
+  "version": "1.2.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BookOrbit",
+  "version": "1.0.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "HarvestBill",
+  "version": "2.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ZV Studio",
+  "version": "0.1.41",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "乌龙",
+  "version": "1.0.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AI Art",
+  "version": "1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "AI Cleaner",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LeafPulse",
+  "version": "1.1.10",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "M3U TV",
+  "version": "1.5.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MDC0",
+  "version": "2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "mdcX",
+  "version": "1.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Pokédex Tracker",
+  "version": "1.9.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Reveil_2_0_6",
+  "version": "2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Santander_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Screen Stream",
+  "version": "0.0.38",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Sonara",
+  "version": "2.1.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TrollInstallerMDC",
+  "version": "1.0.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "YouTuber_TS",
+  "version": "3.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Hvrizxn",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "IconPull",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Chatsen",
+  "version": "1.1.107",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "colon3",
+  "version": "1.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Ram Checker",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "RetroPaint",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Tolkara",
+  "version": "0.3.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TrollOpen_2.1_FreeVersion",
+  "version": "2.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Unc0verLauncher_TS",
+  "version": "1.0.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "WifiList_TS",
+  "version": "1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "YT Downloader",
+  "version": "4.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ImgDecipher",
+  "version": "unsigned",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "pressd",
+  "version": "1.0.0",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "闲鱼液态版",
+  "version": "7.29.80",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SHELLX",
+  "version": "12.0",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "DYYY_Re",
+  "version": "3.0.0-4",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CarEdit图标修改",
+  "version": "1.8.35",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "延迟OTA更新",
+  "version": "1.3.0",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "DYYY312究极修复版",
+  "version": "312",
+  "type": 1,
   "reason": "no-candidate"
  }
 ]
