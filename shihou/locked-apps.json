@@ -66,24 +66,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "小红书",
-  "version": "9.61",
-  "type": 0,
-  "reason": "all-links-failed"
- },
- {
-  "name": "快手",
-  "version": "14.11.40",
-  "type": 0,
-  "reason": "all-links-failed"
- },
- {
-  "name": "红果短剧",
-  "version": "7.5.1",
-  "type": 0,
-  "reason": "all-links-failed"
- },
- {
   "name": "快手赛博版",
   "version": "14.11.40",
   "type": 0,
@@ -117,25 +99,13 @@
   "name": "kiokuyomi",
   "version": "3.0.1",
   "type": 0,
-  "reason": "all-links-failed"
- },
- {
-  "name": "彩云天气Pro",
-  "version": "7.65.0",
-  "type": 0,
-  "reason": "all-links-failed"
+  "reason": "no-candidate"
  },
  {
   "name": "appicondance-arm64e",
   "version": "0.1.2",
   "type": 1,
   "reason": "no-candidate"
- },
- {
-  "name": "番茄小说",
-  "version": "7.5.1",
-  "type": 0,
-  "reason": "all-links-failed"
  },
  {
   "name": "ChatGPTEncoreFix-roothide",
@@ -156,12 +126,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Animeko",
-  "version": "6.5.0",
-  "type": 0,
-  "reason": "all-links-failed"
- },
- {
   "name": "Antigravity 汉化版",
   "version": "1.1",
   "type": 0,
@@ -174,14 +138,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "DF Download Manager",
-  "version": "0.4.0",
+  "name": "Chirp",
+  "version": "2026.12.6",
   "type": 0,
-  "reason": "no-candidate"
+  "reason": "all-links-failed"
  },
  {
-  "name": "Eroko",
-  "version": "0.10.7",
+  "name": "DF Download Manager",
+  "version": "0.4.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -210,26 +174,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "LibreTV",
-  "version": "1.8.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "MOM",
-  "version": "0.12.2",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "MyVPN",
   "version": "1.0.49",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "NS Connect",
-  "version": "1.12.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -258,18 +204,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "OpenCode Mobile",
-  "version": "1.1.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "OSM",
-  "version": "0.3.5",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "RemoteDesk",
   "version": "1.0",
   "type": 0,
@@ -279,18 +213,6 @@
   "name": "iPlayer",
   "version": "2.1.8",
   "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "SiriProMax arm64",
-  "version": "1.0.0",
-  "type": 1,
-  "reason": "no-candidate"
- },
- {
-  "name": "SiriProMax arm64e",
-  "version": "1.0.0",
-  "type": 1,
   "reason": "no-candidate"
  },
  {
@@ -328,12 +250,6 @@
   "version": "1.1.2",
   "type": 0,
   "reason": "no-candidate"
- },
- {
-  "name": "iBox",
-  "version": "2.5.2",
-  "type": 0,
-  "reason": "all-links-failed"
  },
  {
   "name": "Dots Bridge",
@@ -384,12 +300,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Tether",
-  "version": "1.18.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "TumoCompanion",
   "version": "1.13.4",
   "type": 0,
@@ -416,12 +326,6 @@
  {
   "name": "Yatse Remote",
   "version": "1.0.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Yorin 夜輪",
-  "version": "0.23.3",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -464,12 +368,6 @@
  {
   "name": "净窗",
   "version": "1.0.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "去OreUI打包",
-  "version": "1.10.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -524,12 +422,6 @@
  {
   "name": "小特盒子",
   "version": "2.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "抖音极简版",
-  "version": "0.24.2",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -618,12 +510,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "羊城出行",
-  "version": "1.19.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "觅声",
   "version": "1.3.2",
   "type": 0,
@@ -669,18 +555,6 @@
   "name": "MitmCat未签名版",
   "version": "1.1.1",
   "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "FlowVPN arm64",
-  "version": "1.0.21",
-  "type": 1,
-  "reason": "no-candidate"
- },
- {
-  "name": "FlowVPN arm64e",
-  "version": "1.0.21",
-  "type": 1,
   "reason": "no-candidate"
  },
  {
@@ -732,12 +606,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "枫阅 Fengyue",
-  "version": "0.8.40",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "青龙助手",
   "version": "1.0.6",
   "type": 0,
@@ -780,20 +648,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "ReadAware",
-  "version": "0.7.2",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "Streamyfin",
   "version": "0.56.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Cinetry",
-  "version": "1.0.1",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -842,12 +698,6 @@
  {
   "name": "Accretion",
   "version": "1.0.48",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Dopamine",
-  "version": "3.0.13",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -1278,12 +1128,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Better Mi Fitness Sync",
-  "version": "1.3.3",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "BetterAttend",
   "version": "1.9.0",
   "type": 0,
@@ -1304,12 +1148,6 @@
  {
   "name": "Blare",
   "version": "1.0.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Blinker Fluid",
-  "version": "0.3.2",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -1340,12 +1178,6 @@
  {
   "name": "BrailleAcademy",
   "version": "2.4.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "BrewCurve",
-  "version": "3.10.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -1574,12 +1406,6 @@
  {
   "name": "Cuda",
   "version": "1.1.4",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Cupola",
-  "version": "1.4.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -1950,12 +1776,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Get More Ram",
-  "version": "1.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "GetFree - Discover Free Apps",
   "version": "1.3",
   "type": 0,
@@ -1976,12 +1796,6 @@
  {
   "name": "GitWriter",
   "version": "1.2.6",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "GlassForSlabs",
-  "version": "2.2",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -2100,12 +1914,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Hydra",
-  "version": "4.4.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "iContain",
   "version": "1.0.0",
   "type": 0,
@@ -2214,12 +2022,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "ISPlayer",
-  "version": "0.12.04",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "ITheosMaker_TS",
   "version": "1.0",
   "type": 0,
@@ -2252,12 +2054,6 @@
  {
   "name": "Journey AI",
   "version": "1.1.4",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "JoyComic",
-  "version": "2.0.1",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -2298,18 +2094,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Kikoto",
-  "version": "0.13.2",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "KillMyOTA",
-  "version": "1.0",
-  "type": 0,
-  "reason": "all-links-failed"
- },
- {
   "name": "KinoHome",
   "version": "1.0",
   "type": 0,
@@ -2348,12 +2132,6 @@
  {
   "name": "Lampcord",
   "version": "1.0.8",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "LastStats",
-  "version": "5.1.1",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -2520,12 +2298,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "MayaIPTV",
-  "version": "1.71.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "MCLA",
   "version": "1.0.4",
   "type": 0,
@@ -2562,12 +2334,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "metoo",
-  "version": "1.0.2",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "Mi Remote",
   "version": "2.2.0",
   "type": 0,
@@ -2586,12 +2352,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "MiruShin",
-  "version": "3.3.38",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "mLabeler",
   "version": "0.1.3",
   "type": 0,
@@ -2606,12 +2366,6 @@
  {
   "name": "Modded Spotify tvOS ONLY!! (9.1.88 - No Ads) TubeVault",
   "version": "9.1.98",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Modu",
-  "version": "1.3.18",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -2718,20 +2472,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Naviamp",
-  "version": "2.14.2",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "NCT-NhacCuaTui",
   "version": "8.4.17",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Nectar",
-  "version": "0.3.3",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -2948,12 +2690,6 @@
  {
   "name": "OwLens",
   "version": "2.4.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Ozen",
-  "version": "0.4.130",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -3186,12 +2922,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Private Music",
-  "version": "3.31.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "Pro Camera-Omnipotent Camera",
   "version": "1.0",
   "type": 0,
@@ -3258,12 +2988,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Recto",
-  "version": "1.0.56",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "RedDot_TS",
   "version": "0.1",
   "type": 0,
@@ -3274,12 +2998,6 @@
   "version": "0.6.1",
   "type": 0,
   "reason": "no-candidate"
- },
- {
-  "name": "Reloc",
-  "version": "1.0.7",
-  "type": 0,
-  "reason": "all-links-failed"
  },
  {
   "name": "RemSound",
@@ -3302,12 +3020,6 @@
  {
   "name": "ResolutionSetter_TS",
   "version": "1.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Resonus",
-  "version": "0.8.15",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -3393,7 +3105,7 @@
   "name": "Ruby",
   "version": "1.3.0",
   "type": 0,
-  "reason": "all-links-failed"
+  "reason": "no-candidate"
  },
  {
   "name": "Rust DICOM Station",
@@ -3492,12 +3204,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Seed Seeker",
-  "version": "0.25.3",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "Seekarr",
   "version": "0.8.0",
   "type": 0,
@@ -3588,12 +3294,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "SkyStream",
-  "version": "2.9.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "SmartShot",
   "version": "1.0.1",
   "type": 0,
@@ -3680,12 +3380,6 @@
  {
   "name": "Sphere",
   "version": "1.6.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Spor",
-  "version": "1.4.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -3897,17 +3591,11 @@
   "name": "Teleprompter",
   "version": "3.9.19",
   "type": 0,
-  "reason": "all-links-failed"
+  "reason": "no-candidate"
  },
  {
   "name": "TendiesWallpaper",
   "version": "3.5.2",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "TessyDL",
-  "version": "1.6.17",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -3938,12 +3626,6 @@
  {
   "name": "Textro",
   "version": "3.1.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "The Tanuki's Stash",
-  "version": "0.4.8",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -4170,12 +3852,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "UniSSH",
-  "version": "0.7.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "UnrealChemist",
   "version": "1000.768",
   "type": 0,
@@ -4254,12 +3930,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Vivarium",
-  "version": "2.20.616",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "Vocabulary Builder by Atlas",
   "version": "1.0",
   "type": 0,
@@ -4296,18 +3966,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Voxline",
-  "version": "1.8.1",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "VVebo",
-  "version": "3.3.31",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "Vzor",
   "version": "2.9.19-beta.20",
   "type": 0,
@@ -4329,7 +3987,7 @@
   "name": "Wallpics",
   "version": "3.0.45",
   "type": 0,
-  "reason": "all-links-failed"
+  "reason": "no-candidate"
  },
  {
   "name": "Wappear",
@@ -4446,12 +4104,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Yorin Friends",
-  "version": "0.23.3",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
   "name": "Yorin Nightly",
   "version": "0.22.32",
   "type": 0,
@@ -4472,12 +4124,6 @@
  {
   "name": "YT-TV",
   "version": "1.0",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "Zanzibarr",
-  "version": "2.5",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -4544,12 +4190,6 @@
  {
   "name": "BookOrbit",
   "version": "1.0.3",
-  "type": 0,
-  "reason": "no-candidate"
- },
- {
-  "name": "HarvestBill",
-  "version": "2.4.0",
   "type": 0,
   "reason": "no-candidate"
  },
@@ -4734,27 +4374,441 @@
   "reason": "no-candidate"
  },
  {
-  "name": "DYYY_Re",
-  "version": "3.0.0-4",
-  "type": 1,
-  "reason": "no-candidate"
- },
- {
   "name": "CarEdit图标修改",
   "version": "1.8.35",
   "type": 0,
   "reason": "no-candidate"
  },
  {
-  "name": "延迟OTA更新",
-  "version": "1.3.0",
+  "name": "DYYY312究极修复版",
+  "version": "312",
   "type": 1,
   "reason": "no-candidate"
  },
  {
-  "name": "DYYY312究极修复版",
-  "version": "312",
+  "name": "pressd rootful",
+  "version": "1.2.0",
   "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "pressd roothide",
+  "version": "1.2.0",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "pressd rootless",
+  "version": "1.2.0",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FlowVPN arm64",
+  "version": "1.0.25",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FlowVPN arm64e",
+  "version": "1.0.25",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SiriProMax arm64",
+  "version": "1.0.5",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SiriProMax arm64e",
+  "version": "1.0.5",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "geminaudiofix16",
+  "version": "1.0.1",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CardAtlas",
+  "version": "101",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "DYYY_Re",
+  "version": "3.0.0-6",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "贴吧纯净版",
+  "version": "1.5.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "EncoreTroll",
+  "version": "0.6.9",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CardAtlas hotd0g版",
+  "version": "101",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CardAtlas巨魔版",
+  "version": "101",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CardAtlas未签名版",
+  "version": "101",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "延迟OTA更新",
+  "version": "1.3.8",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "区域截图 arm64",
+  "version": "5.2.0-67",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "区域截图 arm64e",
+  "version": "5.2.0-67",
+  "type": 1,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "CUKTECH 10 Ultra",
+  "version": "2.4.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Eroko",
+  "version": "0.12.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "HarvestBill",
+  "version": "2.4.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "LibreTV",
+  "version": "1.9.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MOM",
+  "version": "0.13.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "NS Connect",
+  "version": "1.12.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "OMNIOS",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "OSM",
+  "version": "0.3.7",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "SkyPhone CN",
+  "version": "0.30.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Yorin 夜輪",
+  "version": "0.23.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "去OreUI打包",
+  "version": "1.10.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "抖音极简版",
+  "version": "0.25.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "枫阅 Fengyue",
+  "version": "0.8.70",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "柠萌转译",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "石化易电",
+  "version": "2.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "羊城出行",
+  "version": "1.20.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ReadAware",
+  "version": "0.8.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Cinetry",
+  "version": "1.0.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "OpenCode Mobile",
+  "version": "1.0.215",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "FlareDNS",
+  "version": "unsigned-latest",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "VVebo",
+  "version": "1.0.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Better Mi Fitness Sync",
+  "version": "1.3.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Blinker Fluid",
+  "version": "0.3.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "BrewCurve",
+  "version": "3.13.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Cupola",
+  "version": "1.5.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Dopamine",
+  "version": "2.0.8",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Get More Ram",
+  "version": "nightly",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "GlassForSlabs",
+  "version": "2.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Hydra",
+  "version": "4.7.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "ISPlayer",
+  "version": "0.12.06",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Kikoto",
+  "version": "0.13.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "KillMyOTA",
+  "version": "1.1",
+  "type": 0,
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "LastStats",
+  "version": "5.2.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MayaIPTV",
+  "version": "1.71.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "metoo",
+  "version": "1.1.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "MiruShin",
+  "version": "3.3.43",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Modu",
+  "version": "1.3.19",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Naviamp",
+  "version": "2.14.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Nectar",
+  "version": "0.3.5",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Ozen",
+  "version": "0.4.131",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Private Music",
+  "version": "3.31.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Recto",
+  "version": "1.0.60",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Resonus",
+  "version": "0.8.16",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Seed Seeker",
+  "version": "0.26.0",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Spor",
+  "version": "1.5.1",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "TessyDL",
+  "version": "1.7.18",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "The Tanuki's Stash",
+  "version": "0.4.9",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "UniSSH",
+  "version": "0.7.2",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Vivarium",
+  "version": "2.20.618",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Voxline",
+  "version": "1.9.3",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Yorin Friends",
+  "version": "0.23.4",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "Zanzibarr",
+  "version": "2.6",
+  "type": 0,
+  "reason": "no-candidate"
+ },
+ {
+  "name": "JoyComic",
+  "version": "2.1.0",
+  "type": 0,
   "reason": "no-candidate"
  }
 ]
