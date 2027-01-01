@@ -1,9 +1,3357 @@
 [
   {
+    "name": "宝可梦：紫",
+    "type": "2",
+    "version": "4.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "猫咪和汤：魔法与美食",
+    "type": "2",
+    "version": "470.21",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸卡牌肉鸽版",
+    "type": "2",
+    "version": "2.0.16",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.35.1.0",
+    "type": "2",
+    "version": "0.35.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "FreeMusic",
+    "type": "3",
+    "version": "4.5.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Documents：文件管理器",
+    "type": "1",
+    "version": "8.23.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Spotify",
+    "type": "1",
+    "version": "9.2.10",
+    "reason": "unmatched"
+  },
+  {
+    "name": "拦截猫",
+    "type": "1",
+    "version": "1.6.30",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Facet",
+    "type": "4",
+    "version": "0.4.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Regitela",
+    "type": "4",
+    "version": "1.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Be My Ears - 实时字幕翻译",
+    "type": "1",
+    "version": "3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小明计算器",
+    "type": "1",
+    "version": "4.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "影之刃3",
+    "type": "2",
+    "version": "1.2008.285",
+    "reason": "unmatched"
+  },
+  {
+    "name": "地下城勇士",
+    "type": "2",
+    "version": "55.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "生存33天",
+    "type": "2",
+    "version": "2.0.25",
+    "reason": "unmatched"
+  },
+  {
+    "name": "逃跑吧!少年",
+    "type": "2",
+    "version": "8.44.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "致病本源 Pathogenic",
+    "type": "2",
+    "version": "1.5.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄小说",
+    "type": "1",
+    "version": "7.5.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果短剧",
+    "type": "1",
+    "version": "7.5.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "美图秀秀",
+    "type": "1",
+    "version": "12.26.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "搜图神器",
+    "type": "1",
+    "version": "2.1.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "提词器 Teleprompter",
+    "type": "1",
+    "version": "13.4.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "FPSync_i4授权",
+    "type": "4",
+    "version": "1.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "世界迷雾",
+    "type": "1",
+    "version": "3.8.13",
+    "reason": "unmatched"
+  },
+  {
+    "name": "呼啦少儿英语",
+    "type": "1",
+    "version": "1.47.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Andarium",
+    "type": "4",
+    "version": "1.4-27",
+    "reason": "unmatched"
+  },
+  {
+    "name": "直板也要玻璃",
+    "type": "4",
+    "version": "2.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "MiniWatts充电信息",
+    "type": "4",
+    "version": "1.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "幻想生活i",
+    "type": "2",
+    "version": "2.2.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "阿瑞斯病毒2",
+    "type": "2",
+    "version": "2.3.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我比武特牛",
+    "type": "2",
+    "version": "0.67.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "CS2手游",
+    "type": "2",
+    "version": "6.1.33",
+    "reason": "unmatched"
+  },
+  {
+    "name": "死亡突围",
+    "type": "2",
+    "version": "1.1.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "贪吃蛇大作战",
+    "type": "2",
+    "version": "2.0.17",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Blurrr",
+    "type": "1",
+    "version": "2.3.57",
+    "reason": "unmatched"
+  },
+  {
+    "name": "HGhubX 黄果",
+    "type": "1",
+    "version": "3.9.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iBox",
+    "type": "3",
+    "version": "2.5.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "肉漫屋",
+    "type": "1",
+    "version": "2.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "MLoc",
+    "type": "4",
+    "version": "1.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "宝宝巴士大全",
+    "type": "1",
+    "version": "9.09.0910",
+    "reason": "unmatched"
+  },
+  {
+    "name": "海之号角3：暗影之海传说",
+    "type": "2",
+    "version": "3.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我的世界_国际版 Minecraft",
+    "type": "2",
+    "version": "1.26.71",
+    "reason": "unmatched"
+  },
+  {
+    "name": "无悔华夏",
+    "type": "2",
+    "version": "1.2.431",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我是小鱼儿",
+    "type": "2",
+    "version": "1.0.29",
+    "reason": "unmatched"
+  },
+  {
+    "name": "UU远程",
+    "type": "1",
+    "version": "4.52.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube",
+    "type": "1",
+    "version": "20.21.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iap2loc",
+    "type": "4",
+    "version": "0.2.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "FreeMusic",
+    "type": "3",
+    "version": "4.4.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "剪影",
+    "type": "1",
+    "version": "5.16.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.0.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "录音专家",
+    "type": "1",
+    "version": "5.2.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "爱剪辑",
+    "type": "1",
+    "version": "2.9.24",
+    "reason": "unmatched"
+  },
+  {
+    "name": "全能小组件",
+    "type": "1",
+    "version": "9.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "咪咕音乐",
+    "type": "1",
+    "version": "8.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Samae",
+    "type": "4",
+    "version": "2.7.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "开心消消乐",
+    "type": "2",
+    "version": "1.164.180",
+    "reason": "unmatched"
+  },
+  {
+    "name": "冷酷灵魂：生存魔法",
+    "type": "2",
+    "version": "8.8.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "KiokuYomi",
+    "type": "1",
+    "version": "2.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "全本小说",
+    "type": "1",
+    "version": "2.8.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "暮色（原YBox）",
+    "type": "1",
+    "version": "1.0.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "AdBlock Pro",
+    "type": "1",
+    "version": "13.2.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "intoLive",
+    "type": "1",
+    "version": "4.4.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "FT中文网",
+    "type": "1",
+    "version": "356",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Farlight 84",
+    "type": "2",
+    "version": "843.7.100",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气骑士",
+    "type": "2",
+    "version": "8.8.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "UrbanHeat",
+    "type": "2",
+    "version": "6.35.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "企鹅岛",
+    "type": "2",
+    "version": "1.102.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "百度网盘",
+    "type": "1",
+    "version": "13.40.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "哔哩哔哩",
+    "type": "1",
+    "version": "9.24.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "直板也要玻璃",
+    "type": "4",
+    "version": "2.1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小红书",
+    "type": "1",
+    "version": "9.59.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Andarium",
+    "type": "4",
+    "version": "1.3-20",
+    "reason": "unmatched"
+  },
+  {
+    "name": "点读君",
+    "type": "1",
+    "version": "8.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "WQFiles",
+    "type": "4",
+    "version": "0.9.74",
+    "reason": "unmatched"
+  },
+  {
+    "name": "深空当铺",
+    "type": "2",
+    "version": "1.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "天空之冠",
+    "type": "2",
+    "version": "9.04.16",
+    "reason": "unmatched"
+  },
+  {
+    "name": "INSAV瑟瑟",
+    "type": "1",
+    "version": "1.3.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "壁纸",
+    "type": "1",
+    "version": "6.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kazumi-动漫追番",
+    "type": "1",
+    "version": "2.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kumone",
+    "type": "3",
+    "version": "0.42",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小火箭 Shadowrocket",
+    "type": "4",
+    "version": "2.2.93",
+    "reason": "unmatched"
+  },
+  {
+    "name": "HentaiPark",
+    "type": "1",
+    "version": "0.15.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "BattLab",
+    "type": "4",
+    "version": "0.1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "热血幸存者：活尸之城",
+    "type": "2",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王国保卫战6：新启程",
+    "type": "1",
+    "version": "3.00.014",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小柠檬影视",
+    "type": "3",
+    "version": "3.4.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄畅听",
+    "type": "1",
+    "version": "6.8.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "彩云天气Pro",
+    "type": "1",
+    "version": "7.64.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "彩云天气",
+    "type": "1",
+    "version": "7.64.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Surge（证书版）",
+    "type": "4",
+    "version": "4051",
+    "reason": "unmatched"
+  },
+  {
+    "name": "拦截猫",
+    "type": "1",
+    "version": "1.6.27",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微博",
+    "type": "1",
+    "version": "16.12.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "酷狗音乐",
+    "type": "1",
+    "version": "20.9.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Sine",
+    "type": "1",
+    "version": "0.30.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Splice",
+    "type": "1",
+    "version": "4.28.75",
+    "reason": "unmatched"
+  },
+  {
+    "name": "尺寸快记",
+    "type": "1",
+    "version": "2.11.17",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Alook",
+    "type": "1",
+    "version": "23.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Facet",
+    "type": "4",
+    "version": "0.2.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "最终幻想：共鸣",
+    "type": "2",
+    "version": "1.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "藏武",
+    "type": "2",
+    "version": "1.97",
+    "reason": "unmatched"
+  },
+  {
+    "name": "腾讯桌球",
+    "type": "2",
+    "version": "3.61.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气桌面壁纸",
+    "type": "1",
+    "version": "4.44.2860",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "48.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Infuse",
+    "type": "1",
+    "version": "8.5.12",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Foxit PDF Editor",
+    "type": "1",
+    "version": "2026.6.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "UPDF",
+    "type": "1",
+    "version": "2.5.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果果",
+    "type": "1",
+    "version": "1.3.70",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Noctra",
+    "type": "1",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Instagram",
+    "type": "1",
+    "version": "458.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "球比伦战记",
+    "type": "2",
+    "version": "1.308",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气骑士前传",
+    "type": "2",
+    "version": "1.14.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.34.0",
+    "type": "2",
+    "version": "0.34.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "一个One",
+    "type": "1",
+    "version": "2.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "落格输入法 X",
+    "type": "1",
+    "version": "3.7.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "玻璃助手",
+    "type": "4",
+    "version": "1.5.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Varlens 微单相机",
+    "type": "1",
+    "version": "8.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "解压小橙子",
+    "type": "1",
+    "version": "14.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube Music",
+    "type": "1",
+    "version": "9.49.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "企业微信",
+    "type": "1",
+    "version": "5.0.16",
+    "reason": "unmatched"
+  },
+  {
+    "name": "两仪twoyi",
+    "type": "4",
+    "version": "1.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "百度贴吧",
+    "type": "1",
+    "version": "22.15.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "喵眼精灵",
+    "type": "1",
+    "version": "4.2.26",
+    "reason": "unmatched"
+  },
+  {
+    "name": "汽车之家",
+    "type": "1",
+    "version": "21.2.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "世外之地2",
+    "type": "2",
+    "version": "29",
+    "reason": "unmatched"
+  },
+  {
+    "name": "行尸走肉",
+    "type": "2",
+    "version": "4.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "飞机大厨",
+    "type": "2",
+    "version": "16.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "轻悦时光",
+    "type": "1",
+    "version": "2.2.1203",
+    "reason": "unmatched"
+  },
+  {
+    "name": "i短剧",
+    "type": "3",
+    "version": "1.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "FreeMusic",
+    "type": "3",
+    "version": "4.3.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Koloro",
+    "type": "1",
+    "version": "4.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "扫描全能王",
+    "type": "1",
+    "version": "7.30.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "OmoFun",
+    "type": "1",
+    "version": "1.1.77",
+    "reason": "unmatched"
+  },
+  {
+    "name": "AppRaven",
+    "type": "1",
+    "version": "2.2.11",
+    "reason": "unmatched"
+  },
+  {
+    "name": "暮色（原YBox）",
+    "type": "1",
+    "version": "1.0.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.0.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ProKnockout",
+    "type": "1",
+    "version": "7.92",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ALink Apps+",
+    "type": "4",
+    "version": "1.1.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.53",
+    "reason": "unmatched"
+  },
+  {
+    "name": "海之号角3：暗影之海传说",
+    "type": "2",
+    "version": "2.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "弓箭传说",
+    "type": "2",
+    "version": "8.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "【防封】微信_8.0.81_多开推送wx",
+    "type": "1",
+    "version": "8.0.81",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.81_多开推送纯净版wx",
+    "type": "1",
+    "version": "8.0.81",
+    "reason": "unmatched"
+  },
+  {
+    "name": "UU远程",
+    "type": "1",
+    "version": "4.49.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小果影视 GuoDuo",
+    "type": "3",
+    "version": "2.0.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小红书",
+    "type": "1",
+    "version": "9.5.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Reza",
+    "type": "1",
+    "version": "13.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iFBAs",
+    "type": "1",
+    "version": "2.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Andarium",
+    "type": "4",
+    "version": "1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "地球末日：生存",
+    "type": "2",
+    "version": "1.54.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小丑牌 Balatro",
+    "type": "2",
+    "version": "1.0.25",
+    "reason": "unmatched"
+  },
+  {
+    "name": "石油大亨",
+    "type": "2",
+    "version": "3.2.14",
+    "reason": "unmatched"
+  },
+  {
+    "name": "蝶梦",
+    "type": "2",
+    "version": "2.0.12",
+    "reason": "unmatched"
+  },
+  {
+    "name": "【防封】微信_8.0.80_多开推送wx",
+    "type": "1",
+    "version": "8.0.80",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Ruby短剧",
+    "type": "1",
+    "version": "1.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "FreeMusic",
+    "type": "3",
+    "version": "4.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Dazz相机",
+    "type": "1",
+    "version": "2.18",
+    "reason": "unmatched"
+  },
+  {
+    "name": "训记",
+    "type": "1",
+    "version": "7.00.424",
+    "reason": "unmatched"
+  },
+  {
+    "name": "‎WhatsApp",
+    "type": "1",
+    "version": "26.46.74",
+    "reason": "unmatched"
+  },
+  {
+    "name": "‎WA Business",
+    "type": "1",
+    "version": "26.46.74",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Reloc",
+    "type": "4",
+    "version": "1.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "宝可梦 ZA",
+    "type": "2",
+    "version": "1.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "保卫萝卜3",
+    "type": "2",
+    "version": "6.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "世界战争：英雄",
+    "type": "2",
+    "version": "1.58",
+    "reason": "unmatched"
+  },
+  {
+    "name": "蛋蛋不语",
+    "type": "3",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音密友",
+    "type": "1",
+    "version": "41.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "AniCh",
+    "type": "1",
+    "version": "1.5.28",
+    "reason": "unmatched"
+  },
+  {
+    "name": "漫光",
+    "type": "1",
+    "version": "1.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄畅听",
+    "type": "1",
+    "version": "6.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iFBAs",
+    "type": "1",
+    "version": "2.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "飓风相机",
+    "type": "1",
+    "version": "2.0.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "转运军团",
+    "type": "2",
+    "version": "1.3.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "废土世界",
+    "type": "2",
+    "version": "1.2.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "今日水印相机",
+    "type": "1",
+    "version": "3.0.500",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "47.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Roam Control",
+    "type": "4",
+    "version": "0.9.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kumone",
+    "type": "3",
+    "version": "0.3.38",
+    "reason": "unmatched"
+  },
+  {
+    "name": "暮色（原YBox）",
+    "type": "1",
+    "version": "1.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "战魂铭人",
+    "type": "2",
+    "version": "3.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王国保卫战6：新启程",
+    "type": "2",
+    "version": "1.00.040",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Punko.io",
+    "type": "2",
+    "version": "1.2.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄小说",
+    "type": "1",
+    "version": "7.4.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "橘汁影视",
+    "type": "3",
+    "version": "1.1.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "PDF Pro",
+    "type": "1",
+    "version": "5.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "山丘阅读",
+    "type": "1",
+    "version": "5.72",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "遗弃之地",
+    "type": "2",
+    "version": "0.1.77",
+    "reason": "unmatched"
+  },
+  {
+    "name": "藏武",
+    "type": "2",
+    "version": "1.95",
+    "reason": "unmatched"
+  },
+  {
+    "name": "阅读阅多",
+    "type": "1",
+    "version": "1.4.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "暮色（原YBox）",
+    "type": "1",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "最美壁纸",
+    "type": "1",
+    "version": "5.2.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Swiftgram",
+    "type": "1",
+    "version": "13.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "失落城堡2",
+    "type": "2",
+    "version": "1.0.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "失落城堡",
+    "type": "2",
+    "version": "1.1.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气骑士",
+    "type": "2",
+    "version": "8.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "迷雾大陆",
+    "type": "2",
+    "version": "16.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.32.1",
+    "type": "2",
+    "version": "0.32.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "弹壳特工队",
+    "type": "2",
+    "version": "5.4.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "多邻国（iOS 17.0+）",
+    "type": "1",
+    "version": "7.149.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "酷我音乐纯净版",
+    "type": "3",
+    "version": "1.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果短剧",
+    "type": "1",
+    "version": "7.4.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Cloudn",
+    "type": "1",
+    "version": "1.4.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "HGhubX",
+    "type": "1",
+    "version": "2.2.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "八方旅人2",
+    "type": "2",
+    "version": "1.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王权陨落",
+    "type": "2",
+    "version": "2.12.18",
+    "reason": "unmatched"
+  },
+  {
+    "name": "猛鬼宿舍",
+    "type": "2",
+    "version": "2.5.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "暗影格斗3",
+    "type": "2",
+    "version": "1.46.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "i短剧",
+    "type": "3",
+    "version": "1.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "拦截猫",
+    "type": "1",
+    "version": "1.6.23",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Procreate Pocket",
+    "type": "1",
+    "version": "4.0.16",
+    "reason": "unmatched"
+  },
+  {
+    "name": "PiliPlus",
+    "type": "1",
+    "version": "2.2.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "贝乐虎儿歌",
+    "type": "1",
+    "version": "7.2.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube Music",
+    "type": "1",
+    "version": "9.46.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "宝可梦：剑",
+    "type": "2",
+    "version": "1.3.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "古墓丽影",
+    "type": "2",
+    "version": "1.4.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "荒野乱斗",
+    "type": "2",
+    "version": "70.757",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iBox",
+    "type": "3",
+    "version": "2.5.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "扫描全能王",
+    "type": "1",
+    "version": "7.29.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kumone",
+    "type": "3",
+    "version": "0.3.37",
+    "reason": "unmatched"
+  },
+  {
+    "name": "暮色（原YBox）",
+    "type": "1",
+    "version": "1.0.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "穹顶守护者",
+    "type": "2",
+    "version": "2.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "CS2手游",
+    "type": "2",
+    "version": "5.8.80",
+    "reason": "unmatched"
+  },
+  {
+    "name": "梦想城镇",
+    "type": "2",
+    "version": "40.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "FreeMusic",
+    "type": "3",
+    "version": "4.2.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "一个One",
+    "type": "1",
+    "version": "1.7.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "47.7.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Surge（证书版）",
+    "type": "4",
+    "version": "6.100.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Instagram",
+    "type": "1",
+    "version": "455.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "鲨鱼记账",
+    "type": "1",
+    "version": "5.83",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Picsew",
+    "type": "1",
+    "version": "3.19.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "泰拉瑞亚",
+    "type": "2",
+    "version": "14.58003",
+    "reason": "unmatched"
+  },
+  {
+    "name": "雷霆战机：集结",
+    "type": "2",
+    "version": "1.30.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Bazaart",
+    "type": "1",
+    "version": "27.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kazumi",
+    "type": "3",
+    "version": "2.4.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "e VPN",
+    "type": "1",
+    "version": "2.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Cloudn",
+    "type": "1",
+    "version": "1.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "无悔华夏",
+    "type": "2",
+    "version": "1.2.426",
+    "reason": "unmatched"
+  },
+  {
+    "name": "波比的游戏时间第5章",
+    "type": "2",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "无他相机",
+    "type": "1",
+    "version": "7.5.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "悟饭掌悦",
+    "type": "1",
+    "version": "1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "解压专家",
+    "type": "1",
+    "version": "6.8.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Infuse",
+    "type": "1",
+    "version": "8.5.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "向僵尸开炮",
+    "type": "2",
+    "version": "500.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "明日方舟",
+    "type": "2",
+    "version": "2.7.91",
+    "reason": "unmatched"
+  },
+  {
+    "name": "魔法工艺",
+    "type": "2",
+    "version": "1.2.45",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小鸡模拟器",
+    "type": "1",
+    "version": "1.5.8.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "汽水壁纸",
+    "type": "1",
+    "version": "1.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "贝乐虎启蒙",
+    "type": "1",
+    "version": "6.2.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Temporary Email Pro",
+    "type": "1",
+    "version": "8.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Telegram",
+    "type": "1",
+    "version": "13.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "P图改字",
+    "type": "1",
+    "version": "1.2.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "rPlayer",
+    "type": "1",
+    "version": "8.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "武士杰克",
+    "type": "2",
+    "version": "1.6.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "绝对魔权",
+    "type": "2",
+    "version": "1.0.144",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kumone",
+    "type": "3",
+    "version": "0.3.28",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄畅听",
+    "type": "1",
+    "version": "6.7.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Alook",
+    "type": "1",
+    "version": "23.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Varlens 微单相机",
+    "type": "1",
+    "version": "8.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "QQ",
+    "type": "1",
+    "version": "9.3.80",
+    "reason": "unmatched"
+  },
+  {
+    "name": "考试宝",
+    "type": "1",
+    "version": "4.8.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kapi相机",
+    "type": "1",
+    "version": "4.44.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "QQ音乐",
+    "type": "3",
+    "version": "20.9.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元书输入法",
+    "type": "1",
+    "version": "1.13.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "网上厨房",
+    "type": "1",
+    "version": "16.9.14",
+    "reason": "unmatched"
+  },
+  {
+    "name": "哈迪斯2",
+    "type": "2",
+    "version": "26.10.26",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.31",
+    "type": "2",
+    "version": "0.31",
+    "reason": "unmatched"
+  },
+  {
+    "name": "企业微信",
+    "type": "1",
+    "version": "5.0.15",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄小说",
+    "type": "1",
+    "version": "7.4.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果短剧",
+    "type": "1",
+    "version": "7.4.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "西瓜影视",
+    "type": "3",
+    "version": "1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "爱笔思画 X",
+    "type": "1",
+    "version": "14.1.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "47.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "X（推特）",
+    "type": "1",
+    "version": "12.39",
+    "reason": "unmatched"
+  },
+  {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.49",
+    "reason": "unmatched"
+  },
+  {
+    "name": "雷霆战机：集结",
+    "type": "2",
+    "version": "1.29.13",
+    "reason": "unmatched"
+  },
+  {
+    "name": "GTA V 联机版",
+    "type": "2",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "橘汁影视",
+    "type": "3",
+    "version": "1.0.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "一个One",
+    "type": "1",
+    "version": "1.7.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ProKnockout",
+    "type": "1",
+    "version": "7.91",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄音乐",
+    "type": "1",
+    "version": "6.7.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Wloc 虚拟定位",
+    "type": "4",
+    "version": "1.2.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "提词器 Teleprompter",
+    "type": "1",
+    "version": "13.2.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Loon",
+    "type": "4",
+    "version": "3.5.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "虎牙直播",
+    "type": "1",
+    "version": "13.5.40",
+    "reason": "unmatched"
+  },
+  {
+    "name": "荒野大镖客",
+    "type": "2",
+    "version": "1.58.63226194",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气骑士前传",
+    "type": "2",
+    "version": "1.13.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "无相生",
+    "type": "2",
+    "version": "1.2.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "相册助手",
+    "type": "1",
+    "version": "2026.1020",
+    "reason": "unmatched"
+  },
+  {
+    "name": "美图秀秀",
+    "type": "1",
+    "version": "12.22.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "OldRoll 复古胶片相机",
+    "type": "1",
+    "version": "8.9.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "AI外教",
+    "type": "1",
+    "version": "6.8.92",
+    "reason": "unmatched"
+  },
+  {
+    "name": "闲鱼",
+    "type": "1",
+    "version": "7.28.80",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Colorful Widget",
+    "type": "1",
+    "version": "19.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "VidHub",
+    "type": "1",
+    "version": "3.0.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "塞尔达传说：旷野之息",
+    "type": "2",
+    "version": "3.2.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "百鬼魔道",
+    "type": "2",
+    "version": "1.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "海贼王：海洋盛宴",
+    "type": "2",
+    "version": "1.0.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "INSAV瑟瑟",
+    "type": "1",
+    "version": "1.0.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "搜剧AI",
+    "type": "3",
+    "version": "0.1.2.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "MIX 滤镜大师",
+    "type": "1",
+    "version": "5.4.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "香芋壁纸",
+    "type": "1",
+    "version": "2.1.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "哔哩哔哩",
+    "type": "1",
+    "version": "9.16.14",
+    "reason": "unmatched"
+  },
+  {
+    "name": "空洞骑士：丝之歌数据包",
+    "type": "2",
+    "version": "26.10.26",
+    "reason": "unmatched"
+  },
+  {
+    "name": "空洞骑士：丝之歌",
+    "type": "2",
+    "version": "26.10.26",
+    "reason": "unmatched"
+  },
+  {
+    "name": "无他相机",
+    "type": "1",
+    "version": "7.5.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kumone",
+    "type": "3",
+    "version": "0.3.22",
+    "reason": "unmatched"
+  },
+  {
+    "name": "扫描全能王",
+    "type": "1",
+    "version": "7.27.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "亚瑟浏览器",
+    "type": "1",
+    "version": "25.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "SOUL",
+    "type": "1",
+    "version": "6.40.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "GTA V_优化增强",
+    "type": "2",
+    "version": "6.4.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "蜡笔小新：煤炭镇的小白",
+    "type": "2",
+    "version": "1.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气骑士国服",
+    "type": "2",
+    "version": "8.7.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.80_多开推送wx",
+    "type": "1",
+    "version": "8.0.80",
+    "reason": "unmatched"
+  },
+  {
+    "name": "SenPlayer",
+    "type": "1",
+    "version": "6.2.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube（iOS 17.0+）",
+    "type": "1",
+    "version": "21.42.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "DJ串烧集",
+    "type": "1",
+    "version": "2.6.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "塞尔达传说：旷野之息",
+    "type": "2",
+    "version": "1.9.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "忍者神龟：施莱德的复仇",
+    "type": "2",
+    "version": "1.2.15",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Beans Music",
+    "type": "3",
+    "version": "2.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "拦截猫",
+    "type": "1",
+    "version": "1.6.19",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音_40.8.0_抖音多开助手",
+    "type": "1",
+    "version": "40.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音_40.8.0_魔术师多开",
+    "type": "1",
+    "version": "40.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "飓风相机",
+    "type": "1",
+    "version": "1.8.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Simple Live",
+    "type": "1",
+    "version": "1.13.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "X",
+    "type": "1",
+    "version": "12.35",
+    "reason": "unmatched"
+  },
+  {
+    "name": "美册视频制作",
+    "type": "1",
+    "version": "7.5.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "咩咩启示录",
+    "type": "2",
+    "version": "1.4.13",
+    "reason": "unmatched"
+  },
+  {
+    "name": "泰拉瑞亚",
+    "type": "2",
+    "version": "1.4.58001",
+    "reason": "unmatched"
+  },
+  {
+    "name": "CS2 手游",
+    "type": "2",
+    "version": "1.3.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄小说",
+    "type": "1",
+    "version": "7.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果短剧",
+    "type": "1",
+    "version": "7.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "AniCh",
+    "type": "3",
+    "version": "1.5.27",
+    "reason": "unmatched"
+  },
+  {
+    "name": "一个One",
+    "type": "1",
+    "version": "1.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄畅听",
+    "type": "1",
+    "version": "6.7.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "彩云天气Pro",
+    "type": "1",
+    "version": "7.63.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "彩云天气",
+    "type": "1",
+    "version": "7.63.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果漫剧",
+    "type": "1",
+    "version": "7.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "无悔华夏",
+    "type": "2",
+    "version": "1.2.419",
+    "reason": "unmatched"
+  },
+  {
+    "name": "师父 Sifu",
+    "type": "2",
+    "version": "1.0.254260",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王者荣耀国际服",
+    "type": "2",
+    "version": "12.1.1014",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kumone",
+    "type": "3",
+    "version": "0.3.21",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TOK CAM",
+    "type": "1",
+    "version": "1.8.195",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iBox",
+    "type": "3",
+    "version": "2.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "解压专家",
+    "type": "1",
+    "version": "6.7.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "光卷",
+    "type": "1",
+    "version": "1.1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小火箭 Shadowrocket",
+    "type": "1",
+    "version": "2.2.72",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ArkRPG",
+    "type": "1",
+    "version": "2.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "GTA V",
+    "type": "2",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "枪火重生 Gunfire Reborn",
+    "type": "2",
+    "version": "1.0.30",
+    "reason": "unmatched"
+  },
+  {
+    "name": "追剧达人",
+    "type": "3",
+    "version": "1.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "暮色（原YBox）",
+    "type": "1",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小红书",
+    "type": "1",
+    "version": "9.5.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小红书",
+    "type": "1",
+    "version": "9.5.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "快手",
+    "type": "1",
+    "version": "14.9.10",
+    "reason": "unmatched"
+  },
+  {
+    "name": "文墨天机Pro",
+    "type": "1",
+    "version": "2.5.29",
+    "reason": "unmatched"
+  },
+  {
+    "name": "重生细胞 Dead Cells",
+    "type": "2",
+    "version": "3.5.13",
+    "reason": "unmatched"
+  },
+  {
+    "name": "吸血鬼爬行者",
+    "type": "2",
+    "version": "1.6.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "多邻国（iOS 17.0+）",
+    "type": "1",
+    "version": "7.143.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Wloc 虚拟定位_iOS 27系统",
+    "type": "4",
+    "version": "1.1.2-27",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Wloc 虚拟定位_iOS 18-26系统",
+    "type": "4",
+    "version": "1.1.2-27",
+    "reason": "unmatched"
+  },
+  {
+    "name": "格式转换",
+    "type": "1",
+    "version": "4.16",
+    "reason": "unmatched"
+  },
+  {
+    "name": "美图秀秀",
+    "type": "1",
+    "version": "12.20.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "自定义水印相机",
+    "type": "1",
+    "version": "2.3.06",
+    "reason": "unmatched"
+  },
+  {
+    "name": "星露谷物语",
+    "type": "2",
+    "version": "16.15.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "俏皮脸 Sally Face",
+    "type": "2",
+    "version": "1.5.55",
+    "reason": "unmatched"
+  },
+  {
+    "name": "一个one",
+    "type": "3",
+    "version": "4.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "栗子漫画",
+    "type": "1",
+    "version": "1.1.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音_40.70_抖音多开助手",
+    "type": "1",
+    "version": "40.70",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "47.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "向僵尸开炮",
+    "type": "2",
+    "version": "1.60.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "明日方舟",
+    "type": "2",
+    "version": "2.7.81",
+    "reason": "unmatched"
+  },
+  {
+    "name": "迷雾大陆",
+    "type": "2",
+    "version": "15.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "欢乐钓鱼大师",
+    "type": "2",
+    "version": "2.14.264275",
+    "reason": "unmatched"
+  },
+  {
+    "name": "今日水印相机",
+    "type": "1",
+    "version": "3.0.470",
+    "reason": "unmatched"
+  },
+  {
+    "name": "读不舍手",
+    "type": "1",
+    "version": "3.1.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "飓风相机",
+    "type": "1",
+    "version": "1.8.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "VidGrab",
+    "type": "1",
+    "version": "1.3.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Picsew",
+    "type": "1",
+    "version": "3.19.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王国保卫战6：新启程",
+    "type": "2",
+    "version": "1.01.010",
+    "reason": "unmatched"
+  },
+  {
+    "name": "饥荒联机版",
+    "type": "2",
+    "version": "2.2.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ROM游戏下载器",
+    "type": "1",
+    "version": "1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "网易云音乐",
+    "type": "3",
+    "version": "9.6.07",
+    "reason": "unmatched"
+  },
+  {
+    "name": "闪卡",
+    "type": "1",
+    "version": "2.20.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.46",
+    "reason": "unmatched"
+  },
+  {
+    "name": "魔法工艺",
+    "type": "2",
+    "version": "1.2.37",
+    "reason": "unmatched"
+  },
+  {
+    "name": "栖阅",
+    "type": "1",
+    "version": "2027.01.01",
+    "reason": "unmatched"
+  },
+  {
+    "name": "字幕翻译",
+    "type": "1",
+    "version": "1.6.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "WhatsApp",
+    "type": "1",
+    "version": "26.39.74",
+    "reason": "unmatched"
+  },
+  {
+    "name": "WA Business",
+    "type": "1",
+    "version": "26.39.73",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Car Parking 2",
+    "type": "2",
+    "version": "1.4.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "帮帮识字",
+    "type": "1",
+    "version": "3.51.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "有道留学听课宝",
+    "type": "1",
+    "version": "3.1.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "爱笔思画 X",
+    "type": "1",
+    "version": "14.1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "海之号角3：暗影之海传说",
+    "type": "2",
+    "version": "100.120845",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Wloc 虚拟定位",
+    "type": "4",
+    "version": "1.0.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "驾照考试通",
+    "type": "1",
+    "version": "1.0.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "壁纸",
+    "type": "1",
+    "version": "6.0.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元书输入法",
+    "type": "1",
+    "version": "1.11.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "一键实况",
+    "type": "1",
+    "version": "1.3.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "非凡英雄",
+    "type": "2",
+    "version": "3.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸2",
+    "type": "2",
+    "version": "4.2.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "日杂相机",
+    "type": "1",
+    "version": "2.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "画涯极速版",
+    "type": "1",
+    "version": "2.2.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "万年历",
+    "type": "1",
+    "version": "7.5.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "文档快扫",
+    "type": "1",
+    "version": "3.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "滚动截屏",
+    "type": "1",
+    "version": "2.5.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "幻想生活i",
+    "type": "2",
+    "version": "2.2.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "雷霆战机：集结",
+    "type": "2",
+    "version": "1.28.10",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.1.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "47.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Simple Live",
+    "type": "1",
+    "version": "1.13.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Turrit",
+    "type": "1",
+    "version": "1.5.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "艾希 - ICEY",
+    "type": "2",
+    "version": "1.1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kumone",
+    "type": "3",
+    "version": "0.3.20",
+    "reason": "unmatched"
+  },
+  {
+    "name": "全剧视界",
+    "type": "3",
+    "version": "1.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "甜心直播",
+    "type": "1",
+    "version": "5.4.16",
+    "reason": "unmatched"
+  },
+  {
+    "name": "SCRL",
+    "type": "1",
+    "version": "9.57.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "保卫萝卜3",
+    "type": "2",
+    "version": "6.3.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "地铁跑酷",
+    "type": "2",
+    "version": "7.06.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄小说",
+    "type": "1",
+    "version": "7.3.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄音乐",
+    "type": "1",
+    "version": "6.7.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果短剧",
+    "type": "1",
+    "version": "7.3.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果漫剧",
+    "type": "1",
+    "version": "7.3.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "去水印大师",
+    "type": "1",
+    "version": "2.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "惊奇剑士",
+    "type": "2",
+    "version": "1.34",
+    "reason": "unmatched"
+  },
+  {
+    "name": "神之亵渎",
+    "type": "2",
+    "version": "5.6.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.79_多开推送wx",
+    "type": "1",
+    "version": "8.0.79",
+    "reason": "unmatched"
+  },
+  {
+    "name": "山丘阅读",
+    "type": "1",
+    "version": "5.71",
+    "reason": "unmatched"
+  },
+  {
+    "name": "InShot",
+    "type": "1",
+    "version": "1.99.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Egern",
+    "type": "4",
+    "version": "2.21.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "恐怖学校：白色情人节",
+    "type": "2",
+    "version": "2.2.275",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.79_多开推送纯净版",
+    "type": "1",
+    "version": "8.0.79",
+    "reason": "unmatched"
+  },
+  {
+    "name": "动听播放器",
+    "type": "3",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果鉴",
+    "type": "3",
+    "version": "0.2.51",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.1.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "录屏 Record it!",
+    "type": "1",
+    "version": "5.0.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "战魂铭人",
+    "type": "2",
+    "version": "3.6.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "轻悦时光",
+    "type": "1",
+    "version": "2.2.0925",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Quantumult X",
+    "type": "4",
+    "version": "1.8.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube（iOS 17.0+）",
+    "type": "1",
+    "version": "21.38.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红怪 Carrion",
+    "type": "2",
+    "version": "1.0.34",
+    "reason": "unmatched"
+  },
+  {
+    "name": "搜剧AI",
+    "type": "3",
+    "version": "1.0.22",
+    "reason": "unmatched"
+  },
+  {
+    "name": "撸健康",
+    "type": "1",
+    "version": "3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "扫描全能王",
+    "type": "1",
+    "version": "7.26.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我的世界_国际版 Minecraft",
+    "type": "2",
+    "version": "1.26.51",
+    "reason": "unmatched"
+  },
+  {
+    "name": "模拟城市:我是市长 ",
+    "type": "2",
+    "version": "1.82.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "蛋蛋不语",
+    "type": "3",
+    "version": "1.0.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "为截图",
+    "type": "1",
+    "version": "2.4.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Doka相机",
+    "type": "1",
+    "version": "2.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "青柠设计",
+    "type": "1",
+    "version": "2.2.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "猛鬼宿舍",
+    "type": "2",
+    "version": "2.5.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "大师兄影视",
+    "type": "3",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "百度网盘",
+    "type": "1",
+    "version": "13.34.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "飓风相机",
+    "type": "1",
+    "version": "1.8.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "雅俗共赏",
+    "type": "1",
+    "version": "1.1.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王国保卫战6：新启程",
+    "type": "2",
+    "version": "1.00.008",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kumone",
+    "type": "3",
+    "version": "0.3.19",
+    "reason": "unmatched"
+  },
+  {
+    "name": "撸健康",
+    "type": "1",
+    "version": "2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "VDIT - 视频剪辑",
+    "type": "1",
+    "version": "4.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "拼豆画 - 像素创意工坊",
+    "type": "1",
+    "version": "1.1.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "土豆兄弟 Brotato",
+    "type": "2",
+    "version": "1.3.396",
+    "reason": "unmatched"
+  },
+  {
+    "name": "遗弃之地",
+    "type": "2",
+    "version": "0.1.65",
+    "reason": "unmatched"
+  },
+  {
+    "name": "克拉壁纸",
+    "type": "1",
+    "version": "9.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "贝瓦儿歌",
+    "type": "1",
+    "version": "7.6.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音_40.5.0_抖音助手多开",
+    "type": "1",
+    "version": "40.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音_40.5.0_魔术师多开",
+    "type": "1",
+    "version": "40.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "大侠立志传",
+    "type": "2",
+    "version": "1.2.130",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气骑士",
+    "type": "2",
+    "version": "8.5.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "喜马拉雅",
+    "type": "3",
+    "version": "9.5.13",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Wloc 虚拟定位",
+    "type": "4",
+    "version": "1.0.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "X",
+    "type": "1",
+    "version": "12.27",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我比武特牛",
+    "type": "2",
+    "version": "0.65.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "地球末日：生存",
+    "type": "2",
+    "version": "1.52.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "MIX 滤镜大师",
+    "type": "1",
+    "version": "5.4.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ProKnockout",
+    "type": "1",
+    "version": "7.89",
+    "reason": "unmatched"
+  },
+  {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.41",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Plove",
+    "type": "1",
+    "version": "1.0.11",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果漫剧",
+    "type": "1",
+    "version": "7.3.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我的桌面 iScreen",
+    "type": "1",
+    "version": "5.1.05",
+    "reason": "unmatched"
+  },
+  {
+    "name": "江湖小说",
+    "type": "1",
+    "version": "3.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "最美壁纸",
+    "type": "1",
+    "version": "5.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "MOMO陌陌",
+    "type": "1",
+    "version": "9.22.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "命运转轮",
+    "type": "2",
+    "version": "1.0.24",
+    "reason": "unmatched"
+  },
+  {
+    "name": "彩云天气Pro",
+    "type": "1",
+    "version": "7.63.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "彩云天气",
+    "type": "1",
+    "version": "7.63.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小红书",
+    "type": "1",
+    "version": "9.47",
+    "reason": "unmatched"
+  },
+  {
     "name": "红警2资源包.zip",
     "type": "2",
     "version": "1.0.7",
-    "reason": "non-ipa"
+    "reason": "unmatched"
+  },
+  {
+    "name": "红警2",
+    "type": "2",
+    "version": "1.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "PiliPlus",
+    "type": "1",
+    "version": "2.1.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Instagram",
+    "type": "1",
+    "version": "446.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我比武特牛",
+    "type": "2",
+    "version": "0.63.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "洛伊的移动要塞",
+    "type": "2",
+    "version": "2.1.00",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.28.0",
+    "type": "2",
+    "version": "0.28.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "蜂鸟众包",
+    "type": "1",
+    "version": "10.7.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "自定义水印相机",
+    "type": "1",
+    "version": "2.3.05",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Pica Comic",
+    "type": "1",
+    "version": "4.2.11",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iBox",
+    "type": "3",
+    "version": "2.4.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音多开_40.4.0_抖音助手",
+    "type": "1",
+    "version": "40.4.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "OmoFun",
+    "type": "3",
+    "version": "1.1.77",
+    "reason": "unmatched"
+  },
+  {
+    "name": "模拟人生 Sims FreePlay",
+    "type": "2",
+    "version": "117.180231",
+    "reason": "unmatched"
+  },
+  {
+    "name": "拦截猫",
+    "type": "1",
+    "version": "1.6.11",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音_40.4.0_魔术师",
+    "type": "1",
+    "version": "40.4.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "喂养深渊 Feed the Deep",
+    "type": "2",
+    "version": "1.0.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "开心消消乐",
+    "type": "2",
+    "version": "1.161.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.1.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.78_多开推送wx",
+    "type": "1",
+    "version": "8.0.78",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "46.7.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小火箭 Shadowrocket",
+    "type": "1",
+    "version": "2.2.92",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Surge（证书版）",
+    "type": "1",
+    "version": "5.22.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气骑士-国际服",
+    "type": "2",
+    "version": "8.5.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "渔帆暗涌 DREDGE",
+    "type": "2",
+    "version": "1.5.18",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Breeze",
+    "type": "1",
+    "version": "3.0.30",
+    "reason": "unmatched"
+  },
+  {
+    "name": "今日水印相机",
+    "type": "1",
+    "version": "3.0.450",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.1.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "登山赛车2",
+    "type": "2",
+    "version": "1.74.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "梦幻家园",
+    "type": "2",
+    "version": "9.9.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "梦想城镇",
+    "type": "2",
+    "version": "38.1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ImgPlay",
+    "type": "1",
+    "version": "6.7.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "快手",
+    "type": "1",
+    "version": "14.8.10",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Teleprompter",
+    "type": "1",
+    "version": "12.2.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.39",
+    "reason": "unmatched"
+  },
+  {
+    "name": "魔法工艺",
+    "type": "2",
+    "version": "1.2.36",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸™ 3",
+    "type": "2",
+    "version": "32.0.10",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸™ 2",
+    "type": "2",
+    "version": "1002",
+    "reason": "unmatched"
+  },
+  {
+    "name": "SOUL",
+    "type": "1",
+    "version": "6.34.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "多邻国（iOS 17.0+）",
+    "type": "1",
+    "version": "7.137.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "多邻国（iOS 16.x）",
+    "type": "1",
+    "version": "7.101.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "多邻国（iOS 16 以下）",
+    "type": "1",
+    "version": "7.94.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube（iOS 17.0+）",
+    "type": "1",
+    "version": "21.35.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube（iOS 16.x）",
+    "type": "1",
+    "version": "21.33.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "PicCollageg",
+    "type": "1",
+    "version": "8.66.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "CarX Street",
+    "type": "2",
+    "version": "1.21.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "赵云与阿斗",
+    "type": "2",
+    "version": "1.0.21",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音多开_40.2.0_抖音助手",
+    "type": "1",
+    "version": "40.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "美颜相机",
+    "type": "1",
+    "version": "13.3.10",
+    "reason": "unmatched"
+  },
+  {
+    "name": "DJ多多",
+    "type": "1",
+    "version": "4.3.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "预言奇谈 Foretales",
+    "type": "2",
+    "version": "1.3.17",
+    "reason": "unmatched"
+  },
+  {
+    "name": "快来当领主_国际服",
+    "type": "2",
+    "version": "1.2.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "InShot",
+    "type": "1",
+    "version": "1.99.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "AListServer",
+    "type": "1",
+    "version": "2.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Wallpics",
+    "type": "1",
+    "version": "4.0.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "指尖时光",
+    "type": "1",
+    "version": "9.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "不存在的你和我",
+    "type": "2",
+    "version": "1.1.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Punko.io",
+    "type": "2",
+    "version": "1.1.12",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Beans Music",
+    "type": "3",
+    "version": "1.5.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.76_多开推送qy",
+    "type": "1",
+    "version": "8.0.76",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ProCCD",
+    "type": "1",
+    "version": "6.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Noteful",
+    "type": "1",
+    "version": "1.4.40",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸恐怖版",
+    "type": "2",
+    "version": "1.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音_40.2.0_魔术师",
+    "type": "1",
+    "version": "40.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "QQ空间归档",
+    "type": "1",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "相册助手",
+    "type": "1",
+    "version": "2026.0823",
+    "reason": "unmatched"
+  },
+  {
+    "name": "胡闹地牢",
+    "type": "2",
+    "version": "2.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "46.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ReWord",
+    "type": "1",
+    "version": "4.3.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "篝火2：未知的海岸",
+    "type": "2",
+    "version": "2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "心灵渡船：灵魂摆渡人",
+    "type": "2",
+    "version": "2.16",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iBox",
+    "type": "3",
+    "version": "2.4.8.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "快手",
+    "type": "1",
+    "version": "14.7.30",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小红书",
+    "type": "1",
+    "version": "9.44.1",
+    "reason": "unmatched"
   },
   {
     "name": "爱笔思画 X",
@@ -12,16 +3360,2308 @@
     "reason": "unmatched"
   },
   {
+    "name": "末日逃亡 DYSMANTLE",
+    "type": "2",
+    "version": "1.4.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "手动挡停车场 Car Parking",
+    "type": "2",
+    "version": "4.9.10",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.76_多开推送wx",
+    "type": "1",
+    "version": "8.0.76",
+    "reason": "unmatched"
+  },
+  {
+    "name": "素材神器Pro",
+    "type": "1",
+    "version": "1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Pure Live",
+    "type": "1",
+    "version": "2.1.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "录屏大师",
+    "type": "1",
+    "version": "3.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气骑士-国际服",
+    "type": "2",
+    "version": "8.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "梦想城镇",
+    "type": "2",
+    "version": "38.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "扫描全能王",
+    "type": "1",
+    "version": "7.24.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube",
+    "type": "1",
+    "version": "21.33.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Instagram",
+    "type": "1",
+    "version": "443.00",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Spotify",
+    "type": "1",
+    "version": "9.1.74",
+    "reason": "unmatched"
+  },
+  {
+    "name": "湖之仆从 Servant Of The Lake",
+    "type": "2",
+    "version": "1.6.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.33",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.26.0",
+    "type": "2",
+    "version": "0.26.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "星光·阿西西",
+    "type": "1",
+    "version": "1.1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "遥光·阿西西",
+    "type": "1",
+    "version": "1.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Turrit",
+    "type": "1",
+    "version": "1.5.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "这是我的战争",
+    "type": "2",
+    "version": "2.0.67",
+    "reason": "unmatched"
+  },
+  {
+    "name": "超级黑暗欺骗",
+    "type": "2",
+    "version": "2.2.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "EplayerX",
+    "type": "1",
+    "version": "10.0.17",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元书输入法",
+    "type": "1",
+    "version": "1.7.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "欧洲卡车模拟器 3",
+    "type": "2",
+    "version": "0.47.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "今日水印相机",
+    "type": "1",
+    "version": "3.0.431",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "儿歌点点",
+    "type": "1",
+    "version": "4.8.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.29",
+    "reason": "unmatched"
+  },
+  {
+    "name": "百度网盘",
+    "type": "1",
+    "version": "13.31.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怒之铁拳4",
+    "type": "2",
+    "version": "1.3.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "蛋花小说",
+    "type": "1",
+    "version": "6.75",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.75_多开推送wx",
+    "type": "1",
+    "version": "8.0.75",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Animeko",
+    "type": "3",
+    "version": "6.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "字幕翻译",
+    "type": "1",
+    "version": "1.6.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "传说法师",
+    "type": "2",
+    "version": "1.04",
+    "reason": "unmatched"
+  },
+  {
+    "name": "WPS Office",
+    "type": "1",
+    "version": "12.2.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "念念手帐",
+    "type": "1",
+    "version": "2.05",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微博",
+    "type": "1",
+    "version": "16.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "博德之门 2：增强版",
+    "type": "2",
+    "version": "2.7.38",
+    "reason": "unmatched"
+  },
+  {
+    "name": "亚托莉-我挚爱的时光 ATRI",
+    "type": "2",
+    "version": "1.0.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "哔哩哔哩 cilicili",
+    "type": "1",
+    "version": "1.0.18",
+    "reason": "unmatched"
+  },
+  {
+    "name": "瘟疫公司 Plague Inc",
+    "type": "2",
+    "version": "1.24.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我的世界_国际版 Minecraft",
+    "type": "2",
+    "version": "1.26.46.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "美图秀秀",
+    "type": "1",
+    "version": "12.16.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "黄豆短剧",
+    "type": "1",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "无他相机",
+    "type": "1",
+    "version": "7.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "哥布林寿司 Goblin Sushi",
+    "type": "2",
+    "version": "0.5.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "动听音乐",
+    "type": "3",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "帮帮识字",
+    "type": "1",
+    "version": "3.50.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "双箭头豪华版",
+    "type": "2",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "千阅",
+    "type": "1",
+    "version": "2.9.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "壁纸",
+    "type": "1",
+    "version": "5.1.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "快手",
+    "type": "1",
+    "version": "14.6.50",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王国保卫战：传奇",
+    "type": "2",
+    "version": "3.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抓抓地牢+",
+    "type": "2",
+    "version": "1.0.606",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音多开_39.8.0_抖音助手",
+    "type": "1",
+    "version": "39.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音_39.8.0_魔术师",
+    "type": "1",
+    "version": "39.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "多少兄弟 How Many Dudes",
+    "type": "2",
+    "version": "100.0.891",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "拦截猫",
+    "type": "1",
+    "version": "1.6.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ImgPlay",
+    "type": "1",
+    "version": "6.7.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "苏丹的游戏",
+    "type": "2",
+    "version": "1.0.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "無盡輪迴：鬼域摸金",
+    "type": "2",
+    "version": "1.0.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "网易云音乐",
+    "type": "3",
+    "version": "9.5.60",
+    "reason": "unmatched"
+  },
+  {
+    "name": "高德地图",
+    "type": "1",
+    "version": "16.22.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "魔法工艺",
+    "type": "2",
+    "version": "1.2.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "四叶草深渊 CloverPit",
+    "type": "2",
+    "version": "1.4.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "橘汁影视",
+    "type": "3",
+    "version": "1.1.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "呼啦少儿英语",
+    "type": "1",
+    "version": "1.47.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "哔哩哔哩",
+    "type": "1",
+    "version": "9.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "‎Punko.io: Roguelike TD",
+    "type": "2",
+    "version": "1.1.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.25.5",
+    "type": "2",
+    "version": "0.25.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "欲望女神 Lust Goddess",
+    "type": "2",
+    "version": "19.07",
+    "reason": "unmatched"
+  },
+  {
+    "name": "彩云天气Pro",
+    "type": "1",
+    "version": "7.62.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "彩云天气",
+    "type": "1",
+    "version": "7.62.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "极简阅读",
+    "type": "1",
+    "version": "2.16",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Instagram",
+    "type": "1",
+    "version": "439.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "可口的披萨",
+    "type": "2",
+    "version": "5.54.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "返校 Detention",
+    "type": "2",
+    "version": "1.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音（多开可登录）",
+    "type": "1",
+    "version": "39.7.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小旋风收音机",
+    "type": "1",
+    "version": "6.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "节点提取器",
+    "type": "1",
+    "version": "2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "饥荒联机版",
+    "type": "2",
+    "version": "1.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "虚空循环 Voidloop",
+    "type": "2",
+    "version": "1.0.71",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "46.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小红书（内置小红薯插件）",
+    "type": "1",
+    "version": "9.39",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube",
+    "type": "1",
+    "version": "21.29.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "帝国传奇：像素英雄",
+    "type": "2",
+    "version": "1.1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.25",
+    "type": "2",
+    "version": "0.25",
+    "reason": "unmatched"
+  },
+  {
+    "name": "企业微信",
+    "type": "1",
+    "version": "5.0.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "快手",
+    "type": "1",
+    "version": "14.6.20",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ViiTor实时翻译",
+    "type": "1",
+    "version": "2.3.52",
+    "reason": "unmatched"
+  },
+  {
+    "name": "困兽之国 Drova",
+    "type": "2",
+    "version": "1.3.42",
+    "reason": "unmatched"
+  },
+  {
+    "name": "开心消消乐",
+    "type": "2",
+    "version": "1.159.20",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小鸡模拟器",
+    "type": "1",
+    "version": "1.6.10.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Gopeed",
+    "type": "4",
+    "version": "1.9.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "open改图神器",
+    "type": "1",
+    "version": "1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "MiraPlay",
+    "type": "3",
+    "version": "1.13",
+    "reason": "unmatched"
+  },
+  {
+    "name": "地铁跑酷",
+    "type": "2",
+    "version": "4.12.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Forward - 新视界",
+    "type": "1",
+    "version": "1.3.17",
+    "reason": "unmatched"
+  },
+  {
     "name": "GE植物大战僵尸项目压缩包",
     "type": "2",
     "version": "0.11.0",
-    "reason": "non-ipa"
+    "reason": "unmatched"
+  },
+  {
+    "name": "GE植物大战僵尸加载器",
+    "type": "2",
+    "version": "0.4.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "飞鸭AI记账",
+    "type": "1",
+    "version": "3.2.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "M3U8Pro",
+    "type": "1",
+    "version": "3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "皇室战争",
+    "type": "2",
+    "version": "15.535.13",
+    "reason": "unmatched"
+  },
+  {
+    "name": "以撒的结合：重生",
+    "type": "2",
+    "version": "1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.75_多开wx美化版",
+    "type": "1",
+    "version": "8.0.75",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Breeze",
+    "type": "1",
+    "version": "3.0.21",
+    "reason": "unmatched"
+  },
+  {
+    "name": "光遇",
+    "type": "2",
+    "version": "0.16.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "杀戮尖塔 2",
+    "type": "2",
+    "version": "1.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "AniCh",
+    "type": "3",
+    "version": "1.5.20",
+    "reason": "unmatched"
+  },
+  {
+    "name": "ProCCD",
+    "type": "1",
+    "version": "6.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "火焰审判",
+    "type": "2",
+    "version": "1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "弹丸论破S",
+    "type": "2",
+    "version": "1.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Aidoku",
+    "type": "1",
+    "version": "0.8.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "安尼姆的无尽旅途",
+    "type": "2",
+    "version": "1.0.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "超市模拟器 SuperMarket",
+    "type": "2",
+    "version": "1.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "汽水音乐",
+    "type": "3",
+    "version": "20.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Oneanimep",
+    "type": "3",
+    "version": "1.4.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.25",
+    "reason": "unmatched"
+  },
+  {
+    "name": "欢乐斗地主",
+    "type": "2",
+    "version": "7.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音_39.5.0_魔术师",
+    "type": "1",
+    "version": "39.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "牛牛影视",
+    "type": "3",
+    "version": "1.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "泰拉瑞亚",
+    "type": "2",
+    "version": "1.4.56002",
+    "reason": "unmatched"
+  },
+  {
+    "name": "鬼谷八荒",
+    "type": "2",
+    "version": "1.795",
+    "reason": "unmatched"
+  },
+  {
+    "name": "X",
+    "type": "1",
+    "version": "12.5.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "火柴人战争-遗产",
+    "type": "2",
+    "version": "2026.1.787",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.24-原比例",
+    "type": "2",
+    "version": "0.24",
+    "reason": "unmatched"
+  },
+  {
+    "name": "UZ影视",
+    "type": "3",
+    "version": "1.6.76",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Animeko",
+    "type": "3",
+    "version": "5.7.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TOK CAM",
+    "type": "1",
+    "version": "1.8.186",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气骑士",
+    "type": "2",
+    "version": "8.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "梦想城镇",
+    "type": "2",
+    "version": "37.0.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.0.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.0.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "弹丸论破V3",
+    "type": "2",
+    "version": "1.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "向僵尸开炮",
+    "type": "2",
+    "version": "1.0.46",
+    "reason": "unmatched"
+  },
+  {
+    "name": "无他相机",
+    "type": "1",
+    "version": "7.4.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "文墨天机Pro",
+    "type": "1",
+    "version": "2.5.18",
+    "reason": "unmatched"
+  },
+  {
+    "name": "部落冲突",
+    "type": "2",
+    "version": "18.400.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "沙石镇时光",
+    "type": "2",
+    "version": "1.1.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "OmoFun",
+    "type": "3",
+    "version": "1.1.63",
+    "reason": "unmatched"
+  },
+  {
+    "name": "墨迹天气",
+    "type": "1",
+    "version": "9.0940.02",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Instagram",
+    "type": "1",
+    "version": "436.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "茂林源记",
+    "type": "2",
+    "version": "2.1.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "浮岛冒险",
+    "type": "2",
+    "version": "1.04",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Spotify",
+    "type": "1",
+    "version": "9.1.60",
+    "reason": "unmatched"
+  },
+  {
+    "name": "MOMO 陌陌",
+    "type": "1",
+    "version": "9.21.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "喵斯快跑",
+    "type": "2",
+    "version": "6.4.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "忆我",
+    "type": "2",
+    "version": "1.0.261",
+    "reason": "unmatched"
+  },
+  {
+    "name": "PiliPlus",
+    "type": "3",
+    "version": "2.0.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果短剧",
+    "type": "1",
+    "version": "7.2.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Turrit",
+    "type": "1",
+    "version": "1.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "龙之矛",
+    "type": "2",
+    "version": "1.0.23",
+    "reason": "unmatched"
+  },
+  {
+    "name": "雪居之地",
+    "type": "2",
+    "version": "1.2.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "CAD快速看图",
+    "type": "1",
+    "version": "6.1.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "千棋百计 Gambonanza",
+    "type": "2",
+    "version": "1.2.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "千阅",
+    "type": "1",
+    "version": "2.9.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "汽水音乐",
+    "type": "3",
+    "version": "19.8.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我的世界_国际版 Minecraft",
+    "type": "2",
+    "version": "1.26.30",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸精华版",
+    "type": "2",
+    "version": "1.10.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "扫描全能王",
+    "type": "1",
+    "version": "7.20.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube",
+    "type": "1",
+    "version": "21.25.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "橘子影视",
+    "type": "3",
+    "version": "1.3.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "西奥小镇 TheoTown",
+    "type": "2",
+    "version": "1.12.74",
+    "reason": "unmatched"
+  },
+  {
+    "name": "星之终途 - 汉化版",
+    "type": "2",
+    "version": "1.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "SOUL",
+    "type": "1",
+    "version": "6.24.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "快手",
+    "type": "1",
+    "version": "14.5.30",
+    "reason": "unmatched"
+  },
+  {
+    "name": "弹丸论破2",
+    "type": "2",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "扑克瀑布 Cascadou",
+    "type": "2",
+    "version": "1.0.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "QQ",
+    "type": "1",
+    "version": "9.3.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "铲子骑士",
+    "type": "2",
+    "version": "2.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iBox",
+    "type": "3",
+    "version": "2.4.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "迷你世界 0.52.1-普通版（版本号-13）",
+    "type": "2",
+    "version": "0.52.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "彩云天气Pro",
+    "type": "1",
+    "version": "7.60.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "彩云天气",
+    "type": "1",
+    "version": "7.60.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.0.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.23-无黑边",
+    "type": "2",
+    "version": "0.23",
+    "reason": "unmatched"
+  },
+  {
+    "name": "UZ 影视",
+    "type": "3",
+    "version": "1.6.75",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.0.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "弹丸论破",
+    "type": "2",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸2_国服",
+    "type": "2",
+    "version": "4.1.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我的桌面 iScreen",
+    "type": "1",
+    "version": "4.4.30",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "45.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "安心天气",
+    "type": "1",
+    "version": "2.6.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "元气骑士",
+    "type": "2",
+    "version": "8.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小飞船大冒险",
+    "type": "2",
+    "version": "1.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果短剧",
+    "type": "3",
+    "version": "7.2.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube Music",
+    "type": "3",
+    "version": "9.23.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "人类一败涂地",
+    "type": "2",
+    "version": "2.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "文明时代2：决定版",
+    "type": "2",
+    "version": "2.0.1236",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小红书（内置小红薯插件）",
+    "type": "1",
+    "version": "9.34",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube",
+    "type": "1",
+    "version": "21.22.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.23",
+    "reason": "unmatched"
+  },
+  {
+    "name": "霰弹枪国王 Shotgun King",
+    "type": "2",
+    "version": "1.1.28",
+    "reason": "unmatched"
+  },
+  {
+    "name": "柠檬音乐",
+    "type": "3",
+    "version": "1.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "漫阅+",
+    "type": "1",
+    "version": "1.8.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪物猎人物语_汉化版",
+    "type": "2",
+    "version": "1.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "懂球帝",
+    "type": "1",
+    "version": "2.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音（多开可登录）",
+    "type": "1",
+    "version": "39.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "尼可梦：灭绝 Nexomon",
+    "type": "2",
+    "version": "2.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "地狱边境 LIMBO+",
+    "type": "2",
+    "version": "1.0.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版v0.22-无黑边",
+    "type": "2",
+    "version": "0.22",
+    "reason": "unmatched"
+  },
+  {
+    "name": "地牢战争 3",
+    "type": "2",
+    "version": "1.0.22",
+    "reason": "unmatched"
+  },
+  {
+    "name": "口袋城市 2 Pocket City 2",
+    "type": "2",
+    "version": "1.085",
+    "reason": "unmatched"
+  },
+  {
+    "name": "千阅",
+    "type": "1",
+    "version": "2.9.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "部落与弯刀",
+    "type": "2",
+    "version": "1.2.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iBox",
+    "type": "3",
+    "version": "2.4.5_6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "风之旅人 Journey",
+    "type": "2",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Procreate Pocket",
+    "type": "1",
+    "version": "4.0.15",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.74_多开推送wx",
+    "type": "1",
+    "version": "8.0.74",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.74_多开推送qy",
+    "type": "1",
+    "version": "8.0.74",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.74_官替",
+    "type": "1",
+    "version": "8.0.74",
+    "reason": "unmatched"
+  },
+  {
+    "name": "汽水音乐",
+    "type": "3",
+    "version": "19.4.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Mi动漫",
+    "type": "3",
+    "version": "2.4.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "保利桥 Poly Bridge",
+    "type": "2",
+    "version": "1.2.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "SOUL",
+    "type": "1",
+    "version": "6.20.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "翻天喜地凑大钱",
+    "type": "2",
+    "version": "1.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪兽聚合",
+    "type": "1",
+    "version": "1.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "蜜语直播",
+    "type": "1",
+    "version": "3.8.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "史莱姆农场",
+    "type": "2",
+    "version": "1.0.1054",
+    "reason": "unmatched"
+  },
+  {
+    "name": "捣蛋鬼大脚怪",
+    "type": "2",
+    "version": "2.1.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "实况捷径",
+    "type": "4",
+    "version": "3.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iBox",
+    "type": "3",
+    "version": "2.4.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "石油大亨+",
+    "type": "2",
+    "version": "1.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "万能指令",
+    "type": "4",
+    "version": "1.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "漫阅+",
+    "type": "1",
+    "version": "1.8.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "拉娜之星 Planet of Lana",
+    "type": "2",
+    "version": "1.6.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "番茄小说",
+    "type": "1",
+    "version": "7.2.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "圣剑传说3",
+    "type": "2",
+    "version": "1.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "吸血鬼幸存者",
+    "type": "2",
+    "version": "1.9.104",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版-无黑边",
+    "type": "2",
+    "version": "0.21.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "勇者斗恶龙:创世小玩家",
+    "type": "2",
+    "version": "2.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "atvTools",
+    "type": "4",
+    "version": "1.6.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "OmoFun",
+    "type": "3",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "日本田园生活冒险",
+    "type": "2",
+    "version": "1.20.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "太鼓达人",
+    "type": "2",
+    "version": "1.31.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "背包乱斗",
+    "type": "2",
+    "version": "1.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "XP3Player",
+    "type": "1",
+    "version": "1.3.12",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸3",
+    "type": "2",
+    "version": "10.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "宝宝巴士儿歌",
+    "type": "1",
+    "version": "5.8.79",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸融合版",
+    "type": "2",
+    "version": "2.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Infuse",
+    "type": "1",
+    "version": "8.4.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.22",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我的世界_国际版 Minecraft",
+    "type": "2",
+    "version": "1.26.21",
+    "reason": "unmatched"
+  },
+  {
+    "name": "GS聚合",
+    "type": "1",
+    "version": "1.0.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "地牢深处",
+    "type": "2",
+    "version": "0.3.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Turrit",
+    "type": "1",
+    "version": "1.4.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "波比的游戏时间3",
+    "type": "2",
+    "version": "1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "追剧喵",
+    "type": "3",
+    "version": "1.5.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "磁带妖怪",
+    "type": "2",
+    "version": "1.3.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.0.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "全面憨憨战争模拟器",
+    "type": "2",
+    "version": "1.1.03",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Blurrr",
+    "type": "1",
+    "version": "2.3.56",
+    "reason": "unmatched"
+  },
+  {
+    "name": "荒野大镖客",
+    "type": "2",
+    "version": "1.50.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "蜜语直播",
+    "type": "1",
+    "version": "3.8.5.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "QQ",
+    "type": "1",
+    "version": "9.2.85",
+    "reason": "unmatched"
+  },
+  {
+    "name": "挺进地牢",
+    "type": "2",
+    "version": "1.0.417",
+    "reason": "unmatched"
+  },
+  {
+    "name": "GS聚合",
+    "type": "1",
+    "version": "1.0.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "恶果之地",
+    "type": "2",
+    "version": "3.1.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "夏日口袋 Summer Pockets",
+    "type": "2",
+    "version": "1.0.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "最终幻想9（中文汉化版）",
+    "type": "2",
+    "version": "1.4.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "X",
+    "type": "1",
+    "version": "11.88",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音（多开可登录）",
+    "type": "1",
+    "version": "38.7.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "空洞骑士",
+    "type": "2",
+    "version": "1.5.78",
+    "reason": "unmatched"
+  },
+  {
+    "name": "暖雪（国际版）",
+    "type": "2",
+    "version": "3.1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Kazumi-动漫追番",
+    "type": "3",
+    "version": "2.1.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "星之海 Sea of Stars",
+    "type": "2",
+    "version": "1.1.60013",
+    "reason": "unmatched"
+  },
+  {
+    "name": "挨饿荒野 Marooned",
+    "type": "2",
+    "version": "2.6.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "QQ音乐",
+    "type": "3",
+    "version": "20.4.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "美颜相机",
+    "type": "1",
+    "version": "13.1.20",
+    "reason": "unmatched"
+  },
+  {
+    "name": "渔帆暗涌 Dredge",
+    "type": "2",
+    "version": "1.5.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.73_多开推送wx",
+    "type": "1",
+    "version": "8.0.73",
+    "reason": "unmatched"
+  },
+  {
+    "name": "逆转裁判123精选集",
+    "type": "2",
+    "version": "1.00.01",
+    "reason": "unmatched"
+  },
+  {
+    "name": "星露谷物语",
+    "type": "2",
+    "version": "16.15.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "心灵渡船",
+    "type": "2",
+    "version": "3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Bazaart 百色特",
+    "type": "1",
+    "version": "26.1.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "李白浏览器",
+    "type": "4",
+    "version": "2.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版",
+    "type": "2",
+    "version": "0.20.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "马良漫画",
+    "type": "1",
+    "version": "1.4.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "纪念碑谷2",
+    "type": "2",
+    "version": "2.1.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "读不舍手",
+    "type": "1",
+    "version": "2.7.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "追剧达人",
+    "type": "3",
+    "version": "1.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "波西亚时光",
+    "type": "2",
+    "version": "1.0.11569",
+    "reason": "unmatched"
+  },
+  {
+    "name": "拦截猫",
+    "type": "1",
+    "version": "1.5.61",
+    "reason": "unmatched"
+  },
+  {
+    "name": "TikTok",
+    "type": "3",
+    "version": "44.9.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube",
+    "type": "3",
+    "version": "21.17.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "魔法工艺",
+    "type": "2",
+    "version": "1.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "漫画盒子",
+    "type": "1",
+    "version": "1.3.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.72_多开推送 wx",
+    "type": "1",
+    "version": "8.0.72",
+    "reason": "unmatched"
+  },
+  {
+    "name": "火山的女儿：再度重逢",
+    "type": "2",
+    "version": "1.242",
+    "reason": "unmatched"
+  },
+  {
+    "name": "多邻国",
+    "type": "1",
+    "version": "7.105.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "懒漫画",
+    "type": "1",
+    "version": "1.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "鬼谷八荒",
+    "type": "2",
+    "version": "1.1.266",
+    "reason": "unmatched"
+  },
+  {
+    "name": "大侠立志传",
+    "type": "2",
+    "version": "1.2.126",
+    "reason": "unmatched"
+  },
+  {
+    "name": "刮个爽 Scritchy Scratchy",
+    "type": "2",
+    "version": "1.0.28",
+    "reason": "unmatched"
+  },
+  {
+    "name": "千阅",
+    "type": "1",
+    "version": "2.8.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "辐射之城 Radiation City",
+    "type": "2",
+    "version": "1.0.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Tachimanga",
+    "type": "1",
+    "version": "4.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Chat Smith",
+    "type": "4",
+    "version": "8.26",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.0.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Florence — 难忘的爱情故事",
+    "type": "2",
+    "version": "1.0.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "牛牛影视",
+    "type": "3",
+    "version": "1.2.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小红书（内置小红薯插件）",
+    "type": "1",
+    "version": "9.27.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "深海迷航：零度之下",
+    "type": "2",
+    "version": "1.22.55044",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iBox",
+    "type": "3",
+    "version": "2.4.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "VidHub",
+    "type": "3",
+    "version": "2.2.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "笼中窥梦 Moncage",
+    "type": "2",
+    "version": "1.06",
+    "reason": "unmatched"
+  },
+  {
+    "name": "堆叠大陆 Stacklands-Battle",
+    "type": "2",
+    "version": "3.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "聚爆 Implosion",
+    "type": "2",
+    "version": "1.5.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "枪火重生 Gunfire Reborn",
+    "type": "2",
+    "version": "1.0.30",
+    "reason": "unmatched"
+  },
+  {
+    "name": "美图秀秀",
+    "type": "1",
+    "version": "12.7.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "快手",
+    "type": "1",
+    "version": "14.3.11",
+    "reason": "unmatched"
+  },
+  {
+    "name": "达芬奇密室 The House of da Vinci",
+    "type": "2",
+    "version": "93",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Swiftgram",
+    "type": "4",
+    "version": "12.6.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "怪物火车 MonsterTrain",
+    "type": "2",
+    "version": "2.3.14",
+    "reason": "unmatched"
+  },
+  {
+    "name": "泰坦之旅终极版 Titan Quest",
+    "type": "2",
+    "version": "3.0.5339",
+    "reason": "unmatched"
+  },
+  {
+    "name": "星雅短剧",
+    "type": "3",
+    "version": "4.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "进化之地2 Evoland 2",
+    "type": "2",
+    "version": "2.2.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Adobe Photoshop",
+    "type": "4",
+    "version": "7.6.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "GS聚合",
+    "type": "1",
+    "version": "1.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "我的桌面 iScreen",
+    "type": "1",
+    "version": "4.4.11",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抓抓地牢 Dungeon Clawler",
+    "type": "2",
+    "version": "0.11.401",
+    "reason": "unmatched"
+  },
+  {
+    "name": "这个座位有人坐吗 Is This Seat Taken？",
+    "type": "2",
+    "version": "1.2.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "辐射岛 Island",
+    "type": "2",
+    "version": "1.0.15",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.71_多开推送 wx",
+    "type": "1",
+    "version": "8.0.71",
+    "reason": "unmatched"
+  },
+  {
+    "name": "冰与火之舞 A Dance of Fire and Ice",
+    "type": "2",
+    "version": "2.10.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "真实飞行模拟器 Real Flight Simulator",
+    "type": "2",
+    "version": "3.1.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YunVd",
+    "type": "3",
+    "version": "2.4.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "地牢小队 Dungeon Squad",
+    "type": "2",
+    "version": "1.08.14",
+    "reason": "unmatched"
+  },
+  {
+    "name": "漫画盒子",
+    "type": "1",
+    "version": "1.2.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "灾厄逆刃 ScourgeBringer",
+    "type": "2",
+    "version": "1.61.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "莫塔守山人 Children of Morta",
+    "type": "2",
+    "version": "1.1.4 ",
+    "reason": "unmatched"
+  },
+  {
+    "name": "MiraPlay",
+    "type": "3",
+    "version": "1.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "红果短剧",
+    "type": "3",
+    "version": "7.1.5",
+    "reason": "unmatched"
+  },
+  {
+    "name": "薄荷壁纸",
+    "type": "1",
+    "version": "1.9.002",
+    "reason": "unmatched"
+  },
+  {
+    "name": "愤怒的小鸟2",
+    "type": "2",
+    "version": "9.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "SOUL",
+    "type": "1",
+    "version": "6.14.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "GTA 3 最终版",
+    "type": "2",
+    "version": "1.83.44255649",
+    "reason": "unmatched"
+  },
+  {
+    "name": "大灰狼聚合书库",
+    "type": "1",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YBox-原搬运工【V剧场】",
+    "type": "1",
+    "version": "1.0.4",
+    "reason": "unmatched"
+  },
+  {
+    "name": "搬家模拟器 Unpacking",
+    "type": "2",
+    "version": "1.23",
+    "reason": "unmatched"
+  },
+  {
+    "name": "发圈去",
+    "type": "4",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "植物大战僵尸杂交版",
+    "type": "2",
+    "version": "0.18.1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "JavDB",
+    "type": "1",
+    "version": "1.9.28",
+    "reason": "unmatched"
+  },
+  {
+    "name": "光明旅者 Hyper Light Drifter",
+    "type": "2",
+    "version": "1.1.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "WPS Office",
+    "type": "4",
+    "version": "11.37.30",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Documents：文件管理器",
+    "type": "4",
+    "version": "8.18",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Incredibox",
+    "type": "2",
+    "version": "2.2.8",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Aidoku",
+    "type": "1",
+    "version": "0.7.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "小红书（内置小红薯插件）",
+    "type": "1",
+    "version": "9.20",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王国保卫战5：联盟",
+    "type": "2",
+    "version": "7.00.62",
+    "reason": "unmatched"
+  },
+  {
+    "name": "GTA：罪恶都市 Vice City",
+    "type": "2",
+    "version": "1.83",
+    "reason": "unmatched"
+  },
+  {
+    "name": "酷我音乐纯净版",
+    "type": "3",
+    "version": "1.0.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "饥荒：巨人国",
+    "type": "2",
+    "version": "1.47",
+    "reason": "unmatched"
+  },
+  {
+    "name": "崩溃大陆 2 Crashlands 2",
+    "type": "2",
+    "version": "100.1.368",
+    "reason": "unmatched"
+  },
+  {
+    "name": "UZ 影视",
+    "type": "3",
+    "version": "1.6.71",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王国保卫战4：复仇",
+    "type": "2",
+    "version": "1.16.08",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube Music",
+    "type": "3",
+    "version": "9.10.3",
+    "reason": "unmatched"
   },
   {
     "name": "Music Free 音源插件（76合集）",
     "type": "5",
     "version": "1.0",
-    "reason": "non-ipa"
+    "reason": "unmatched"
+  },
+  {
+    "name": "Music Free",
+    "type": "3",
+    "version": "0.62",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王国保卫战：起源",
+    "type": "2",
+    "version": "6.4.22",
+    "reason": "unmatched"
+  },
+  {
+    "name": "肉漫屋",
+    "type": "1",
+    "version": "2.0.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "王国保卫战：钢铁战队",
+    "type": "2",
+    "version": "1.9.24",
+    "reason": "unmatched"
+  },
+  {
+    "name": "GTA:SA 圣安地列斯",
+    "type": "2",
+    "version": "1.86",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Viva Cut",
+    "type": "1",
+    "version": "4.5.6",
+    "reason": "unmatched"
+  },
+  {
+    "name": "反叛公司 Rebel Inc.",
+    "type": "2",
+    "version": "1.17.1",
+    "reason": "unmatched"
+  },
+  {
+    "name": "饥荒：海滩",
+    "type": "2",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "微信_8.0.70_多开推送 wx",
+    "type": "1",
+    "version": "8.0.70",
+    "reason": "unmatched"
+  },
+  {
+    "name": "抖音（多开可登录）",
+    "type": "1",
+    "version": "38.0.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "InShot",
+    "type": "1",
+    "version": "1.95.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "死亡细胞 Dead Cells",
+    "type": "2",
+    "version": "3.5.9",
+    "reason": "unmatched"
+  },
+  {
+    "name": "BiKa CG-哔咔",
+    "type": "1",
+    "version": "1.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "帕斯卡契约 PascalsWager",
+    "type": "2",
+    "version": "1.11.7",
+    "reason": "unmatched"
+  },
+  {
+    "name": "杀戮尖塔",
+    "type": "2",
+    "version": "2.6.0",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Turrit",
+    "type": "1",
+    "version": "1.45",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Minecraft（我的世界国际版）",
+    "type": "2",
+    "version": "1.26.10",
+    "reason": "unmatched"
+  },
+  {
+    "name": "画涯极速版",
+    "type": "1",
+    "version": "2.1.2",
+    "reason": "unmatched"
+  },
+  {
+    "name": "Terraria（泰拉瑞亚国际版）",
+    "type": "2",
+    "version": "4.5.3",
+    "reason": "unmatched"
+  },
+  {
+    "name": "iBox",
+    "type": "3",
+    "version": "2.4.3",
+    "reason": "unmatched"
   },
   {
     "name": "歌一刀音源",
@@ -30,9 +5670,27 @@
     "reason": "non-ipa"
   },
   {
+    "name": "潜水员戴夫",
+    "type": "2",
+    "version": "1.0.11",
+    "reason": "unmatched"
+  },
+  {
+    "name": "YouTube",
+    "type": "3",
+    "version": "21.0.6.2",
+    "reason": "unmatched"
+  },
+  {
     "name": "香色闺阁源（小说+漫画+浮力）",
     "type": "1",
     "version": "1.0",
     "reason": "non-ipa"
+  },
+  {
+    "name": "TikTok",
+    "type": "1",
+    "version": "35.1.0",
+    "reason": "unmatched"
   }
 ]
