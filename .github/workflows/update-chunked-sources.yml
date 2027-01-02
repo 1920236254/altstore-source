@@ -69,17 +69,10 @@ jobs:
           HJ_OUT: hj
         run: python scripts/postprocess_livecontainer.py
 
-      - name: Ensure APP_HORDE compact source exists
-        run: |
-          if [ ! -s app-horde/source-compact.json ]; then
-            curl -fsSL "https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/app-horde/source-compact.json" \
-              -o app-horde/source-compact.json
-          fi
-
       - name: Split sources into <=50-app chunks
         env:
           RJY_SOURCE: rjy/source.json
-          HORDE_SOURCE: app-horde/source-compact.json
+          HORDE_SOURCE: app-horde/source.json
           XBS_SOURCE: xbs/source.json
           HJ_SOURCE: hj/source.json
           OUT_DIR: chunks

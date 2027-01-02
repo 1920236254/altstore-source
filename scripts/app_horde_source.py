@@ -240,35 +240,9 @@ def main():
     out = os.path.join(OUT_DIR, "source.json")
     with open(out, "w", encoding="utf-8") as f:
         json.dump(source, f, ensure_ascii=False, separators=(",", ":"))
-    # 紧凑版：只保留最新构建 + 精简描述，条数不变但体积减半
-    compact = dict(source)
-    compact["name"] = "APP_HORDE COMPACT"
-    compact["identifier"] = "com.crtghoul.app-horde.livecontainer.compact"
-    compact["subtitle"] = "15,746 apps · latest build only (compact)"
-    compact["apps"] = [{
-        "name": a["name"],
-        "bundleIdentifier": a["bundleIdentifier"],
-        "developerName": a["developerName"],
-        "subtitle": a["subtitle"][:90],
-        "localizedDescription": (a["localizedDescription"] or a["subtitle"])[:400],
-        "iconURL": a["iconURL"],
-        "tintColor": a["tintColor"],
-        "category": a["category"],
-        "versions": [{
-            "version": a["versions"][0]["version"],
-            "date": a["versions"][0]["date"],
-            "localizedDescription": a["versions"][0]["localizedDescription"][:200],
-            "downloadURL": a["versions"][0]["downloadURL"],
-            "size": a["versions"][0]["size"],
-        }],
-    } for a in apps]
-    out2 = os.path.join(OUT_DIR, "source-compact.json")
-    with open(out2, "w", encoding="utf-8") as f:
-        json.dump(compact, f, ensure_ascii=False, separators=(",", ":"))
 
-    for path in (out, out2):
-        print(os.path.basename(path), "->",
-              round(os.path.getsize(path) / 1024 / 1024, 2), "MB")
+    print(os.path.basename(out), "->",
+          round(os.path.getsize(out) / 1024 / 1024, 2), "MB")
     print("apps:", len(apps), "skipped:", skipped,
           "versions total:", sum(len(a["versions"]) for a in apps))
 

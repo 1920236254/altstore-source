@@ -10,33 +10,28 @@
 https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/app-horde/source.json
 ```
 
-紧凑版（9.9 MB，只保留最新构建，首次刷新更快）：
-
-```
-https://raw.githubusercontent.com/1920236254/altstore-source/HEAD/app-horde/source-compact.json
-```
-
 一键添加（LiveContainer 深度链接）：
 
 - 完整版：`livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fapp-horde%2Fsource.json`
-- 紧凑版：`livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2F1920236254%2Faltstore-source%2FHEAD%2Fapp-horde%2Fsource-compact.json`
+
+> 原紧凑版 `source-compact.json` 已删除。手机上想要更小体积，可用 `chunks/horde/` 下的分块源（每页 ≤50 个应用，索引见 `chunks/index.json`）。
 
 ## 使用方式
 
-1. LiveContainer → **源** → 右上角 `+` → 粘贴上面任一地址；或直接点击深度链接。
+1. LiveContainer → **源** → 右上角 `+` → 粘贴上面地址；或直接点击深度链接。
 2. 展开源后选择应用，点「安装」，使用最新构建的下载直链安装。
-3. AltStore / SideStore 同样可以添加上述 raw 地址。
+3. AltStore / SideStore / BariStore 同样可以添加上述 raw 地址。
 
 ## 重新生成
 
-`scripts/app_horde_source.py` 会自动拉取 APP_HORDE 最新数据并重新生成两个 JSON；仓库内置的 Actions 工作流 `.github/workflows/update-app-horde-source.yml` 每周一自动重建，也可以在 Actions 页面手动触发：
+`scripts/app_horde_source.py` 会自动拉取 APP_HORDE 最新数据并重新生成 `source.json`；仓库内置的 Actions 工作流 `.github/workflows/update-app-horde-source.yml` 每 3 天自动重建（每月 1/4/7/…/31 号 21:27 北京时间），也可以在 Actions 页面手动触发：
 
 ```bash
 python scripts/app_horde_source.py
 # 环境变量可选：HORDE_DATA（数据缓存目录）、HORDE_OUT（输出目录）
 ```
 
-站点每周一刷新；重跑后把新的 `source.json` / `source-compact.json` 提交到本目录即可。
+站点每周一刷新；重跑后把新的 `source.json` 提交到本目录即可。
 
 ## 免责声明
 

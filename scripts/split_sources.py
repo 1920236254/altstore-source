@@ -22,7 +22,7 @@ REPO_RAW = os.environ.get(
 )
 
 RJY_SOURCE = os.environ.get("RJY_SOURCE", "rjy-source.json")
-HORDE_SOURCE = os.environ.get("HORDE_SOURCE", "app-horde-livecontainer-source-compact.json")
+HORDE_SOURCE = os.environ.get("HORDE_SOURCE", "app-horde/source.json")
 XBS_SOURCE = os.environ.get("XBS_SOURCE", "xbs/source.json")
 HJ_SOURCE = os.environ.get("HJ_SOURCE", "hj/source.json")
 

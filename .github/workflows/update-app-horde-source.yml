@@ -1,9 +1,9 @@
 name: Update APP_HORDE Source
 
 on:
-  # 站点每周一刷新，错峰在周一 12:37 UTC（20:37 北京时间）重建
+  # 每 3 天 13:27 UTC（21:27 北京时间）自动重建：每月 1/4/7/…/31 号各跑一次（日字段步长 3）
   schedule:
-    - cron: "37 12 * * 1"
+    - cron: "27 13 */3 * *"
   # 允许在 Actions 页面手动触发
   workflow_dispatch:
   # 修改生成脚本或工作流后立即跑一次
@@ -47,7 +47,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
-          git add app-horde/source.json app-horde/source-compact.json
+          git add app-horde/source.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
