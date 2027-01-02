@@ -21,10 +21,11 @@ https://app.ioszz.cn/appstore 是轻松签 appstore 格式：4268 个条目全�
   6. 石猴解锁版（仓库 shihou/apps.json）
   7. 6 个公开 AltStore 目录 + GITHUB_PICKS / shihou_picks_v2.json
 所有候选按「版本号是否相等 + 文件字节大小是否吻合 + 来源权重」打分，再逐条 HEAD/Range 实测，
-取第一条真实可下载的直链；找不到可下载直链的条目写进 ioszz/locked-apps.json 供排查。
+取第一条真实可下载的直链；找不到可下载直链的条目也保留在同一个 apps.json 里（占位条目，locked=true，
+lock="1"，downloadURL 指向原源 unlockURL，待解锁），同时写进 ioszz/locked-apps.json 供排查。
 
 产物（IOSZZ_OUT，默认 ioszz/）
-  apps.json          月色软件源（解锁版）· AltStore-v2 源（与 shihou/apps.json 同款格式）
+  apps.json          月色软件源（解锁版）· AltStore-v2 源（全量 4145 条合并在同一个源；与 shihou/apps.json 同款格式）
   source.json        同内容别名，兼容旧链接
   locked-apps.json   仍缺直链的条目（name / version / type / reason）
 
@@ -452,21 +453,25 @@ def main():
     # ----------------------------- 生成 AltStore-v2 源 ----------------------------- #
     out_apps, excluded = [], []
     used_bid, src_counter = set(), {}
+    unlock_url = str(src.get("unlockURL") or src.get("payURL") or "https://app.ioszz.cn/appstore").strip()
     for n in order:
         sh = uniq[n]
         c = chosen.get(n)
-        if not c:
-            if n in ANNOUNCEMENT_NAMES or str(sh.get("size")) in ("0", "1"):
-                continue  # 公告条目直接跳过，不算缺链
+        if not c and (n in ANNOUNCEMENT_NAMES or str(sh.get("size")) in ("0", "1")):
+            continue  # 公告条目直接跳过，不算缺链
+        atype = str(sh.get("type") if sh.get("type") is not None else "0")
+        desc_src = str(sh.get("versionDescription") or "").strip()
+        if c:
+            r = c["rec"]
+            desc_full = (r.get("localizedDescription") or desc_src or n).strip()
+            desc_ver = (r.get("desc") or desc_src or desc_full).strip()
+        else:
+            r = {}
+            desc_full = desc_src or n
+            desc_ver = desc_src or desc_full
             reason = "no-candidate" if n not in cand_lists else "all-links-failed"
             excluded.append({"name": n, "version": str(sh.get("version") or ""),
                              "type": str(sh.get("type") or ""), "reason": reason})
-            continue
-        r = c["rec"]
-        atype = str(sh.get("type") if sh.get("type") is not None else "0")
-        desc_src = str(sh.get("versionDescription") or "").strip()
-        desc_full = (r.get("localizedDescription") or desc_src or n).strip()
-        desc_ver = (r.get("desc") or desc_src or desc_full).strip()
 
         bid = r.get("bundleIdentifier") or ("com.ioszz." + U.slug(n))
         base, k = bid, 1
@@ -475,12 +480,12 @@ def main():
             bid = f"{base}.alt{k}"
         used_bid.add(bid.lower())
 
-        tint = str(r.get("tintColor") or "").strip().lstrip("#")
+        tint = str(r.get("tintColor") or sh.get("tintColor") or "").strip().lstrip("#")
         tint = ("#" + tint) if re.fullmatch(r"[0-9a-fA-F]{6}", tint) else "#FF7A00"
-        version = str(c.get("version") or sh.get("version") or "1.0")
-        date = U.norm_date(c.get("date") or sh.get("versionDate"))
+        version = str((c or {}).get("version") or sh.get("version") or "1.0")
+        date = U.norm_date((c or {}).get("date") or sh.get("versionDate"))
         try:
-            size = int(c.get("size") or 0) or int(float(sh.get("size") or 0)) or None
+            size = int((c or {}).get("size") or 0) or int(float(sh.get("size") or 0)) or None
         except Exception:  # noqa: BLE001
             size = None
         icon = str(r.get("iconURL") or sh.get("iconURL") or "").strip()
@@ -492,11 +497,12 @@ def main():
         shots = r.get("screenshots") or []
         if not isinstance(shots, list):
             shots = []
+        url = c["url"] if c else unlock_url
 
-        out_apps.append({
+        entry = {
             "name": display_name(n),
             "bundleIdentifier": bid,
-            "developerName": r.get("developerName") or "月色软件源",
+            "developerName": r.get("developerName") or ("月色软件源" if c else "月色软件源 · 待解锁"),
             "subtitle": (r.get("subtitle") or first_line(desc_src) or n)[:120],
             "localizedDescription": desc_full,
             "iconURL": icon,
@@ -507,17 +513,27 @@ def main():
                 "version": version,
                 "date": date,
                 "localizedDescription": desc_ver,
-                "downloadURL": c["url"],
+                "downloadURL": url,
                 **({"size": size} if size else {}),
             }],
             # 旧版客户端（AltStore 1.x / 轻签 / LiveContainer 旧 Store）兼容的平铺字段
             "version": version,
             "versionDate": date,
             "versionDescription": desc_ver,
-            "downloadURL": c["url"],
+            "downloadURL": url,
             **({"size": size} if size else {}),
-        })
-        src_counter[c["kind"]] = src_counter.get(c["kind"], 0) + 1
+        }
+        if not c:
+            # 缺链占位：和可安装条目合并在同一个源里；downloadURL 指向原源解锁/购卡入口（lock=1），
+            # 等直链池（月色网盘等）补齐后下一次构建会自动换成真实 IPA 直链
+            entry["locked"] = True
+            entry["lock"] = "1"
+            entry["unlockURL"] = str(src.get("payURL") or unlock_url)
+        out_apps.append(entry)
+        kind = c["kind"] if c else "locked"
+        src_counter[kind] = src_counter.get(kind, 0) + 1
+
+    ok_count = len(out_apps) - len(excluded)
 
     icon = str(src.get("sourceicon") or "https://app.ioszz.cn/favicon.svg").strip()
     if icon.startswith("http://"):
@@ -525,17 +541,20 @@ def main():
     source = {
         "name": "月色软件源（解锁版）",
         "identifier": "com.ioszz.appstore.livecontainer",
-        "subtitle": f"{len(out_apps)} 个可直接安装的 IPA · 已补全直链",
+        "subtitle": f"共 {len(out_apps)} 个应用 · {ok_count} 个可直接安装 · {len(excluded)} 个待解锁",
         "description": (
-            "月色软件源（https://app.ioszz.cn/appstore）的解锁版 AltStore-v2 / LiveContainer 源。\n"
+            "月色软件源（https://app.ioszz.cn/appstore）的解锁版 AltStore-v2 / LiveContainer 源，全量 4145 个条目合并在同一个源里。\n"
             "原源为轻松签 appstore JSON，全部条目 lock=1、downloadURL 为空（需月色授权/永久卡）；"
-            "本构建把每个应用对应到可匿名下载的同款 IPA 直链：月色网盘（pan.ioszz.cn 公开目录）、"
+            "本构建把能对上的应用换成可匿名下载的同款 IPA 直链：月色网盘（pan.ioszz.cn 公开目录）、"
             "胡椒源、秒签源、APP_HORDE 聚合源、寻宝兽、石猴解锁版、6 个公开 AltStore 目录与 GitHub Releases，"
             "并逐条 HEAD/Range 实测可下载后写入 downloadURL。\n"
-            "仍缺直链的条目记录在 ioszz/locked-apps.json。"
+            f"当前 {ok_count} 个可直接安装；其余 {len(excluded)} 个暂无公开直链的条目也保留在源里（developerName 带「待解锁」、locked=true、"
+            "downloadURL 指向原源解锁/购卡入口），逐条明细见 ioszz/locked-apps.json，直链池补齐后会自动升级为真实 IPA 链接。"
         ),
         "iconURL": icon,
         "website": "https://app.ioszz.cn/appstore",
+        "unlockURL": str(src.get("unlockURL") or "").strip(),
+        "payURL": str(src.get("payURL") or "").strip(),
         "tintColor": "#FF7A00",
         "featuredApps": [],
         "apps": out_apps,
