@@ -12,14 +12,12 @@ https://app.ioszz.cn/appstore 是轻松签 appstore 格式：4268 个条目全�
 做法（与 build_shihou_unlocked.py 同一思路：把每个应用的匿名直链补齐）
 ----------------------------------------------------------------------
 按「同名应用 = 同一个 IPA」在多个可匿名下载的直链池里找链接，找到即填进 downloadURL：
-  1. 月色网盘 pan.ioszz.cn（公开 OpenList：scripts/fetch_ioszz_pan.py 走盘解析 IPA 名/版本，
-     生成 scripts/ioszz_pan_links.json 作为 kind="pan" 的补链池，权重最高）
-  2. 胡椒源已解锁直链（仓库 hj/apps.json）
-  3. 秒签软件源直链（仓库 rjy/source.json）
-  4. APP_HORDE 聚合源直链（仓库 app-horde/source.json）
-  5. 寻宝兽解锁版（仓库 xbs/apps.json）
-  6. 石猴解锁版（仓库 shihou/apps.json）
-  7. 6 个公开 AltStore 目录 + GITHUB_PICKS / shihou_picks_v2.json
+  1. 胡椒源已解锁直链（仓库 hj/apps.json）
+  2. 秒签软件源直链（仓库 rjy/source.json）
+  3. APP_HORDE 聚合源直链（仓库 app-horde/source.json）
+  4. 寻宝兽解锁版（仓库 xbs/apps.json）
+  5. 石猴解锁版（仓库 shihou/apps.json）
+  6. 6 个公开 AltStore 目录 + GITHUB_PICKS / shihou_picks_v2.json
 所有候选按「版本号是否相等 + 文件字节大小是否吻合 + 来源权重」打分，再逐条 HEAD/Range 实测，
 取第一条真实可下载的直链；找不到可下载直链的条目写进 ioszz/locked-apps.json 供排查。
 
@@ -34,7 +32,6 @@ https://app.ioszz.cn/appstore 是轻松签 appstore 格式：4268 个条目全�
   IOSZZ_CHECK        1/0 是否实测直链（默认 1）
   IOSZZ_OFFLINE      1 时跳过 6 个公开目录的联网拉取
   HJ_JSON / RJY_JSON / HORDE_JSON / XBS_APPS / SHIHOU_APPS  各直链池路径（默认仓库内相对路径）
-  PAN_JSON           月色网盘补链池（默认 scripts/ioszz_pan_links.json，由 fetch_ioszz_pan.py 生成）
 """
 import concurrent.futures
 import datetime
@@ -67,7 +64,6 @@ HORDE_JSON = os.environ.get("HORDE_JSON", os.path.join(REPO_ROOT, "app-horde", "
 XBS_APPS = os.environ.get("XBS_APPS", os.path.join(REPO_ROOT, "xbs", "apps.json"))
 SHIHOU_APPS = os.environ.get("SHIHOU_APPS", os.path.join(REPO_ROOT, "shihou", "apps.json"))
 PICKS_JSON = os.environ.get("IOSZZ_PICKS", os.path.join(HERE, "shihou_picks_v2.json"))
-PAN_JSON = os.environ.get("PAN_JSON", os.path.join(HERE, "ioszz_pan_links.json"))
 
 # 必须用「签名工具」UA 才放行；浏览器 UA 会 403「仅允许签名工具添加」
 UA_SIGN = "AltStore/2.0"
@@ -86,7 +82,7 @@ ANNOUNCEMENT_NAMES = {"软件源-公告", "源集合", "游戏注册说明", "�
 DECO = re.compile(r"[\u2728\u2764\u2b50\u2600-\u27bf\U0001F000-\U0001FAFF\ufe0f]+$")
 GODS = re.compile(r"\s*[-–—|]\s*iOSGods(?:\.com)?\s*$", re.I)
 
-POOL_WEIGHT = {"pan": 3.0, "hj": 2.0, "rjy": 2.0, "xbs": 2.0, "shihou": 2.0, "apphorde": 1.5,
+POOL_WEIGHT = {"hj": 2.0, "rjy": 2.0, "xbs": 2.0, "shihou": 2.0, "apphorde": 1.5,
                "catalog": 1.0, "picks": 1.0}
 
 
@@ -303,41 +299,6 @@ def picks_candidates():
     return out
 
 
-def load_pan_candidates():
-    """月色网盘直链池：fetch_ioszz_pan.py 走盘后写出的 [{name, version, size, date, url, path}]。"""
-    if not PAN_JSON or not os.path.exists(PAN_JSON):
-        print(f"[pool] pan 不存在，跳过: {PAN_JSON}")
-        return []
-    try:
-        raw = json.load(open(PAN_JSON, encoding="utf-8"))
-    except Exception as e:  # noqa: BLE001
-        print(f"[pool] pan 读取失败: {e}")
-        return []
-    items = raw.get("apps") if isinstance(raw, dict) else raw
-    out, seen = [], set()
-    for a in items or []:
-        if not isinstance(a, dict):
-            continue
-        u = str(a.get("url") or a.get("downloadURL") or "").strip()
-        n = str(a.get("name") or "").strip()
-        if not u or not n or not is_ipa(u) or (n, u) in seen:
-            continue
-        seen.add((n, u))
-        try:
-            size = int(float(a.get("size") or 0))
-        except Exception:  # noqa: BLE001
-            size = 0
-        out.append({
-            "kind": "pan", "name": n, "version": str(a.get("version") or ""),
-            "size": size, "date": a.get("date") or a.get("modified") or now_iso(), "url": u,
-            "rec": {"bundleIdentifier": "", "developerName": "月色网盘", "subtitle": "",
-                    "localizedDescription": "", "desc": "", "iconURL": "", "tintColor": "",
-                    "category": "", "screenshots": []},
-        })
-    print(f"[pool] pan: {len(out)} 条候选直链")
-    return out
-
-
 def add_index(idx, cands):
     for c in cands:
         for k in {U.norm(c["name"]), U.norm(U.core(c["name"]))}:
@@ -385,7 +346,6 @@ def main():
     print("月色源应用数:", len(order), "/ 条目:", len(all_entries))
 
     pools = []
-    pools += load_pan_candidates()
     pools += load_pool(HJ_JSON, "hj", "hj")
     pools += load_pool(RJY_JSON, "rjy", "rjy")
     pools += load_pool(HORDE_JSON, "apphorde", "app-horde")
@@ -529,8 +489,8 @@ def main():
         "description": (
             "月色软件源（https://app.ioszz.cn/appstore）的解锁版 AltStore-v2 / LiveContainer 源。\n"
             "原源为轻松签 appstore JSON，全部条目 lock=1、downloadURL 为空（需月色授权/永久卡）；"
-            "本构建把每个应用对应到可匿名下载的同款 IPA 直链：月色网盘（pan.ioszz.cn 公开目录）、"
-            "胡椒源、秒签源、APP_HORDE 聚合源、寻宝兽、石猴解锁版、6 个公开 AltStore 目录与 GitHub Releases，"
+            "本构建把每个应用对应到可匿名下载的同款 IPA 直链：胡椒源、秒签源、APP_HORDE 聚合源、"
+            "寻宝兽、石猴解锁版、6 个公开 AltStore 目录与 GitHub Releases，"
             "并逐条 HEAD/Range 实测可下载后写入 downloadURL。\n"
             "仍缺直链的条目记录在 ioszz/locked-apps.json。"
         ),
