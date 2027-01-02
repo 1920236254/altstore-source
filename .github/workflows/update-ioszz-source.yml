@@ -9,6 +9,7 @@ on:
     branches: [main, master]
     paths:
       - scripts/build_ioszz_unlocked.py
+      - scripts/fetch_ioszz_pan.py
       - scripts/build_shihou_usable.py
       - scripts/shihou_picks_v2.json
       - .github/workflows/update-ioszz-source.yml
@@ -38,6 +39,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Crawl pan.ioszz.cn for missing links
+        continue-on-error: true
+        run: python scripts/fetch_ioszz_pan.py
+
       - name: Build ioszz unlocked AltStore source
         run: python scripts/build_ioszz_unlocked.py
 
@@ -48,7 +53,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --soft origin/main
-            git add ioszz/apps.json ioszz/source.json ioszz/locked-apps.json
+            git add ioszz/apps.json ioszz/source.json ioszz/locked-apps.json scripts/ioszz_pan_links.json
             if git diff --cached --quiet; then
               echo "No changes to commit."
               exit 0
