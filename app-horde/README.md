@@ -7,25 +7,27 @@
 推荐（jsDelivr，国内可直连，`@main` 跟随最新构建；整份源 **14.6 MB**，gzip 后约 **1.8 MB**）：
 
 ```
-https://testingcf.jsdelivr.net/gh/1920236254/altstore-source@main/app-horde/source.json
+https://testingcf.jsdelivr.net/gh/1920236254/altstore-source@main/app-horde/apps.json
 ```
 
-备用 jesDelivr 节点（内容相同，国内速度可能较慢）：
+备用 jsDelivr 节点（内容相同，国内速度可能较慢）：
 
 ```
-https://cdn.jsdelivr.net/gh/1920236254/altstore-source@main/app-horde/source.json
-https://fastly.jsdelivr.net/gh/1920236254/altstore-source@main/app-horde/source.json
+https://cdn.jsdelivr.net/gh/1920236254/altstore-source@main/app-horde/apps.json
+https://fastly.jsdelivr.net/gh/1920236254/altstore-source@main/app-horde/apps.json
 ```
 
 一键添加（LiveContainer 深度链接）：
 
 ```
-livecontainer://source?url=https%3A%2F%2Ftestingcf.jsdelivr.net%2Fgh%2F1920236254%2Faltstore-source%40main%2Fapp-horde%2Fsource.json
+livecontainer://source?url=https%3A%2F%2Ftestingcf.jsdelivr.net%2Fgh%2F1920236254%2Faltstore-source%40main%2Fapp-horde%2Fapps.json
 ```
 
-> **为什么不能用 raw.githubusercontent.com**：国内网络直连 raw 会一直请求超时（LiveContainer 提示「刷新此源失败。请求超时」），所以源统一走 jsDelivr。
+> **为什么用 `app-horde/apps.json` 而不是 `app-horde/source.json`**：两个文件内容完全一样（每次构建同时写两份）。但 `source.json` 在 21.4 MB 的旧版本时期被 jsDelivr 的 `@main` 别名缓存成了「HTTP 403 File size exceeded the configured limit of 20 MB」，清缓存后仍不更新；新文件名 `apps.json` 没有这段旧缓存，可立即正常提供（命名也与 `xbs/apps.json`、`hj/apps.json` 一致）。
 >
-> **为什么源是「紧凑版」**：jsDelivr 对单个 GitHub 文件有 20 MB 硬上限，超过会返回 HTTP 403「File size exceeded the configured limit of 20 MB」（以前 21.4 MB 的完整版在 LiveContainer 里就是「刷新此源失败。HTTP 403」）。现在的输出把每个应用的 `localizedDescription` 截断到 140 字符、不输出 `screenshots`（**应用 15,746 条与构建 20,802 个一个不少，下载链接全部保留**），整份 14.6 MB，能正常过 jsDelivr。
+> **为什么不用 raw.githubusercontent.com**：国内网络直连 raw 会一直请求超时（LiveContainer 提示「刷新此源失败。请求超时」），所以统一走 jsDelivr。
+>
+> **为什么源是「紧凑版」**：jsDelivr 对单个 GitHub 文件有 20 MB 硬上限，超过就 403。现在的输出把每个应用的 `localizedDescription` 截断到 140 字符、不输出 `screenshots`（**应用 15,746 条与构建 20,802 个一个不少，下载链接全部保留**），整份 14.6 MB，能正常过 jsDelivr。
 
 手机上想浏览小列表，可用 `chunks/horde/` 下的分块源（每页 ≤50 个应用，索引见 `chunks/index.json`）。
 
@@ -44,7 +46,7 @@ python scripts/app_horde_source.py
 # 环境变量可选：HORDE_DATA（数据缓存目录）、HORDE_OUT（输出目录）
 ```
 
-站点每周一刷新；重跑后把新的 `source.json` 提交到本目录即可。
+工作流的最后一步会把 `app-horde/source.json` 复制一份为 `app-horde/apps.json` 并一起提交。站点每周一刷新；重跑后两个文件都会自动更新。
 
 ## 免责声明
 
