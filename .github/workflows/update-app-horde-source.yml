@@ -42,12 +42,18 @@ jobs:
           HORDE_OUT: app-horde
         run: python scripts/app_horde_source.py
 
+      # app-horde/apps.json 与 source.json 内容完全相同：
+      # jsDelivr 对 source.json 的 @main 别名残留旧的「>20MB → 403」缓存（清了几次都不掉），
+      # 用新文件名 apps.json 可立即被 jsDelivr 正常提供（且命名与 xbs/apps.json、hj/apps.json 一致）。
+      - name: Mirror source.json to apps.json
+        run: cp app-horde/source.json app-horde/apps.json
+
       - name: Commit updated source
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
-          git add app-horde/source.json
+          git add app-horde/source.json app-horde/apps.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
