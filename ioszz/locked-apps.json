@@ -6,12 +6,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "微信8.0.81官替精简版",
-  "version": "8.0.81",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "微信8.0.81多开精简版",
   "version": "8.0.81",
   "type": "1",
@@ -162,12 +156,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Mochi Burst",
-  "version": "1.0.40",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Rise of Castles",
   "version": "26.1202.1",
   "type": "2",
@@ -192,12 +180,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "CarEdit",
-  "version": "1.8.35",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
   "name": "Animal Revolt Battle Simulator",
   "version": "4.1.11",
   "type": "2",
@@ -219,18 +201,6 @@
   "name": "Bid Wars",
   "version": "2.79",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Draft Showdown",
-  "version": "2.1.0",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Kwai",
-  "version": "14.11.40",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -260,12 +230,6 @@
  {
   "name": "Tiny Warriors",
   "version": "1.17.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "dungeonslasher",
-  "version": "0.780.2",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -402,18 +366,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "PLOTWARD ✨",
-  "version": "1.027",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Fitness RPG ✨",
-  "version": "5.8.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Bug Hunter Momo ✨",
   "version": "1.11.0",
   "type": "2",
@@ -546,12 +498,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Shu",
-  "version": "1.2.4",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
   "name": "We are cooking ✨",
   "version": "0.21.0",
   "type": "2",
@@ -678,12 +624,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Otherworld Mercenary Corps! ✨",
-  "version": "3.0.7",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Penguin Isle",
   "version": "1.102.0",
   "type": "2",
@@ -802,24 +742,6 @@
   "version": "1.59.1",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "图标助手",
-  "version": "1.1.0",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
-  "name": "直播流地址提取",
-  "version": "1.0.0",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
-  "name": "PureLibro",
-  "version": "3.4",
-  "type": "1",
-  "reason": "all-links-failed"
  },
  {
   "name": "Ros Bayon",
@@ -972,12 +894,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "ALink Apps+",
-  "version": "1.1.3",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
   "name": "Blink",
   "version": "1.0",
   "type": "1",
@@ -1056,12 +972,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "CookingDiary ✨",
-  "version": "2.60.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "K Devil Hunter ✨",
   "version": "1.0.84",
   "type": "2",
@@ -1092,12 +1002,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "S001",
-  "version": "2.1.10",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
   "name": "Bini Mini",
   "version": "8.4.1",
   "type": "2",
@@ -1126,12 +1030,6 @@
   "version": "0.2.10",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "DAMA",
-  "version": "26.11.2",
-  "type": "1",
-  "reason": "all-links-failed"
  },
  {
   "name": "Fresh Today",
@@ -1233,12 +1131,6 @@
   "name": "传机助手",
   "version": "1.4.4",
   "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "鉴黄放映机",
-  "version": "1.4.11",
-  "type": "3",
   "reason": "all-links-failed"
  },
  {
@@ -1358,12 +1250,6 @@
  {
   "name": "Boxing Manager ✨",
   "version": "26.3.4",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Pop Island ✨",
-  "version": "2.3.7",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -1578,12 +1464,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "短剧之家",
-  "version": "4.6.23",
-  "type": "3",
-  "reason": "all-links-failed"
- },
- {
   "name": "KOG TrollStore",
   "version": "1.0",
   "type": "5",
@@ -1632,20 +1512,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "F-Adventurer ✨",
-  "version": "2.22.00",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Hole People ✨",
   "version": "31.20.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Gumball3000 ✨",
-  "version": "1.183.0",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -1680,28 +1548,10 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "开幕 Camlo",
-  "version": "1.3.0",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
   "name": "TheSpotter",
   "version": "1.0.6",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "英雄没有闪",
-  "version": "1.8.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "PixShard ✨",
-  "version": "2.9.62",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Slime Castle",
@@ -1896,12 +1746,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Ｄ×２ ✨",
-  "version": "9.3.10",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Superstore Story 3D ✨",
   "version": "1.0.24",
   "type": "2",
@@ -2080,12 +1924,6 @@
   "version": "1.0.3",
   "type": "3",
   "reason": "no-candidate"
- },
- {
-  "name": "Mob Control",
-  "version": "3.27.0",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "ONE PIECE: Grand Gourmet",
@@ -2532,12 +2370,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Survivor.io",
-  "version": "5.5.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "D2R Mobile- iOS18",
   "version": "1.0.15",
   "type": "2",
@@ -2559,12 +2391,6 @@
   "name": "向僵尸开炮菊花版",
   "version": "1.0",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "向僵尸开炮",
-  "version": "500.0.0",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -2754,12 +2580,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Fave Forge ✨",
-  "version": "1.6.2",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "永远的蔚蓝星球私服注册地址",
   "version": "1.0",
   "type": "2",
@@ -2844,12 +2664,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Days After",
-  "version": "13.9.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Castle Rivals ✨",
   "version": "1.0.14",
   "type": "2",
@@ -2907,12 +2721,6 @@
   "name": "Stranger Heroes ✨",
   "version": "1.0.11",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "王者视距",
-  "version": "1.0",
-  "type": "5",
   "reason": "no-candidate"
  },
  {
@@ -3066,12 +2874,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "暮色",
-  "version": "1.0.6",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
   "name": "wallhavem",
   "version": "1.3",
   "type": "1",
@@ -3086,12 +2888,6 @@
  {
   "name": "Piano Tiles 2+",
   "version": "1.0.13",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Fruit Ninja Classic",
-  "version": "1.56.2",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -3195,12 +2991,6 @@
   "name": "R.A.C.E.",
   "version": "1.4.22",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "素材大师",
-  "version": "1.0.8",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -3342,18 +3132,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "黑鸟日记",
-  "version": "1.2.7",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "黑暗杀手X怒首领蜂2",
-  "version": "1.1.117",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "麦田影院",
   "version": "2.0.0",
   "type": "3",
@@ -3372,20 +3150,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "魯班尺",
-  "version": "1.6.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "魔道",
   "version": "124",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "魔法战争传说",
-  "version": "4.0.2",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -3396,38 +3162,8 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "魑魅少女-2.6.1",
-  "version": "2.6.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "魂萦一线_1.0.2",
-  "version": "1.0.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "魂斗罗_归来_中国服",
-  "version": "1.77.1285864",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "鬼泣_巅峰之战_国际服",
-  "version": "2.11.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "骰战怪物",
   "version": "2.12.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "骰子领主",
-  "version": "1.2.8",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -3435,18 +3171,6 @@
   "name": "驾照考试通",
   "version": "1.0.6",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "驯龙记",
-  "version": "1.94.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Hungry Shark",
-  "version": "8.3.1",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -3468,12 +3192,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "飞驰v_1.7.0解锁vip",
-  "version": "1.7.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "飞速直播",
   "version": "2.3.2",
   "type": "3",
@@ -3486,51 +3204,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "飞越13号房_1.1.6",
-  "version": "1.1.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "飞读小说",
-  "version": "3.9.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "飞常准PRO",
-  "version": "6.5.9",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "飒漫画",
-  "version": "3.6.7",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "风险投资家",
-  "version": "9.18.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "风沙之后",
-  "version": "1.24",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "风帆纪元",
   "version": "1.40.792",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "颜咔",
-  "version": "2.2.1",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -3552,26 +3228,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "青蛙传奇",
-  "version": "0.11.35",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "青子记账",
-  "version": "7.54",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "霓虹深渊：无限",
   "version": "3.3.860.860",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "霓虹之翼",
-  "version": "20.1.61",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -3579,42 +3237,6 @@
   "name": "雷速体育-足球篮球体育赛事直播",
   "version": "10.4.3",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "雷索纳斯_中国服",
-  "version": "1.4.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "零零七影视",
-  "version": "1.6.0",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "零醒之门(18+)",
-  "version": "1.6.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "零唤醒之门：BL",
-  "version": "1.4.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "雅俗共赏",
-  "version": "1.0.9",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "雀影",
-  "version": "3.3.3",
-  "type": "3",
   "reason": "no-candidate"
  },
  {
@@ -3626,12 +3248,6 @@
  {
   "name": "隐藏物品：旅程故事",
   "version": "1.21.7",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "随机地牢防御",
-  "version": "1.0.8",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -3654,18 +3270,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "阿柴记账",
-  "version": "1.5.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "阿多门宠物大战",
-  "version": "1.3.572",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "阿修罗8059免认证",
   "version": "1.0",
   "type": "1",
@@ -3684,56 +3288,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "闲置酿酒公司大亨",
-  "version": "3.12.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "闲置拉斯维加斯度假村",
-  "version": "2.07",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "闪电突袭-1.0.4",
-  "version": "1.0.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "长叶谷",
-  "version": "1.39.10",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "错题打印机",
   "version": "2.4.0",
   "type": "1",
   "reason": "no-candidate"
  },
  {
-  "name": "银河袭击:独立行动",
-  "version": "70.5",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "银河射击：经典街机",
-  "version": "25.66",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "银幕大亨",
   "version": "1.8",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "钢铁与血肉2：新领地",
-  "version": "2.1",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -3744,27 +3306,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "金橘记账",
-  "version": "2.5.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "重生之剑魔法师",
-  "version": "1.24.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "酷狗音乐解锁会员xuu",
   "version": "20.5.0",
   "type": "5",
-  "reason": "no-candidate"
- },
- {
-  "name": "酷炸射击",
-  "version": "7.55.2",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -3798,21 +3342,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "道德经",
-  "version": "1.0.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "過山車大亨：觸摸版",
   "version": "3.45.0",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "速拍水印相机",
-  "version": "3.2.2",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -3840,57 +3372,15 @@
   "reason": "no-candidate"
  },
  {
-  "name": "追读小说",
-  "version": "8.0.7",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "追影视频",
   "version": "1.0.1",
   "type": "3",
   "reason": "no-candidate"
  },
  {
-  "name": "追剧喵",
-  "version": "2.0.0",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "迷你小组件",
-  "version": "1.5.6",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
   "name": "这就是战争_2.0.41",
   "version": "2.0.41",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "运输大师",
-  "version": "2.0.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "辐射避难所",
-  "version": "2.1.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "轻颜",
-  "version": "5.4.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "软眠眠",
-  "version": "1.8.9",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -3904,12 +3394,6 @@
   "version": "12.17.1",
   "type": "1",
   "reason": "all-links-failed"
- },
- {
-  "name": "车载音乐库",
-  "version": "3.0.4",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "跑路姜饼人：王国",
@@ -3926,18 +3410,6 @@
  {
   "name": "趣水印",
   "version": "1.2.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "趣发圈圈",
-  "version": "1.0.5",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "超能数字人",
-  "version": "1.0.3",
   "type": "1",
   "reason": "no-candidate"
  },
@@ -3978,12 +3450,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "赤壁围棋",
-  "version": "1.1.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "贴吧纯净版",
   "version": "1.4.15",
   "type": "1",
@@ -3996,27 +3462,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "贪婪洞窑",
-  "version": "6.0.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "豚小蒙",
   "version": "3.3.8",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "豆包输入法",
-  "version": "0.1.11",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "豆包",
-  "version": "14.4.0",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -4050,27 +3498,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "読解",
-  "version": "2.6.1",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "解压专家Pro",
   "version": "6.7.7",
   "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "视频提取器",
-  "version": "1.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Westland Survival ✨",
-  "version": "12.3.0",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -4082,12 +3512,6 @@
  {
   "name": "西行乱斗",
   "version": "1.0.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "装修日：房屋改造技巧",
-  "version": "2.16.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -4104,46 +3528,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "行程生成助手",
-  "version": "1.0.4",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "蜜桃小剧场",
-  "version": "2.3.5",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "蜗牛视频-NoAds",
-  "version": "1.1",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "蜂窝切换器",
-  "version": "1.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "蛋蛋不语",
   "version": "1.0.2",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "蛋糕AI修图",
-  "version": "4.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "蛋播星球",
-  "version": "1.0.2",
-  "type": "1",
-  "reason": "all-links-failed"
  },
  {
   "name": "虚拟定位LocSimPro",
@@ -4170,45 +3558,15 @@
   "reason": "no-candidate"
  },
  {
-  "name": "薄荷壁纸",
-  "version": "1.8.98",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "蓬莱镇",
   "version": "10.0.37",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "蓝天影视",
-  "version": "1.0.8",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "RDR",
-  "version": "1.58.63226194",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "草莓熊影视",
-  "version": "1.5.1",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
   "name": "草木皆兵",
   "version": "1.0.2",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "茶杯狐",
-  "version": "1.0.3",
-  "type": "3",
   "reason": "no-candidate"
  },
  {
@@ -4224,33 +3582,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "英雄扫描仪",
-  "version": "4.24.15",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "英雄归来",
-  "version": "1.1.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "英雄小队：战略防御",
-  "version": "1.9.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "英雄制造大亨",
   "version": "2.3.0",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "英雄PDF编辑器",
-  "version": "2.14.20",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -4266,27 +3600,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "节拍之星",
-  "version": "36.0.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "色彩之路",
-  "version": "4.4.10",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "舌尖上的中国",
   "version": "1.1.8",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "自动亮度开关",
-  "version": "1.0",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -4310,12 +3626,6 @@
  {
   "name": "胖墩派对 - 大逃杀",
   "version": "0.17.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "背包冲刺",
-  "version": "1.832.219",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -4368,27 +3678,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "美图设计室",
-  "version": "6.4.30",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "美团外卖",
-  "version": "8.64.10",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "罪恶都市汉化辅助3.0",
   "version": "1.5.6",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "网飞猫影视",
-  "version": "1.0.1",
-  "type": "3",
   "reason": "no-candidate"
  },
  {
@@ -4398,44 +3690,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "网易爆米花",
-  "version": "2.9.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "缤纷消消乐 3D",
-  "version": "2.3.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "编程王国",
-  "version": "1.3.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "绿豆笔记- 无限草稿纸&手写笔记本",
   "version": "2.2.3",
   "type": "1",
   "reason": "no-candidate"
  },
  {
-  "name": "绝境突击者",
-  "version": "0.0.45",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "绝境勇士",
   "version": "1.0.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "绝地鸭卫",
-  "version": "1.2.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -4446,32 +3708,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "织绘：条漫物语",
-  "version": "1.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "细胞噬食",
-  "version": "26.3.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "纸片战争",
   "version": "28",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "纸上战争-22",
-  "version": "22",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "纸上地牢",
-  "version": "1.0.4",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -4494,12 +3732,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "米读小说",
-  "version": "5.55.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "管道梦工厂",
   "version": "4.0",
   "type": "2",
@@ -4509,12 +3741,6 @@
   "name": "简讯",
   "version": "5.0.47",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "第八纪元：史诗英雄任务",
-  "version": "2.6.1",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -4542,12 +3768,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "突袭：暗影传说",
-  "version": "11.20.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "穷到富大亨模拟器",
   "version": "240.4.0",
   "type": "2",
@@ -4557,12 +3777,6 @@
   "name": "禁止开屏摇晃跳转",
   "version": "1.2",
   "type": "5",
-  "reason": "no-candidate"
- },
- {
-  "name": "禁忌故事 ：恋爱篇章",
-  "version": "2.27.2",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -4590,62 +3804,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "祖玛经典消除",
-  "version": "1.11",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "碧蓝旅团",
-  "version": "0.0.1013",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "砰砰史莱姆",
   "version": "26",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "短信与通话拦截",
-  "version": "1.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "真实赛车3_北美",
-  "version": "14.0.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "真・三國無双 覇",
-  "version": "1.0.20",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "看球直播",
-  "version": "3.0",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "看天",
-  "version": "3.8.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "看世界影视",
-  "version": "4.7.0",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "直播训练助手",
-  "version": "1.0.2",
   "type": "1",
   "reason": "no-candidate"
  },
@@ -4662,18 +3822,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "盜夢英雄2：幻野 - iOSGods.com",
-  "version": "1.000.043",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "盜夢英雄2：幻野",
-  "version": "1.000.029",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "盗梦特攻队2：荒野",
   "version": "1.000.044",
   "type": "2",
@@ -4686,74 +3834,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "皇家冒险",
-  "version": "1.0.066",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "皇室战争",
   "version": "15.535.13",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "百层深渊",
-  "version": "4.1.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "白门",
   "version": "1.1.20",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "疯狂的战斗-1.21.0",
-  "version": "1.21.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "疯狂烹饪",
-  "version": "2.10",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "疯狂技能雪地摩托越野赛",
-  "version": "1.4.11",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "疯狂技能摩托车越野赛3",
-  "version": "4.7.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "疯狂技能摩托越野赛",
-  "version": "2.54.4994",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "疯狂技能拉力赛X - 漂移",
-  "version": "2.2.5520",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "疯狂喷气机2-3.6.10",
-  "version": "3.6.10",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "異世異世 - iOSGods.com",
-  "version": "3.4.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -4770,51 +3858,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "畅影间影视",
-  "version": "1.0",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "画涯极速版",
-  "version": "2.1.9",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "电视帝国大亨",
-  "version": "1.26",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "电池数据",
-  "version": "1.2.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "电池助手",
-  "version": "1.2.1",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "电工考证",
   "version": "1.0.1",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "电子竞技大师",
-  "version": "2.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "电力公司",
-  "version": "0.7.37",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -4827,24 +3873,6 @@
   "name": "甜心直播",
   "version": "5.4.16",
   "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "瓷砖家园：三消乐",
-  "version": "2.1.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "瓣读",
-  "version": "2.2.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "環球酒店大亨",
-  "version": "1.1.8",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -4896,18 +3924,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "猫咪森林",
-  "version": "2.0.70",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "猫咪和老鼠",
-  "version": "0.5.9",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "猫之传奇",
   "version": "1.1.35",
   "type": "2",
@@ -4944,69 +3960,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "特狗影视",
-  "version": "3.8.1",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
   "name": "悟空影视（牛牛视频）",
   "version": "1.2.1",
   "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "牛仔冲突",
-  "version": "1.5.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "片羽集",
-  "version": "1.6.31",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "ibisPaint X",
-  "version": "14.1.2",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "爱神突袭者(18+)",
-  "version": "1.2.66",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "爱情别墅：选择你的故事",
-  "version": "6.5.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "爱思助手",
-  "version": "1.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "爱影视",
-  "version": "4.2.0",
-  "type": "3",
-  "reason": "all-links-failed"
- },
- {
-  "name": "燃烧之翼",
-  "version": "1.40",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "照片清理器",
-  "version": "1.1.9",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -5022,44 +3978,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "烧烤分类",
-  "version": "5.5.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "炽焰天穹",
-  "version": "5.14.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "炸弹人 - 益智炸弹游戏",
-  "version": "0.08",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "灵魂计划",
   "version": "0.0.21",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "火车太堵影视",
-  "version": "3.0.3",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
   "name": "火柴人格斗家",
   "version": "3.9",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "火柴人战争：史诗级放置",
-  "version": "1.0.27",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -5070,39 +3996,15 @@
   "reason": "no-candidate"
  },
  {
-  "name": "火影忍者_究极忍者风暴",
-  "version": "1.1.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "潮汐在身边",
   "version": "3.11",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "漫趣二次元",
-  "version": "1.3.4",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "漫读",
   "version": "1.3.0",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "漫画相机",
-  "version": "3.2.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "漫时光",
-  "version": "1.0",
-  "type": "3",
   "reason": "no-candidate"
  },
  {
@@ -5124,20 +4026,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "滑动方块：方块拼图",
-  "version": "3.2.23",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "游戏存在漏洞：防御",
   "version": "1.0.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "渔获",
-  "version": "5.3.4",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -5154,33 +4044,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "混乱飙车-5.13.3",
-  "version": "5.13.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "深海迷航",
-  "version": "1.22.54939",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "淤泥SILT",
   "version": "1.0.10",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "淘淘阅读",
-  "version": "2.0.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "淘小说",
-  "version": "3.1.2",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -5214,12 +4080,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "洛克人传奇",
-  "version": "1.0.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "洛伊的移动要塞",
   "version": "2.0.90",
   "type": "2",
@@ -5229,24 +4089,6 @@
   "name": "洋葱天气",
   "version": "1.0.8",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "波斯王子：逃亡 2",
-  "version": "1.4.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "沉默的档案管理员",
-  "version": "4.0.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "汽车大碰撞",
-  "version": "1.9.23",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -5262,93 +4104,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "永恒森林放置：魔法成长",
-  "version": "1.3.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "永恒",
   "version": "17.0",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "水果助手",
-  "version": "1.1.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "水晶骑士们",
-  "version": "1.57.2",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "水印精灵",
-  "version": "1.0.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "水印熊",
-  "version": "2.2.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "水印宝",
-  "version": "1.0.1",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "气球塔防6_国际服",
-  "version": "52.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "毛线狂热！解线谜题",
-  "version": "7.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "毛线狂想曲_彩线分类 3D 版",
-  "version": "5.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "比赛直播",
-  "version": "2.2.3",
-  "type": "3",
-  "reason": "all-links-failed"
- },
- {
-  "name": "残法纪元：回合",
-  "version": "3.13.70",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "死亡突围:僵尸战争",
-  "version": "4.1.8",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "武士之魂",
-  "version": "0.0.71",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "正气",
-  "version": "8.0.11",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -5360,24 +4118,6 @@
  {
   "name": "欲神幻想",
   "version": "4.0.200",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "欲望别墅_(18+)",
-  "version": "50.6.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "欧路词典",
-  "version": "12.1.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "欢乐钓鱼大师",
-  "version": "2.14.264275",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -5394,20 +4134,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "樱桃传说_(18+)",
-  "version": "1.9.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "模拟玩车展",
   "version": "1.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "模拟农场 23 移动版",
-  "version": "1.2.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -5430,21 +4158,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "梦想城镇",
-  "version": "26.0.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "栖读",
   "version": "1.1.0",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "枪英雄：猫咪生存",
-  "version": "1.2.7",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -5460,20 +4176,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "极限摩托车模拟器",
-  "version": "1.2.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "极速狂飙：极限版",
   "version": "1.4.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "No Limits",
-  "version": "9.6.01",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -5481,12 +4185,6 @@
   "name": "极品飞车2",
   "version": "9.1.01",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "极光投影",
-  "version": "2.0.2",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -5502,38 +4200,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "杀手狙击_1.10.277097",
-  "version": "1.10.277097",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "机甲战队_中国服",
-  "version": "10.8.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "机甲战队:国际服",
   "version": "10.8.1",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "机甲堡垒：闲置泰坦战争",
-  "version": "3.01.01",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "机械迷城",
   "version": "3.0.9",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "末日领域",
-  "version": "1.3.12",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -5556,12 +4230,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "未知骑士",
-  "version": "1.1.39",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "朋克农场",
   "version": "2.01.00",
   "type": "2",
@@ -5570,12 +4238,6 @@
  {
   "name": "有道出国翻译官",
   "version": "2.2.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "有数",
-  "version": "1.3.5",
   "type": "1",
   "reason": "no-candidate"
  },
@@ -5598,26 +4260,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "最黑暗的英雄",
-  "version": "0.1.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "最终生还者",
   "version": "1.10",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "最后的海盗：岛屿生存",
-  "version": "1.13.310",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "最后的武士",
-  "version": "2.19.767",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -5658,38 +4302,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "暖雪",
-  "version": "3.1.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "智龙迷城_国际服-21.9.0",
-  "version": "21.9.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "晨曦视界",
-  "version": "4.1.8",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "晚安，小绵羊!",
   "version": "5.77",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "星际防御：联盟TD",
-  "version": "1.7.8",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "星际欲望(18+)",
-  "version": "1.29.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -5700,20 +4314,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "星空睡眠",
-  "version": "3.2.4",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "星神少女",
   "version": "560",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "明日方舟",
-  "version": "2.8.01",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -5730,18 +4332,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "时光伴侣",
-  "version": "5.2.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "无限生命",
-  "version": "1.0.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "无路可归",
   "version": "2.0.287",
   "type": "2",
@@ -5754,12 +4344,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "无影Pro",
-  "version": "5.2.02",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "无尽地下城",
   "version": "1.1.1",
   "type": "2",
@@ -5769,24 +4353,6 @@
   "name": "无处遁形：全网公敌",
   "version": "3.0.1",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "无名影视",
-  "version": "1.0.3",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "旋转小队",
-  "version": "2.4.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "旅行计划",
-  "version": "3.6.7",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -5814,18 +4380,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "新知卫星地图",
-  "version": "4.6.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "斯拉格精灵一决雌雄2-5.6.0",
-  "version": "5.6.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "文档快扫",
   "version": "3.3.1",
   "type": "1",
@@ -5835,18 +4389,6 @@
   "name": "文本翻译",
   "version": "1.0",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "数学王国",
-  "version": "2.4.12",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "救援冲刺",
-  "version": "2.43.2",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -5886,12 +4428,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "搜漫神器",
-  "version": "2.0.26",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "搜嘎漫画-永远相信光",
   "version": "2.1.2",
   "type": "1",
@@ -5904,26 +4440,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "搜书神器",
-  "version": "2.1.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "排球王",
   "version": "1.3.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "排球少女：排球扣杀",
-  "version": "1.12.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "掌门下山",
-  "version": "1.0.6",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -5946,32 +4464,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "拔錨少女",
-  "version": "1.0.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "拍照识物",
-  "version": "1.1.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "拍照翻译",
   "version": "1.0.4",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "拍照搜题",
-  "version": "1.0.8",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "拍摄提词器",
-  "version": "2.5.0",
   "type": "1",
   "reason": "no-candidate"
  },
@@ -5982,21 +4476,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "拉力竞速 3",
-  "version": "1.134",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "拆迁破坏模拟器",
   "version": "1.0.2",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "抽烟有数",
-  "version": "2.8.0",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -6024,44 +4506,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "抖看小说",
-  "version": "1.8.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "抖看小剧场",
-  "version": "3.9.3",
-  "type": "3",
-  "reason": "all-links-failed"
- },
- {
   "name": "技能巫师",
   "version": "2.0.2",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "扫描仪全能王",
-  "version": "2.3.2",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "扫描仪",
-  "version": "1.3.2",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "打工买房模拟",
   "version": "1.8",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "扑克世界 - 离线扑克",
-  "version": "2.1.2",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -6072,38 +4524,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "房屋设计师",
-  "version": "1.600",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "房产设计师",
-  "version": "1.500",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "战舰GO：怪物浪潮",
   "version": "0.0.10",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "战争区域 - 战术游戏",
-  "version": "1.12.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "我的防线",
   "version": "0.13.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "我的酒店",
-  "version": "1.19.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -6138,24 +4566,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "我的会说话的汤姆2",
-  "version": "25.5.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "我是弓箭手",
-  "version": "0.28.448",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "我想成为影之强者_台湾服",
-  "version": "3.5.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "我在末世开超市",
   "version": "3.0",
   "type": "2",
@@ -6180,27 +4590,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "懒猫存钱",
-  "version": "3.2.15",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "愤怒的奶奶跑酷",
-  "version": "2.34.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "惊人足球26",
   "version": "5.0.2",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "情话帮",
-  "version": "1.1.2",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -6219,12 +4611,6 @@
   "name": "恶魔之剑",
   "version": "1.1.62",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "恒驰",
-  "version": "2.5.1",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -6252,12 +4638,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "怪蛋迷宫",
-  "version": "1.0.13",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "怪物彈珠 ✨",
   "version": "32.0.0",
   "type": "2",
@@ -6270,27 +4650,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "怪兽聚合",
-  "version": "1.0.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "快音",
   "version": "4.57.12",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "快车道：趣味赛车",
-  "version": "1.50.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "快来一起闪",
-  "version": "1.6.4.202",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -6306,18 +4668,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "快上热门",
-  "version": "21.1.8",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "忍者必须死3",
-  "version": "2.0.66",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "心動的生活",
   "version": "1.2.5",
   "type": "2",
@@ -6327,12 +4677,6 @@
   "name": "微小皮样式皮肤",
   "version": "1.0-1",
   "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "微商截图",
-  "version": "4.08",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -6402,21 +4746,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "影视在线",
-  "version": "1.0.2",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
   "name": "影视去广告",
   "version": "1.2",
   "type": "5",
-  "reason": "no-candidate"
- },
- {
-  "name": "影猫",
-  "version": "1.0.3",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -6426,34 +4758,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "彩虹小组件",
-  "version": "1.13",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "录音笔记",
-  "version": "3.1.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "强国题库",
-  "version": "9.9.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "弹窗生成器Pro",
   "version": "1.0.2",
   "type": "1",
   "reason": "no-candidate"
- },
- {
-  "name": "弹壳特攻队 - iOSGods.com",
-  "version": "4.1.0",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "弓箭猎人",
@@ -6462,34 +4770,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "弓箭手养成",
-  "version": "16.10.00",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "弓箭传说",
-  "version": "3.13.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "异世界三国志:韩国服",
   "version": "1.0.176",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "开心果影视",
-  "version": "1.11.03",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "开心农场2:热带度假",
-  "version": "1.193",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "开局五个亿",
@@ -6501,12 +4785,6 @@
   "name": "建造城市：社区小镇",
   "version": "1.8.0",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "应用降级",
-  "version": "1.0.1",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -6534,32 +4812,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "幸存者之城",
-  "version": "1.5.15",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "干杯影视",
-  "version": "1.1",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
   "name": "帮派战争城市：像素射击",
   "version": "1.0.61",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "布瑞姆之刃",
-  "version": "2.22.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "巴士模拟器：进化",
-  "version": "4.30.31",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -6576,12 +4830,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "巨魔真后台",
-  "version": "1.2",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "巨魔清理",
   "version": "2.1",
   "type": "4",
@@ -6591,12 +4839,6 @@
   "name": "巨魔汉化",
   "version": "2.1",
   "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "巨魔录音机",
-  "version": "4.0-3422",
-  "type": "5",
   "reason": "no-candidate"
  },
  {
@@ -6612,33 +4854,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "工作狂永恒地牢",
-  "version": "2.32.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "岛屿小酒馆 2",
-  "version": "1.2.8",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "屹立不倒!",
   "version": "1.1.0",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "山海经",
-  "version": "1.0.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "屏幕镜像",
-  "version": "5.0",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -6684,30 +4902,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "小白试卷宝",
-  "version": "2.2.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "小白记账",
-  "version": "1.3.3",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "小白学习打印",
-  "version": "4.27.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "小猫影视",
-  "version": "2.5.9",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
   "name": "小牛去水印",
   "version": "2.1.0",
   "type": "4",
@@ -6720,56 +4914,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "小海豚",
-  "version": "3.1.6",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
   "name": "小月壁纸",
   "version": "3.3.0",
   "type": "1",
   "reason": "no-candidate"
  },
  {
-  "name": "小时工记账",
-  "version": "2.3.71",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "小小咖啡屋",
-  "version": "1.10.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "小型机器人：传送门逃亡",
-  "version": "1.08",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "小企鹅",
-  "version": "1.2.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "小乖记账",
-  "version": "1.8",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "将星三国",
   "version": "1.3.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "射击对决",
-  "version": "4.5.3",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -6800,12 +4952,6 @@
  {
   "name": "密室逃脱:旅行画家",
   "version": "3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "家庭冒险",
-  "version": "1.69.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -6858,56 +5004,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "安娜的假日",
-  "version": "1.5.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "守了个桥",
   "version": "1.2",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "宇宙巨人希曼：永恒之战",
-  "version": "1.24.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "宇宙侵略者2",
   "version": "1.0.32",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "妖怪大冒险",
-  "version": "1.25.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "妖异崛起：放置式猎魔",
-  "version": "1.0.121804",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "好看影视",
-  "version": "1.1",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "她的眼泪曾是我的光茫",
-  "version": "1.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "女神ALL-IN",
-  "version": "1.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -6954,38 +5058,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "太空漫游者",
-  "version": "2.4.15",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "天堂与地狱：动漫小队 RPG",
   "version": "1.0.020379",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "大神水印",
-  "version": "2.3.3",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "大富翁：桌面游戏",
-  "version": "1.15.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "大头盔：命运英雄",
-  "version": "1.0.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "夜幕王国边境塔防",
-  "version": "1.1.247",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -6996,44 +5070,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "多拍摄像机",
-  "version": "3.6.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "多彩",
   "version": "8.5.5",
   "type": "3",
   "reason": "no-candidate"
  },
  {
-  "name": "壳儿影视",
-  "version": "1.0",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "壁虎出逃",
-  "version": "6.2.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "壁纸",
-  "version": "6.0.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "墨影突围：无尽生存",
   "version": "1.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "塔防激战",
-  "version": "0.7270",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -7050,32 +5094,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "坠落乌托邦：史诗太空",
-  "version": "1.0.207",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "坚果影视",
-  "version": "1.0.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "坚守阵地2_1.9.180445",
   "version": "1.9.180445",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "地铁跑酷：爆炸",
-  "version": "1.29.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "地铁跑酷_消消乐",
-  "version": "1.15.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -7084,12 +5104,6 @@
   "version": "7.09.0",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "地狱生存",
-  "version": "1.1.1",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "地牢深处",
@@ -7128,39 +5142,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "在线电视电台",
-  "version": "2.1.0",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "圈甜趣配",
-  "version": "6.1.1",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "图片PDF转换器",
-  "version": "4.6",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "园点记账",
-  "version": "1.0.7",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "囧漫",
   "version": "1.1",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "四驱传说-3.12.1",
-  "version": "3.12.1",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -7182,21 +5166,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "哈梨冥想",
-  "version": "1.3.9",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "品食",
   "version": "1.0.8",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "咖啡屋",
-  "version": "2.44.3",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -7230,12 +5202,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "吸血鬼的陨落",
-  "version": "1.2.105",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "听读宝",
   "version": "7.2",
   "type": "1",
@@ -7254,60 +5220,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "同一个房间同一天",
-  "version": "0.0.19",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "同一个世界",
-  "version": "1.5.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "合并童话国-1.59.0",
-  "version": "1.59.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "合并海滩：八卦与谜题",
-  "version": "0.3.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "合并植物 - 怪物防御",
-  "version": "1.13.25",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "合并冲突",
-  "version": "14.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "吃药啦一吃药了吗",
-  "version": "1.7.7",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "司机之家",
-  "version": "3.1.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "右果视频",
-  "version": "1.2",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
   "name": "台球世界证书",
   "version": "6.9101",
   "type": "2",
@@ -7320,18 +5232,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "口袋死灵法师",
-  "version": "1.7.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "叛乱：海盗生存",
-  "version": "0.61.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "变形怪-6",
   "version": "0.5",
   "type": "2",
@@ -7340,12 +5240,6 @@
  {
   "name": "厨房大师",
   "version": "17.14.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "危机一线_1.0.0",
-  "version": "1.0.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -7368,56 +5262,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "华谊影视",
-  "version": "1.1",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "半越狱Bootstrap",
-  "version": "2.2",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "午夜梦想家_小说",
-  "version": "1.4.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "医院 + 疯狂ASMR诊所",
-  "version": "1.6.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "勇者合并",
-  "version": "1.6.11",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "勇者前线：对决",
-  "version": "1.0.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "勇士团团",
   "version": "1.6.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "动物王者",
-  "version": "4.61.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "动漫约会模拟：故事游戏",
-  "version": "1.15.4",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -7440,24 +5286,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "剧探AI",
-  "version": "2.0.0",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "剑之寄生体",
-  "version": "1.0.24",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "刺客信条",
-  "version": "3.9.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "刺刺救援队",
   "version": "1.06",
   "type": "2",
@@ -7474,36 +5302,6 @@
   "version": "2.0",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "别烦我",
-  "version": "1.0.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "创造更多",
-  "version": "3.6.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "创意喵",
-  "version": "1.1.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "凯蒂猫朋友配对",
-  "version": "1.0.27",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "减法相册",
-  "version": "4.3.2",
-  "type": "1",
-  "reason": "all-links-failed"
  },
  {
   "name": "冲锋防御 2",
@@ -7554,30 +5352,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "公路骑手",
-  "version": "2.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "公路赛车",
-  "version": "1.75.8",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "公主連結R - iOSGods.com",
-  "version": "5.4.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "全能单据生成器",
-  "version": "1.0.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "光遇国际版",
   "version": "0.34.1",
   "type": "2",
@@ -7590,74 +5364,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "元素",
-  "version": "142",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "元元记账",
-  "version": "1.4.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "儿童英语单词",
   "version": "12.0",
   "type": "1",
   "reason": "no-candidate"
  },
  {
-  "name": "儿歌多多",
-  "version": "7.0.4",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "僵尸狙击手战争3D",
-  "version": "1.75",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "僵尸爆炸 - 连线消除",
-  "version": "3.4.16",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "僵尸战争城堡防御",
-  "version": "1.2.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "僵尸入侵",
   "version": "1.96",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "像素灌篮",
-  "version": "2.13",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "像素法师养成",
-  "version": "1.1.9",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "像素怪养成",
-  "version": "1.14",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "像素守护者",
-  "version": "0.2.596",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -7674,39 +5388,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "保管好贵重物品",
-  "version": "1.2.9",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "侠盗猎车手 III",
-  "version": "1.3.13",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "侠客风云传前传",
   "version": "1.0.8",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "佩妮和弗洛发现家园-1.167.0",
-  "version": "1.167.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "佩奇影视",
-  "version": "1.2.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "佛珠3D",
-  "version": "2.12",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -7722,38 +5406,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "伤寒论",
-  "version": "1.0.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "传说对决",
   "version": "1.61.11571420",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "优酷",
-  "version": "11.2.5",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
   "name": "伊甸：最后防线",
   "version": "1.0.11",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "以观书法",
-  "version": "5.1.25",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "仙女大战恶魔",
-  "version": "1.0.2",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -7776,27 +5436,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "人声录音室",
-  "version": "9.12.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "人力资源",
   "version": "1.0.1",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "交通3D停车：逃离拥堵",
-  "version": "1.4.9",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "云影视",
-  "version": "1.0.1",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -7818,12 +5460,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "丹达拉 [v1.3.105]",
-  "version": "1.3.105",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "两步路",
   "version": "9.3.0",
   "type": "1",
@@ -7836,14 +5472,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "LostSword ✨",
-  "version": "1.632.1",
+  "name": "专注伙伴",
+  "version": "1.3.3",
   "type": "2",
   "reason": "all-links-failed"
  },
  {
-  "name": "世界盒子",
-  "version": "0.51.4",
+  "name": "不朽崛起",
+  "version": "2.7.5",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -7860,87 +5496,15 @@
   "reason": "no-candidate"
  },
  {
-  "name": "下一站江湖Ⅱ",
-  "version": "1.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "上次见你的时候",
-  "version": "1.0.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "三国志 All-Star",
-  "version": "0.47",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "三国全明星：放置",
-  "version": "0.51",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "万能钥匙",
-  "version": "1.1.53",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "万能记牌器",
-  "version": "2.6.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "万能指令-快捷指令库捷径大全",
   "version": "1.1.1",
   "type": "1",
   "reason": "no-candidate"
  },
  {
-  "name": "七龙珠_爆裂激战_国际服",
-  "version": "5.25.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "一键水印",
   "version": "1.0.6",
   "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "一键抠图",
-  "version": "3.0.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "一键修改",
-  "version": "0.5.1",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "一路狂飙",
-  "version": "1.7.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "一起看影视",
-  "version": "1.0.1",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "一炷香",
-  "version": "1.1.4",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -7956,12 +5520,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "にゃんこ - iOSGods.com",
-  "version": "14.7.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "كملنا - iOSGods.com",
   "version": "3.5.1",
   "type": "2",
@@ -7974,32 +5532,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "xtFont",
-  "version": "2.1.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "xTerm256",
-  "version": "3.0.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "wloc",
   "version": "1.1.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "wheelie life 3",
-  "version": "3.2",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "vpnify",
-  "version": "2.3.20",
   "type": "1",
   "reason": "no-candidate"
  },
@@ -8013,18 +5547,6 @@
   "name": "自签Via-STE",
   "version": "2.0",
   "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "trollFools-SLPEdition",
-  "version": "3.7-4.2-889",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "sugarmusic",
-  "version": "1.0.24",
-  "type": "3",
   "reason": "no-candidate"
  },
  {
@@ -8076,24 +5598,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "lonicera",
-  "version": "11.6.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "lianaijinian",
-  "version": "2.4",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "ledget reborn - iOSGods.com",
-  "version": "0.77.32",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "kong 岛：农场与生存",
   "version": "1.9.11",
   "type": "2",
@@ -8103,12 +5607,6 @@
   "name": "kfun",
   "version": "1.0",
   "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "junesjourney - iOSGods.com",
-  "version": "3.41.4",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -8130,32 +5628,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "iReface",
-  "version": "1.1.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "iPlayer",
-  "version": "2.1.1",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
-  "name": "iOSspeed破解版",
-  "version": "1.02",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "iOSspeed原版",
   "version": "3.05",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "iOSspeed",
-  "version": "2.21",
   "type": "4",
   "reason": "no-candidate"
  },
@@ -8196,12 +5670,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "gauntletrpg - iOSGods.com",
-  "version": "1.3.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "fuck巨魔工具箱",
   "version": "1.8.5",
   "type": "1",
@@ -8226,21 +5694,9 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "dungeonslasher ✨",
-  "version": "0.779.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "dungeon2-mobile",
   "version": "202410111515",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "dB Meter",
-  "version": "9.3.1",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -8256,24 +5712,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "ahead",
-  "version": "1.60.10",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "Zookeeper World",
-  "version": "8.0.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Zooba - iOSGods.com",
-  "version": "5.26.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Zombusters ✨",
   "version": "3.7.0",
   "type": "2",
@@ -8282,18 +5720,6 @@
  {
   "name": "Zombie State",
   "version": "2.4.9",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Zombie Race Survivor",
-  "version": "1.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Zombie Hunter - iOSGods.com",
-  "version": "0.1.9",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -8328,38 +5754,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Zeta",
-  "version": "2.0.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "ZerowakeGATES - iOSGods.com",
-  "version": "1.9.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Zapan",
-  "version": "1.0.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "ZHunter2",
   "version": "0.9.74",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Z 冲击波",
-  "version": "1.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Z Warfare",
-  "version": "4.4.5",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -8367,18 +5763,6 @@
   "name": "Z Survivor ✨",
   "version": "1.31",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Z Defense - iOSGods.com",
-  "version": "3.8.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "YunVd",
-  "version": "2.3.5",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -8400,21 +5784,9 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "X字幕",
-  "version": "2.1.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "XMusic",
   "version": "1.2",
   "type": "3",
-  "reason": "no-candidate"
- },
- {
-  "name": "XColor",
-  "version": "5.9",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -8454,21 +5826,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "World Chef - iOSGods.com",
-  "version": "3.1.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Wolfram|Alpha",
   "version": "2.6.1",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Wiz Daphne - iOSGods.com",
-  "version": "1.18.0",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -8496,27 +5856,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Wildfrost",
-  "version": "1.2.3",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Widget Art",
-  "version": "2.6.1",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "WiFi万能钥匙极速版",
   "version": "2.6.6",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "WhiteDay",
-  "version": "2.2.277",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -8532,27 +5874,9 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Wheelie Life 3",
-  "version": "1.6",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "What in HELL is Bad - iOSGods.com",
   "version": "1.9.12",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "What Duck - iOSGods.com",
-  "version": "1.0.72",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Weather & Radar",
-  "version": "2026.14",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -8560,24 +5884,6 @@
   "version": "0.0.52",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "WaterTracker",
-  "version": "4.34.1",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "Water Power - iOSGods.com",
-  "version": "2.0.6",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Warped Kart Racers",
-  "version": "2.02",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Wargroove 2",
@@ -8595,24 +5901,6 @@
   "name": "Wallpics",
   "version": "3.0.89",
   "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Walla",
-  "version": "1.1.4",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "Walkalypse - iOSGods.com",
-  "version": "1.1.07",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "WWE Mayhem",
-  "version": "1.96.115",
-  "type": "2",
   "reason": "all-links-failed"
  },
  {
@@ -8640,33 +5928,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Virtual Beggar",
-  "version": "3.360",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Village Tales - iOSGods.com",
-  "version": "0.2.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "VideoGo",
-  "version": "7.6",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "Venture Towns",
   "version": "2.20",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Venera_1.2.4",
-  "version": "1.2.4",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -8688,39 +5952,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "VansonMod_游戏内存修改",
-  "version": "2.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "Vampire Bistro",
-  "version": "1.1.2",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "VPN_GeniusHack",
-  "version": "2.2.8",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "VLN",
-  "version": "1.2.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "VK社交网络",
   "version": "8.144.1",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "VIPER HiFi",
-  "version": "1.1.7",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -8742,12 +5976,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Undead Siege - iOSGods.com",
-  "version": "0.20.100",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Undead City",
   "version": "4.4.4",
   "type": "2",
@@ -8760,69 +5988,15 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Umbra VPN Pro",
-  "version": "2.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Ultimate Custom Night",
   "version": "1.0.6",
   "type": "2",
   "reason": "all-links-failed"
  },
  {
-  "name": "UTC",
-  "version": "3.18.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "TwoStrikes - iOSGods.com",
-  "version": "1.1.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Tsuki Tea House",
-  "version": "1.0.25",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Tsuki 2",
-  "version": "1.0.72",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "TrollWatcher Lite",
-  "version": "1.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "TrollVNC",
-  "version": "1.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "TrollReset",
   "version": "1.2.16",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "TrollOpen",
-  "version": "1.2.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "TrollNFC",
-  "version": "1.3-801",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -8838,56 +6012,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Travel Decor",
-  "version": "1.0.11",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Transcender - iOSGods.com",
-  "version": "1.7.7",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Train Invasion",
-  "version": "0.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "TradingView",
-  "version": "2.94.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Townscaper",
   "version": "1.03",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Town Guardians - iOSGods.com",
-  "version": "2.0.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Towerlands - iOSGods.com",
-  "version": "3.7.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Tower Rush - iOSGods.com",
-  "version": "2.1.8",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Touhou LostWord - iOSGods.com",
-  "version": "1.45.0",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -8895,12 +6021,6 @@
   "name": "Tor Browser 3.9.5 砸壳破解版",
   "version": "3.9.5",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "TopFastVPN",
-  "version": "1.3.3",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -8928,12 +6048,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Tom Friends - iOSGods.com",
-  "version": "25.3.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Tokyo 7th シスターズ",
   "version": "12.2.3",
   "type": "2",
@@ -8942,12 +6056,6 @@
  {
   "name": "Titan Quest",
   "version": "3.0.5339",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Tiny Wings+",
-  "version": "1.2",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -8966,12 +6074,6 @@
  {
   "name": "TimeMiner",
   "version": "1.7.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Time Caps",
-  "version": "3.7",
   "type": "1",
   "reason": "no-candidate"
  },
@@ -9018,18 +6120,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "TheSecretOfCatIsland - iOSGods",
-  "version": "1.5.3",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "TheRogueWithDead",
-  "version": "3.15.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "TheBall",
   "version": "3.1z",
   "type": "4",
@@ -9042,20 +6132,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "The Void",
-  "version": "0.32.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "The Vault ✨",
   "version": "1.8.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "The Tower ✨",
-  "version": "30.0.1",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -9108,46 +6186,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Temple Run+",
-  "version": "1.18.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Temple Run Legends",
   "version": "1.3.0",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Tapped Out",
-  "version": "4.69.5",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Tap Titans 2",
-  "version": "8.5.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Tap Tap Fish - iOSGods.com",
-  "version": "1.87.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Tantan",
-  "version": "7.3.4",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Tactical Gambit",
-  "version": "1..36.00",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Table Tennis Touch",
@@ -9210,20 +6252,8 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Sushi Bar Idle - iOSGods.com",
-  "version": "2.8.12",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Survivor: Zombie Hunter - iOSG",
   "version": "1.0.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Survivor.io - iOSGods.com",
-  "version": "4.1.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -9240,12 +6270,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Survivor - iOSGods.com",
-  "version": "1.2.2401221120421",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Survive Squad",
   "version": "1.8.8",
   "type": "2",
@@ -9254,12 +6278,6 @@
  {
   "name": "Survival Island 2",
   "version": "2.9.8",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Survival Unit - iOSGods.com",
-  "version": "1.1.3",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -9274,12 +6292,6 @@
   "version": "1.6",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Supervillain - iOSGods.com",
-  "version": "2.2.7",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "SuperMarket",
@@ -9306,39 +6318,15 @@
   "reason": "no-candidate"
  },
  {
-  "name": "SunnyHouse",
-  "version": "1.3.39",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Sunday City: Sim Life",
   "version": "1.7.1",
   "type": "2",
   "reason": "all-links-failed"
  },
  {
-  "name": "Summoner ✨",
-  "version": "1.111.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "SummerPop",
   "version": "1.8",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Subnautica",
-  "version": "1.21.82617",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Structured",
-  "version": "4.3.12",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -9390,12 +6378,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Stick Cricket Clash",
-  "version": "2.1.4",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Stemz 4.02.19 砸壳破解版",
   "version": "4.02.19",
   "type": "1",
@@ -9444,18 +6426,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Stardew Valley+",
-  "version": "16.15.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Starbrew Cafe - iOSGods.com",
-  "version": "1.68.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "StarLusts - iOSGods.com",
   "version": "1.31.0",
   "type": "2",
@@ -9468,22 +6438,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Stand & Fight - iOSGods.com",
-  "version": "1.0.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Sta. Manager",
   "version": "1.66",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Squad Heroes",
-  "version": "4.0",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Spotlight Dreams",
@@ -9552,18 +6510,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "SoulKnight",
-  "version": "8.9.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Soul Knight",
-  "version": "7.1.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Soul Huntress",
   "version": "1.7.0",
   "type": "2",
@@ -9600,26 +6546,8 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Solitaire - iOSGods.com",
-  "version": "2.398.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Solaria - iOSGods.com",
-  "version": "0.24.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Soccer Star",
   "version": "0.3.83",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Soccer Journey - iOSGods.com",
-  "version": "1.0.2",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -9632,12 +6560,6 @@
  {
   "name": "Soccer Champs",
   "version": "11.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Snoopy's Town - iOSGods.com",
-  "version": "4.6.4",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -9660,21 +6582,9 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "SnapFX",
-  "version": "3.8.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "SnapEdit - AI 移除物件",
   "version": "6.3.16",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Snake.io+",
-  "version": "1.0.11",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -9690,22 +6600,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Slender Threads",
-  "version": "1.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Sleepwave: Alarm & Tracker",
   "version": "3.2.18",
   "type": "4",
   "reason": "all-links-failed"
- },
- {
-  "name": "Sleep Tracker",
-  "version": "2.14.0",
-  "type": "1",
-  "reason": "no-candidate"
  },
  {
   "name": "Sleep Hero: Bedtime Habit Game",
@@ -9726,18 +6624,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Slay Quest - iOSGods.com",
-  "version": "1.3.12",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Skullgirls - iOSGods.com",
-  "version": "7.7.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Skullburn ✨",
   "version": "1.0.5",
   "type": "2",
@@ -9750,38 +6636,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Skul",
-  "version": "1.0.11",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Sims FreePlay",
   "version": "119.0.286149",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "SimplePlanes",
-  "version": "1.12.203",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "SimCity",
   "version": "1.86.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Silent Night_2.1",
-  "version": "2.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Shovel Knight Dig",
-  "version": "1.1.4",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -9840,18 +6702,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Shadow Fight 3",
-  "version": "1.46.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Shadow Blade+",
-  "version": "1.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Shadow Adventure: RPG Journey",
   "version": "0.3.564",
   "type": "2",
@@ -9861,12 +6711,6 @@
   "name": "Setgraph",
   "version": "26.2.2",
   "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "ServerCat",
-  "version": "1.14",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -9894,62 +6738,14 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Screw Tap Jam - iOSGods.com",
-  "version": "3.000",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Screw Pin - iOSGods.com",
-  "version": "1.7.8",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Screw Out! - iOSGods.com",
-  "version": "1.1.45",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Satoshi VPN",
-  "version": "3.7.28",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Satay Club",
   "version": "1.0.1",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "Sasquatch - iOSGods.com",
-  "version": "2.1.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Sasquatch",
-  "version": "2.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Samurai Soul!",
   "version": "0.0.45",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Sages",
-  "version": "3.13",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Saddlebag Survival",
-  "version": "1.6.2",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -9972,12 +6768,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "SLIME IM - iOSGods.com",
-  "version": "3.0.50",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "SKSITV",
   "version": "3.0.5",
   "type": "3",
@@ -9996,32 +6786,8 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Rusted Warfare",
-  "version": "1.15",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Rush Rush Isle",
-  "version": "0.0.4",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Rune Casters - iOSGods.com",
-  "version": "2.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Run! Goddess",
   "version": "0.0.38",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "RuPaul's Drag Race Superstar -",
-  "version": "1.18.4",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -10044,46 +6810,16 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Rot N Roll - Survive the Night",
-  "version": "0.7.4",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "RootVPNSwift",
-  "version": "2.2",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "Root",
   "version": "2.1.5",
   "type": "2",
   "reason": "all-links-failed"
  },
  {
-  "name": "Rogue Assault - iOSGods.com",
-  "version": "9.9.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Roadside Empire: Gas station",
   "version": "1.20.1",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Roadside ✨",
-  "version": "0.8.3216",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Road to Empress",
-  "version": "1.0.2",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Riza",
@@ -10098,26 +6834,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Rise of Eros ✨",
-  "version": "5.0.100",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "RiftCraft - iOSGods.com",
-  "version": "2.44.3",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Richman10",
   "version": "1.0.13",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "RichMan",
-  "version": "9.1",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -10131,18 +6849,6 @@
   "name": "Reynard_TrollStore",
   "version": "0.19.0",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Rex",
-  "version": "1.0.0",
-  "type": "3",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Retro Slam",
-  "version": "1.0.55",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -10182,22 +6888,10 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Record Maker",
-  "version": "2.4.3",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "RebootTools",
   "version": "1.2.1",
   "type": "4",
   "reason": "all-links-failed"
- },
- {
-  "name": "Rebirth Staging",
-  "version": "1.7.1",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "Real Boxing 2",
@@ -10212,12 +6906,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Rave",
-  "version": "8.0.0",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
   "name": "Rapid Reload ✨",
   "version": "5.5.3",
   "type": "2",
@@ -10227,18 +6915,6 @@
   "name": "Rap Star Sim - Life Simulator",
   "version": "1.0.28",
   "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Raising Reincarnated SwordMage",
-  "version": "1.22.2",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Rail Defence - iOSGods.com",
-  "version": "1.4",
-  "type": "2",
   "reason": "all-links-failed"
  },
  {
@@ -10272,12 +6948,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "RPGViewer",
-  "version": "1.20",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "RFS",
   "version": "2.5.7",
   "type": "2",
@@ -10290,21 +6960,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "QuickEditor",
-  "version": "4.1.69",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "Quest",
   "version": "2.4",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "QWeather",
-  "version": "3.5.24",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -10316,12 +6974,6 @@
  {
   "name": "QQ图层",
   "version": "1.6",
-  "type": "5",
-  "reason": "no-candidate"
- },
- {
-  "name": "QBL-ESP-VLR",
-  "version": "1.0",
   "type": "5",
   "reason": "no-candidate"
  },
@@ -10338,20 +6990,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "PvZ Ultimate",
-  "version": "1.5.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "PvZ 2 ✨",
   "version": "1007",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "PvZ",
-  "version": "3.18.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -10368,12 +7008,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "PutApp",
-  "version": "1.8.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "PupChamps ✨",
   "version": "1.30",
   "type": "2",
@@ -10386,22 +7020,10 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "PunBall - iOSGods.com",
-  "version": "5.7.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "ProjectY2 ✨",
   "version": "1.02.00",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Project Entropy - iOSGods.com",
-  "version": "1.25.0",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Procreate iPad",
@@ -10416,20 +7038,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Primatus - iOSGods.com",
-  "version": "1.0.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Potion Permit",
   "version": "1.50",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "PoppyPlaytimeMobileChapterTwo",
-  "version": "2.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -10450,12 +7060,6 @@
   "version": "1.4.3",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Polaris Office",
-  "version": "9.7.2",
-  "type": "4",
-  "reason": "no-candidate"
  },
  {
   "name": "Pokerist Plus",
@@ -10480,12 +7084,6 @@
   "version": "6",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Pocket Knights 2",
-  "version": "3.4.22",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Pocket Acad 3",
@@ -10515,18 +7113,6 @@
   "name": "PixelXRacer ✨",
   "version": "3.5.24",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Pixel Fantasia - iOSGods.com",
-  "version": "3.0.27",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "PivixHelper",
-  "version": "3.7.9",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -10578,12 +7164,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "PicPicks",
-  "version": "1.2.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "Penguin GO!",
   "version": "1.2.5",
   "type": "2",
@@ -10620,22 +7200,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Para翻译",
-  "version": "1.0.100",
-  "type": "1",
+  "name": "Pal Go塔防",
+  "version": "0.4.64",
+  "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Pandao Wars - iOSGods.com",
-  "version": "0.7.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Paint Brawl - iOSGods.com",
-  "version": "0.0.26",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "PackMon Idle:Trainer Simulator",
@@ -10647,41 +7215,11 @@
   "name": "PVZ融合",
   "version": "2.0.4",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "PPKP＋",
-  "version": "0.3.9",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "PPHub",
-  "version": "2.7.12",
-  "type": "1",
-  "reason": "no-candidate"
+  "reason": "all-links-failed"
  },
  {
   "name": "PDF编辑器",
   "version": "1.11.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "PDF Viewer",
-  "version": "2026.2",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "PDF Reader",
-  "version": "2.0.1",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
-  "name": "PDF Mpjex",
-  "version": "3.1.2",
   "type": "4",
   "reason": "no-candidate"
  },
@@ -10704,12 +7242,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "OpenTerm",
-  "version": "2.0",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
   "name": "Only One - iOSGods.com",
   "version": "1.2983",
   "type": "2",
@@ -10719,36 +7251,6 @@
   "name": "Only Grind: Loot & Fight - iOS",
   "version": "1.3.1",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Oneanime",
-  "version": "1.4.7",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "OnceWorld",
-  "version": "0.9.7",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Omni",
-  "version": "1.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Omega Royale - iOSGods.com",
-  "version": "1.10.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "OmeTV",
-  "version": "2.1",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -10770,28 +7272,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Office Cat ✨",
-  "version": "1.0.85",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "OffScreen",
-  "version": "3.20.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Off The Road",
   "version": "1.18.2",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Oddmar+",
-  "version": "1.9",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Obsidian Knight RPG - iOSGods.",
@@ -10800,32 +7284,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "OUTERPLANE - iOSGods.com",
-  "version": "1.3.35",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "OTR2 ✨",
   "version": "1.4.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "ONE•一个",
-  "version": "1.1",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "OK闹钟",
-  "version": "5.6.19",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "NxB NV",
-  "version": "11.9.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -10842,34 +7302,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Now冥想",
-  "version": "5.2.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Noteshelf",
-  "version": "6.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "North War: Island Defense 3D",
   "version": "1.1.1",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Nono Crossing - iOSGods.com",
-  "version": "1.082.00",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "No Limit 2 ✨",
-  "version": "2.30.11",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "Nitro Nation ✨",
@@ -10896,50 +7332,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Night Valley - iOSGods.com",
-  "version": "1.0.20",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Night Slashers: Remake",
   "version": "1.0.6",
   "type": "2",
   "reason": "all-links-failed"
  },
  {
-  "name": "Night Hunt - iOSGods.com",
-  "version": "1.2.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Nextgen: Truck Simulator",
   "version": "2.6.4",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Neutron Recorder",
-  "version": "1.09.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Neon Spellstorm - iOSGods.com",
-  "version": "1.0.15",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Nebo",
-  "version": "7.1.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "Nanuleu",
-  "version": "3.06",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -10956,24 +7356,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "NFL RB 25",
-  "version": "1.0.62",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "NBA 2K25 Arcade Edition",
-  "version": "1.0.243618166",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "NBA 2K23 Arcade Edition",
-  "version": "1.0.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "NBA 2K22 Arcade Edition",
   "version": "1.0.167270111",
   "type": "2",
@@ -10986,27 +7368,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Mystery Matters - iOSGods.com",
-  "version": "3.1.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Mystery Manor - iOSGods.com",
-  "version": "7.70.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Mybots ✨",
   "version": "1.4.4",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "MyWallpaper",
-  "version": "3.1",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -11016,34 +7380,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "My Tom 2 - iOSGods.com",
-  "version": "25.3.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "My Private Kitchen Dream - iOS",
   "version": "1.6.3",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "My Perfect Casino",
-  "version": "0.3.62",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "My Lovely Wife",
-  "version": "1.0.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "My Lovely Planet Puzzle Match3",
-  "version": "2.4.1",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "My Little Universe",
@@ -11064,12 +7404,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Music Blast",
-  "version": "2.0.13",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Mushroom Wars ✨",
   "version": "1.5.1",
   "type": "2",
@@ -11088,38 +7422,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Mr Autofire - iOSGods.com",
-  "version": "4.1.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Mortal Kombat",
   "version": "6.1.0",
   "type": "2",
   "reason": "all-links-failed"
  },
  {
-  "name": "Moon wallpaper",
-  "version": "2.0.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "MonsterTrain",
-  "version": "0.0.43",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Monster Survivors",
   "version": "2.7",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Monster Super Survival",
-  "version": "0.18.10",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -11154,30 +7464,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "MixNoise",
-  "version": "5.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "MiniMotorways",
-  "version": "1.19.3",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "MiniBili",
-  "version": "1.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Mini Motorways",
-  "version": "1.15",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Mini Legend - iOSGods.com",
   "version": "3.24.0",
   "type": "2",
@@ -11190,21 +7476,9 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Mighty Bits - iOSGods.com",
-  "version": "0.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Midnight Stories",
   "version": "2.1.3",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "MiPlayer",
-  "version": "1.2.2",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -11220,38 +7494,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Meta Toy DragonZ SAGA",
-  "version": "1.32",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
   "name": "Mergevia: Match Tiles & Merge",
   "version": "1.1.2",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "MergeDragons!",
-  "version": "13.10.2",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Merge Village : Merge Game",
   "version": "1.1.01",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Merge Town - iOSGods.com",
-  "version": "12507.0.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Merge Studio - iOSGods.com",
-  "version": "3.8.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -11274,32 +7524,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Merch Match - iOSGods.com",
-  "version": "3.5.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "MercenaryAFK - iOSGods.com",
-  "version": "0.0.34",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Meowdoku ✨",
   "version": "1.18.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Meow Tower - iOSGods.com",
-  "version": "3.3.601",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Meow Kingdom",
-  "version": "00.26.02",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -11316,24 +7542,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "MediaEditor",
-  "version": "5.11.18",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "MediaClip",
-  "version": "1.5.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "MediaCenter-iOS",
-  "version": "1.7.18",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Mayfly",
   "version": "v0.1(Reset)",
   "type": "1",
@@ -11346,22 +7554,10 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Matching Story - iOSGods.com",
-  "version": "1.50.06",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Matchcreek Motors - iOSGods.com",
   "version": "13.1.20909",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Match Heroes - RPG",
-  "version": "2.0",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Marooned",
@@ -11394,26 +7590,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "MangaBox",
-  "version": "1.2.9",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "ManYue",
-  "version": "1.9.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Magic: PQ - iOSGods.com",
   "version": "7.9.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Magic Match - iOSGods.com",
-  "version": "3.1.1",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -11484,38 +7662,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Love Island - iOSGods.com",
-  "version": "1.6.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Loupe",
   "version": "1.0.0",
   "type": "1",
   "reason": "no-candidate"
  },
  {
-  "name": "LostSword - iOSGods.com",
-  "version": "1.342.325",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Lost in Play",
-  "version": "1.0.2043",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Lost Prison ✨",
   "version": "1.22.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Loot Heroes - iOSGods.com",
-  "version": "1.14.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -11532,34 +7686,10 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "LocalSend",
-  "version": "1.17.1",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "LocalMusic",
-  "version": "3.3",
-  "type": "3",
-  "reason": "no-candidate"
- },
- {
   "name": "LivingAlone3 ✨",
   "version": "1.0.226",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "LiveWallpapers",
-  "version": "2.3.9",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "LivePo",
-  "version": "1.3.1",
-  "type": "1",
-  "reason": "no-candidate"
  },
  {
   "name": "Live or Die 2",
@@ -11574,69 +7704,15 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Little Nightmares",
-  "version": "1.0.7",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Little Farm Story",
   "version": "1.16.0",
   "type": "2",
   "reason": "no-candidate"
  },
  {
-  "name": "LinuxDo",
-  "version": "1.4",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Lingvotube",
-  "version": "4.5.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Lingogram Max",
-  "version": "1.2.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "LingDongGG",
-  "version": "3.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Linda Brown - iOSGods.com",
-  "version": "4.0.19",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "LimbusCompany - iOSGods.com",
-  "version": "1.85.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "LightSleep",
   "version": "3.7.2",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Lifeline_2.2",
-  "version": "2.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Lifeline 2_1.4",
-  "version": "1.4",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -11650,24 +7726,6 @@
   "version": "1.05.00",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Lens AI",
-  "version": "1.0.25",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Legend of Survivors",
-  "version": "1.2.12",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Legend of Hunter - iOSGods.com",
-  "version": "0.1",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Legend Of Fireball - iOSGods.c",
@@ -11688,12 +7746,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "LectMate",
-  "version": "3.1.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Leap On!",
   "version": "2.0.8",
   "type": "2",
@@ -11710,12 +7762,6 @@
   "version": "2.2.0",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Lazy Apocalypse - iOSGods.com",
-  "version": "5.2",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "Last Survival Zombie Battle - iOSGods.com",
@@ -11742,12 +7788,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Land Builder - iOSGods.com",
-  "version": "1.26.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "LMP - Music Hub",
   "version": "2.9tf",
   "type": "1",
@@ -11760,27 +7800,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "LD",
-  "version": "6.9.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Kuroko's Basketball Street Rivals - iOSGods.com",
   "version": "105",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "KungFu Academy - iOSGods.com",
-  "version": "1.0.3",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Koodo Reader",
-  "version": "1.9.4",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -11802,26 +7824,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Kirikiroid2",
-  "version": "1.3.9",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Kinky Cats ✨",
   "version": "8.3.11",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Kingdoms Survivor",
-  "version": "3.56",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Kingdom_The Blood",
-  "version": "0.23.60",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -11874,28 +7878,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "KickTheBuddy - iOSGods.com",
-  "version": "1.22.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Keyring Knights",
   "version": "1.1.0",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "KetoDiet",
-  "version": "8.3.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "KartRider Rush+ ✨",
-  "version": "1.40.8",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "Kanjozoku 2",
@@ -11910,24 +7896,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Kada Cam",
-  "version": "2.0.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "KUMO相机",
-  "version": "1.5.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "KR Frontiers",
-  "version": "6.4.20",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "KR Battles ✨",
   "version": "1.19.0",
   "type": "2",
@@ -11937,24 +7905,6 @@
   "name": "KOF97",
   "version": "1.3.1",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "JustVPN",
-  "version": "2.0.7",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "JustSpeak AI",
-  "version": "1.2.12",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "JustFit",
-  "version": "2.8.9",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -11988,24 +7938,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Jolly Match - iOSGods.com",
-  "version": "1.0.2116",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Joint Blitz - iOSGods.com",
-  "version": "1.0.20",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "JewelManor - iOSGods.com",
-  "version": "3.2.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Jetpack+",
   "version": "1.15.1",
   "type": "2",
@@ -12030,27 +7962,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "JapaneseLife",
-  "version": "1.23.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "JW Alive ✨",
-  "version": "3.24.38",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "JTPlayer",
   "version": "2.0.6",
   "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "JMcomic",
-  "version": "1.7.3",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -12072,12 +7986,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Into the Dead 2",
-  "version": "1.89.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Innocent",
   "version": "2.15.126",
   "type": "2",
@@ -12093,12 +8001,6 @@
   "name": "Infuse14系统",
   "version": "7.8.4",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Infinity_1.0",
-  "version": "1.0",
-  "type": "2",
   "reason": "no-candidate"
  },
  {
@@ -12120,34 +8022,10 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Incredibox",
-  "version": "2.2.8",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "InFace",
-  "version": "3.2.10",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "ImagineArt 3.0.5 砸壳破解版（TG频道@io",
   "version": "3.0.5",
   "type": "4",
   "reason": "no-candidate"
- },
- {
-  "name": "ImageSearch",
-  "version": "8.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Idle Nuns Tycoon - iOSGods.com",
-  "version": "1.0.5",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Idle Zombies",
@@ -12166,12 +8044,6 @@
   "version": "1.1.4",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Idle Nuns Tycoon",
-  "version": "1.0.9",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Idle Miner",
@@ -12198,38 +8070,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Idle Cult - iOSGods.com",
-  "version": "3.8.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Idle Bank Tycoon - iOSGods.com",
-  "version": "1.83.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Idle Army - iOSGods.com",
-  "version": "1.21.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "IconLib",
-  "version": "2.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "IUV",
   "version": "1.29.02",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "IPCCInstaller",
-  "version": "1.1.1",
   "type": "4",
   "reason": "no-candidate"
  },
@@ -12240,20 +8082,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "INSIDE - iOSGods.com",
-  "version": "1.1.10",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "INMOST",
   "version": "2.68",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "INFINITY BULLETS - iOSGods.com",
-  "version": "1.1.0",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -12266,30 +8096,6 @@
  {
   "name": "I'm a Fireman",
   "version": "1.3.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Hypic",
-  "version": "7.5.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "Hyper Light Drifter",
-  "version": "1.1.7",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Hunters Origin",
-  "version": "2.0.16",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Hunt and Hook - iOSGods.com",
-  "version": "0.15",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -12312,52 +8118,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "HuaBaiFM",
-  "version": "2.2.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Hpoi",
-  "version": "2.36.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "House Flipper",
   "version": "1.721",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Hotel Empire Tycoon",
-  "version": "3.300",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "HotPot ✨",
-  "version": "6.0.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "HornyVilla ✨",
-  "version": "75.1.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "HorizonChase2",
-  "version": "1.6.6",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Horizon Chase 2",
-  "version": "1.6.6",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Honkai Impact 3rd - iOSGods.com",
@@ -12366,32 +8130,8 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "HomePin3D - iOSGods.com",
-  "version": "3.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Home Run High",
   "version": "1.42",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Home Pin 2 - iOSGods.com",
-  "version": "13.9",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Home Pin - iOSGods.com",
-  "version": "1.1.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Hole.io ✨",
-  "version": "2.60.4",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -12399,24 +8139,6 @@
   "name": "Hoa ✨",
   "version": "3.0.5",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Hill Climb 2 - iOSGods.com",
-  "version": "1.69.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "HibiDo Pro",
-  "version": "1.11.28",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "HiWidget",
-  "version": "5.1.15",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -12438,12 +8160,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Heroes - iOSGods.com",
-  "version": "0.40.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Hero_of_the_Kingdom",
   "version": "1.6.15",
   "type": "2",
@@ -12452,12 +8168,6 @@
  {
   "name": "Hero Tap Legends ✨",
   "version": "1.08",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Hero Blitz - iOSGods.com",
-  "version": "2.4.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -12478,12 +8188,6 @@
   "version": "2.3.12",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Hello Kitty Island Adventure",
-  "version": "1.2.97",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "Helix Jump",
@@ -12516,18 +8220,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "HeartWatch",
-  "version": "4.7",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Health App",
-  "version": "1.4.7",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Head Soccer - iOSGods.com",
   "version": "7.1.3",
   "type": "2",
@@ -12552,12 +8244,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Happy Citizens",
-  "version": "2.5.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Hang Line",
   "version": "1.9.38",
   "type": "2",
@@ -12574,12 +8260,6 @@
   "version": "0.19",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Hair Color Booth",
-  "version": "2.2.1",
-  "type": "4",
-  "reason": "no-candidate"
  },
  {
   "name": "Hades' Star: DARK NEBULA",
@@ -12600,18 +8280,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "HSVPN",
-  "version": "2.3.650",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "HEAVENSEEKER",
-  "version": "1.2.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "HDflix",
   "version": "3.0",
   "type": "3",
@@ -12624,12 +8292,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "GymLife",
-  "version": "5.0.4",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Guoguo",
   "version": "1.0.0",
   "type": "1",
@@ -12638,18 +8300,6 @@
  {
   "name": "Gunship Operator 3D",
   "version": "2.8.4",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Guns Up! - iOSGods.com",
-  "version": "1.40.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Gunfire Reborn",
-  "version": "1.0.30",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -12666,20 +8316,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Gun Hero - iOSGods.com",
-  "version": "0.12.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Gun Force",
   "version": "1.74",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Guild of Heroes - iOSGods.com",
-  "version": "1.187.5",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -12690,38 +8328,14 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Guardian War - iOSGods.com",
-  "version": "0.2.712",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Guard - iOSGods.com",
-  "version": "2.1.9",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Grow Castle!",
   "version": "1.50.10",
   "type": "2",
   "reason": "all-links-failed"
  },
  {
-  "name": "Groove Journey",
-  "version": "6.4.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Grimzone",
   "version": "0.2.135",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Grim Soul",
-  "version": "8.8.2",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -12750,12 +8364,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Grand Summoners ✨",
-  "version": "4.1.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Graduate",
   "version": "2.31",
   "type": "2",
@@ -12774,12 +8382,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Gold And Goblins - iOSGods.com",
-  "version": "1.44.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Goat Simulator+",
   "version": "1.14",
   "type": "2",
@@ -12790,24 +8392,6 @@
   "version": "3.2.5",
   "type": "1",
   "reason": "no-candidate"
- },
- {
-  "name": "GoArt",
-  "version": "3.5.10",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Glow - iOSGods.com",
-  "version": "0.7.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "GitHub",
-  "version": "1.195.0",
-  "type": "1",
-  "reason": "all-links-failed"
  },
  {
   "name": "Gin Rummy",
@@ -12840,12 +8424,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Gear",
-  "version": "7.4.7",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "GatoRoboto",
   "version": "1.11",
   "type": "2",
@@ -12864,12 +8442,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Gangstar IV - iOSGods.com",
-  "version": "9.5.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Game D Story",
   "version": "2.61",
   "type": "2",
@@ -12884,12 +8456,6 @@
  {
   "name": "Galactic Outlaw ✨",
   "version": "1.0.02",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "GTA：血战唐人街",
-  "version": "4.4.7",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -12942,12 +8508,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Fun Widgets",
-  "version": "3.16.2",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
   "name": "Friends Adventure - iOSGods.co",
   "version": "4.1.0",
   "type": "2",
@@ -12975,24 +8535,6 @@
   "name": "Fortress Frontlines: Card TD",
   "version": "6.1.14",
   "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Fortias Saga ✨",
-  "version": "1.1.20",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Forest",
-  "version": "5.16.0",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Forager",
-  "version": "1.0.5",
-  "type": "1",
   "reason": "all-links-failed"
  },
  {
@@ -13038,32 +8580,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Focus On Today",
-  "version": "1.6.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Focus Friend ✨",
-  "version": "1.11.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "FlowDown",
-  "version": "2.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Flop House",
   "version": "5.4.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Flip Diving",
-  "version": "3.6.30",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -13074,32 +8592,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Flashscore",
-  "version": "25.12.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Five Hearts Under One Roof - iOSGods.com",
-  "version": "1.1.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Five Hearts Under One Roof",
-  "version": "1.1.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Fitness RPG: Hero health game",
   "version": "5.6",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Fishing Hook2",
-  "version": "1.0.1",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -13110,34 +8604,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Final Outpost",
-  "version": "2.3.27",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Final Frontier Story",
-  "version": "1.12",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Feishu",
-  "version": "7.61.15",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Feed the Deep",
   "version": "1.0.6",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Feather汉化版",
-  "version": "2.8.2",
-  "type": "1",
-  "reason": "no-candidate"
  },
  {
   "name": "FatalSpin",
@@ -13164,12 +8634,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Family Island - iOSGods.com",
-  "version": "2025158.1.78240",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Falltopia: Epic Space Idle RPG",
   "version": "0.0.107",
   "type": "2",
@@ -13188,50 +8652,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "FakeCall",
-  "version": "4.7",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
   "name": "Fairyland - Merge & Match",
   "version": "1.7.8",
   "type": "2",
   "reason": "all-links-failed"
  },
  {
-  "name": "FairyVillage - iOSGods.com",
-  "version": "1.9.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Face AI",
-  "version": "6.2.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "FTPManager",
-  "version": "8.6.1",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
   "name": "FR传奇",
   "version": "0.4.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "FR Legends",
-  "version": "0.4.9",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "FM23 Mobile",
-  "version": "14.3.1",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -13302,20 +8730,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Ever Play",
-  "version": "6.0.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Euro Subway Simulator",
   "version": "1.3.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Eternal Hero ✨",
-  "version": "5.1.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -13348,12 +8764,6 @@
   "version": "1.0.3",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "EoE - iOSGods.com",
-  "version": "1.0.7",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "Enter The Gungeon - iOSGods.co",
@@ -13398,18 +8808,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Egg, Inc.",
-  "version": "1.34.3",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "EcoSecure VPN",
-  "version": "1.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "EchoTV",
   "version": "1.0.6",
   "type": "3",
@@ -13422,28 +8820,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Eatventure - iOSGods.com",
-  "version": "1.43.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "EasyGlam",
-  "version": "2.65.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Earth-地球",
   "version": "2.3.1",
   "type": "1",
   "reason": "no-candidate"
- },
- {
-  "name": "Earn to Die Rogue ✨",
-  "version": "1.27.248",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Earn to Die Rogue - iOSGods.co",
@@ -13478,12 +8858,6 @@
  {
   "name": "Dynasty Legends 2 ✨",
   "version": "1.39.600",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "DynamiteBlue ✨",
-  "version": "1.0.2",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -13530,12 +8904,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Dungeon Hunter 6",
-  "version": "v1.1.9",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Dungeon Clawler",
   "version": "0.5.201",
   "type": "2",
@@ -13556,12 +8924,6 @@
  {
   "name": "Drift Legends 2",
   "version": "1.6.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Dreamhouse - iOSGods.com",
-  "version": "2025.7.2",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -13590,24 +8952,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Dream Blast ✨",
-  "version": "2.14.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Dragoneer - iOSGods.com",
-  "version": "1.0.8",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "DragonSpear-Ex - iOSGods.com",
-  "version": "1.0.21",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Dragon's Trap",
   "version": "1.1.8",
   "type": "2",
@@ -13618,18 +8962,6 @@
   "version": "1.26.0",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Dragon Spira - iOSGods.com",
-  "version": "1.1.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Door Kickers",
-  "version": "1.14.2",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Don't Starve Together",
@@ -13650,45 +8982,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Dino King - iOSGods.com",
-  "version": "0.0.102",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Diner Story - iOSGods.com",
-  "version": "1.0.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Diamond Dreams Match - iOSGods",
-  "version": "2.3.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Design Makers",
   "version": "3.3.1",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Design Family Life ✨",
-  "version": "0.2.703",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Derailed - iOSGods.com",
-  "version": "1.12.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Demumu",
-  "version": "1.0.2",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -13713,12 +9009,6 @@
   "name": "Deb提取",
   "version": "3.0",
   "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "Debit & Credit",
-  "version": "7.5.3",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -13770,33 +9060,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Days Matter",
-  "version": "5.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Days After - iOSGods.com",
-  "version": "12.6.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Daylio",
   "version": "1.69.5",
   "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Dawn of Ages - iOSGods.com",
-  "version": "2.4.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Data Pill",
-  "version": "2.8.1",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -13818,12 +9084,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "DarkTower - iOSGods.com",
-  "version": "1.0.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Dark City Survive",
   "version": "1.0.3",
   "type": "2",
@@ -13833,12 +9093,6 @@
   "name": "Dandara",
   "version": "1.3.105",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "DSCloudStorage",
-  "version": "2.4.0",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -13872,12 +9126,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Cult - iOSGods.com",
-  "version": "1.9.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Cude-魔方",
   "version": "1.1.1",
   "type": "5",
@@ -13894,12 +9142,6 @@
   "version": "0.2.0",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Cs Music",
-  "version": "7.2",
-  "type": "3",
-  "reason": "no-candidate"
  },
  {
   "name": "Crying Suns",
@@ -13932,34 +9174,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Crime Scene Cleaner 3D",
-  "version": "1.5.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Creature Hunter Idle",
-  "version": "1.2.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Crazy Eights+",
-  "version": "1.4.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Crayola Create and Play+",
   "version": "2.38.0",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Crashlands 2",
-  "version": "100.1.600",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Crash Cat ✨",
@@ -13974,27 +9192,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Cowboy Clash - iOSGods.com",
-  "version": "1.2.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "CoverWallpaper",
-  "version": "2.8",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Corner Cafe : Merge & Cook",
   "version": "1.0",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "CopyLogTS",
-  "version": "1.7",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -14002,18 +9202,6 @@
   "version": "2025.1.1",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Cooking Craze",
-  "version": "2.6.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Cooking Chaos - iOSGods.com",
-  "version": "1.8.0",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "Cookie Run: Kingdom",
@@ -14052,12 +9240,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Colorburn",
-  "version": "3.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "Color Road ✨",
   "version": "4.4.23",
   "type": "2",
@@ -14078,24 +9260,6 @@
  {
   "name": "Clone AI: AI Hug Video Creator",
   "version": "6.14.7",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Clipboard Lab",
-  "version": "1.0",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "Cleaner Pro",
-  "version": "5.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "CleanMy®Phone",
-  "version": "2.9.4",
   "type": "1",
   "reason": "no-candidate"
  },
@@ -14124,12 +9288,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Citytopia - iOSGods.com",
-  "version": "21.0.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Chronicle of Immortals - iOSGods.com",
   "version": "2.0.0",
   "type": "2",
@@ -14138,24 +9296,6 @@
  {
   "name": "Choo-Choo Charles",
   "version": "1.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Choice of Games - iOSGods.com",
-  "version": "4.1.7",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Chiikawa Pocket ✨",
-  "version": "2.4.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Chess",
-  "version": "4.8.13",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -14170,12 +9310,6 @@
   "version": "1.0.4",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Chef Treat",
-  "version": "1.0.4",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Chef & Friends: Cooking Game",
@@ -14196,20 +9330,8 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "ChargeLimiter",
-  "version": "1.0",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
   "name": "Chapters ✨",
   "version": "1253",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Chaos Road - iOSGods.com",
-  "version": "5.17.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -14256,12 +9378,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Cat Quest III - iOSGods.com",
-  "version": "1.4.4",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Cat Mall: Idle Shopping Tycoon",
   "version": "1.0.25",
   "type": "2",
@@ -14272,12 +9388,6 @@
   "version": "1.0.5",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Cat Crunch - iOSGods.com",
-  "version": "2.58",
-  "type": "2",
-  "reason": "no-candidate"
  },
  {
   "name": "Castle Defense ✨",
@@ -14294,18 +9404,6 @@
  {
   "name": "CaseChase CS:GO ✨",
   "version": "1.27.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Carrion",
-  "version": "1.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "CarrierLandingHD_Touch",
-  "version": "2020.6.01",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -14328,51 +9426,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Car Parking 2",
-  "version": "1.4.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Car Driving Multiplayer - iOSG",
   "version": "1.2.0",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "CapCut",
-  "version": "8.2.0",
-  "type": "4",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Cannon Heroes - iOSGods.com",
-  "version": "1.2.26",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Candy Crush Soda - iOSGods.com",
-  "version": "1.299.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Candy Crush Saga - iOSGods.com",
-  "version": "1.314.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Candy Critters - iOSGods.com",
-  "version": "1.2.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Canary",
-  "version": "5.13.0",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
@@ -14400,26 +9456,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Cafeland - iOSGods.com",
-  "version": "2.54.6",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "CSR Racing 2 ✨",
-  "version": "6.7.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "CSD ✨",
   "version": "26.10.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "COTA塔防",
-  "version": "1.0.6",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -14432,12 +9470,6 @@
  {
   "name": "CADReader",
   "version": "6.1.3",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "C Shell",
-  "version": "5.2",
   "type": "1",
   "reason": "no-candidate"
  },
@@ -14484,30 +9516,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Brick Inc - iOSGods.com",
-  "version": "2.2.5",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "BoxingStar - iOSGods.com",
-  "version": "7.1.0",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "BoxPlayer",
-  "version": "1.3.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Bowmasters - iOSGods.com",
-  "version": "9.1.4",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Bouncy Strike ✨",
   "version": "0.0.11",
   "type": "2",
@@ -14544,30 +9552,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Bloons TD 6+",
-  "version": "53.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Block World 3D - iOSGods.com",
-  "version": "12.1.25",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Block Kingdom",
-  "version": "0.04.27",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Blasphemous",
-  "version": "1.7",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Blade Shield Girl ✨",
   "version": "1.0.80",
   "type": "2",
@@ -14580,20 +9564,8 @@
   "reason": "no-candidate"
  },
  {
-  "name": "BiuBiuBiu",
-  "version": "0.1.21",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Big War, Little Warriors - iOSGods.com",
   "version": "1.15",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Bid Master",
-  "version": "0.9.0",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -14634,58 +9606,10 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Beatstar",
-  "version": "32.0.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Bear",
-  "version": "2.6.7",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "Battman",
-  "version": "1.1",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
   "name": "Battles 2+",
   "version": "4.3.1",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Battle Ranker - iOSGods.com",
-  "version": "10.0.48",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Battle Rally - iOSGods.com",
-  "version": "1.5.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Battle Legion - iOSGods.com",
-  "version": "4.4.2",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Battle Camp - iOSGods.com",
-  "version": "5.39.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "BatteryInfo",
-  "version": "1.1.8",
-  "type": "1",
-  "reason": "all-links-failed"
  },
  {
   "name": "Basketball Club",
@@ -14706,44 +9630,14 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Backpack Rush",
-  "version": "1.892.239",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "BackRun万能常驻后台",
   "version": "1.0",
   "type": "4",
   "reason": "no-candidate"
  },
  {
-  "name": "BabyCalm",
-  "version": "1.5.2",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "BRIM - iOSGods.com",
-  "version": "2.22.27",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "BOOM Castle",
   "version": "1.9.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "BIGO LIVE",
-  "version": "6.33.2",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "BEAST",
-  "version": "2.1.2",
   "type": "2",
   "reason": "no-candidate"
  },
@@ -14760,12 +9654,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "BASEBALL 9",
-  "version": "3.9.2",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Avalar: Raid of Shadow",
   "version": "02.92.00",
   "type": "2",
@@ -14776,12 +9664,6 @@
   "version": "04.92.00",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Autogun Heroes",
-  "version": "1.15.11",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "AutoHero",
@@ -14805,30 +9687,6 @@
   "name": "Aurora Hills: 第1章",
   "version": "1.0.9",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "AttackHole - iOSGods.com",
-  "version": "1.28.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "AskEasy",
-  "version": "2.23.1",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Artroid+",
-  "version": "2.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "ArtGo",
-  "version": "3.2.0",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -14856,16 +9714,10 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Ark ReCode ✨",
-  "version": "5.0.1.116851",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
   "name": "Arena of Valor 先行服",
   "version": "1.57.51317275",
   "type": "2",
-  "reason": "no-candidate"
+  "reason": "all-links-failed"
  },
  {
   "name": "Archero国际服",
@@ -14886,46 +9738,10 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Arcana Blade - iOSGods.com",
-  "version": "1.9.73",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Appsdump3",
-  "version": "4.0.9",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "AppsManager",
-  "version": "1.8.4",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "AppVPN",
-  "version": "8.5",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
   "name": "AppStore++",
   "version": "2.3.1-1",
   "type": "4",
   "reason": "all-links-failed"
- },
- {
-  "name": "Ape Rampage",
-  "version": "1.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "AnyIdea",
-  "version": "1.0",
-  "type": "4",
-  "reason": "no-candidate"
  },
  {
   "name": "Animus",
@@ -14934,28 +9750,10 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Angry Birds 2",
-  "version": "26.8.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Angry Birds rush",
   "version": "1.24.0",
   "type": "2",
   "reason": "all-links-failed"
- },
- {
-  "name": "Angry Birds 2 - iOSGods.com",
-  "version": "7.0.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Angler",
-  "version": "5.0.1",
-  "type": "1",
-  "reason": "no-candidate"
  },
  {
   "name": "Angel Live",
@@ -14972,30 +9770,6 @@
  {
   "name": "Andalusi: Design Photo & Video",
   "version": "9.2.4",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Ancient Gods - iOSGods.com",
-  "version": "1.22.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Among Us",
-  "version": "2026.9.29",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Aloha浏览器",
-  "version": "7.12",
-  "type": "4",
-  "reason": "no-candidate"
- },
- {
-  "name": "AllMyBatteries",
-  "version": "2.4.2",
   "type": "1",
   "reason": "all-links-failed"
  },
@@ -15018,12 +9792,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Alien Invasion ✨",
-  "version": "4.48.00",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Airport Story",
   "version": "1.49",
   "type": "2",
@@ -15033,18 +9801,6 @@
   "name": "Airport Simulator ✨",
   "version": "2.01.1202",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "AirDisk Pro",
-  "version": "7.11.22",
-  "type": "1",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Aidoku(开源版)",
-  "version": "0.7.1",
-  "type": "1",
   "reason": "no-candidate"
  },
  {
@@ -15060,42 +9816,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Age of Magic - iOSGods.com",
-  "version": "2.39.1",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Age of History II Europe",
-  "version": "1.0713",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Age of History II",
-  "version": "1.0935",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "Age of History 3",
-  "version": "1.0.36",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "Afterlight",
-  "version": "4.9.15",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "After Inc.",
-  "version": "1.10.1",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Aerthlings ✨",
   "version": "1.6.1",
   "type": "2",
@@ -15106,12 +9826,6 @@
   "version": "1.7.1",
   "type": "2",
   "reason": "no-candidate"
- },
- {
-  "name": "Adventure Chef - iOSGods.com",
-  "version": "1.64.44",
-  "type": "2",
-  "reason": "all-links-failed"
  },
  {
   "name": "Adventure Bay - Farm Games",
@@ -15144,18 +9858,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Actlite",
-  "version": "1.3.0",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "Abyss Rescue - iOSGods.com",
-  "version": "0.0.4",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Aarik",
   "version": "1.3.32",
   "type": "2",
@@ -15174,44 +9876,14 @@
   "reason": "no-candidate"
  },
  {
-  "name": "APEX Racer ✨",
-  "version": "0.9.59",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "ANIMUS: Revenant",
   "version": "1.0.5",
   "type": "2",
   "reason": "all-links-failed"
  },
  {
-  "name": "AI美腿",
-  "version": "1.0.6",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "AI画伯",
-  "version": "3.16.11",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "AFK魔法塔防",
-  "version": "0.22.0",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "AC Method",
   "version": "2.1.4",
-  "type": "1",
-  "reason": "no-candidate"
- },
- {
-  "name": "ABC Kids - Learning",
-  "version": "3.3",
   "type": "1",
   "reason": "no-candidate"
  },
@@ -15228,27 +9900,9 @@
   "reason": "no-candidate"
  },
  {
-  "name": "70 亿人类",
-  "version": "1.0.3",
-  "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "60 Parsecs!",
-  "version": "1.3.3",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "3D Escape Room : Mystic Manor",
   "version": "1.2.1",
   "type": "2",
-  "reason": "no-candidate"
- },
- {
-  "name": "360 VPN",
-  "version": "3.0",
-  "type": "4",
   "reason": "no-candidate"
  },
  {
