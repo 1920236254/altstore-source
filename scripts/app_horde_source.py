@@ -4,8 +4,22 @@
 转换成 LiveContainer / AltStore-v2 兼容的软件源 JSON。
 
 数据来源: data/meta.json + data/cats/*.json (站点公开数据接口)
+
+体积约束（重要）: jsDelivr 对单个 GitHub 文件有 20 MB 的硬上限，超过会直接返回
+HTTP 403「File size exceeded the configured limit of 20 MB」，LiveContainer /
+AltStore 就会出现「刷新此源失败。HTTP 403」。15746 个应用的全量源曾达到 21.4 MB
+（raw.githubusercontent.com 国内又连不上），所以这里输出的是「紧凑版」：
+  - 应用简介 localizedDescription 截断到 140 字符（原来是整段 App Store 简介，单这一项就占 6 MB）
+  - 不输出 screenshots（再省 1.2 MB，源列表页本来也不展示截图）
+  - 其余字段、全部 15746 个应用、全部 20802 个构建保持不变（实测约 14.6 MB，gzip 后约 1.8 MB）
 """
 import json, glob, re, os, hashlib, unicodedata
+
+# 每个应用简介的最大字符数（控制整份源 < 20 MB，见文件头说明）
+DESC_LIMIT = 140
+
+# 源图标；个别条目上游缺 iconURL（空串）时用它兜底，避免 Swift JSONDecoder 解 URL 失败
+SOURCE_ICON = "https://crtghoul.github.io/app-horde/og.jpg"
 
 SITE = "https://app-horde.pages.dev"
 SRC = os.environ.get("HORDE_DATA", "/tmp/horde")  # 缓存目录: meta.json + cats/*.json
@@ -176,8 +190,8 @@ def main():
 
         info = a.get("it") or {}
         title = clean(info.get("name") or a.get("name"), 120)
-        desc = clean(info.get("d") or a.get("desc"), 6000)
-        icon = a.get("icon") or a.get("fb") or ""
+        desc = clean(info.get("d") or a.get("desc"), DESC_LIMIT)
+        icon = a.get("icon") or a.get("fb") or SOURCE_ICON
         tweak = clean(a.get("tweak"), 120)
         sector = a.get("sector") or "Other"
         tint = TINTS[int(hashlib.md5(a.get("name", "").encode()).hexdigest(), 16) % len(TINTS)]
@@ -191,7 +205,7 @@ def main():
             "iconURL": icon,
             "tintColor": tint,
             "category": CATEGORY.get(sector, "other"),
-            "screenshots": [s for s in (a.get("shots") or []) if s][:4],
+            # 不输出 screenshots：省 ~1.2 MB，保证整份源 < jsDelivr 的 20 MB 上限
             "versions": versions,
             # 兼容只读 v1 字段的老解析器
             "version": versions[0]["version"],
@@ -227,8 +241,8 @@ def main():
             "安装前请自行核对 bundle ID、仓库来源与 tweak 名称；不要侧载银行、支付、二次验证类应用。"
             "改版应用可能被吊销证书、封停账号或植入恶意代码，使用风险自负。"
         ),
-        "iconURL": "https://crtghoul.github.io/app-horde/og.jpg",
-        "headerURL": "https://crtghoul.github.io/app-horde/og.jpg",
+        "iconURL": SOURCE_ICON,
+        "headerURL": SOURCE_ICON,
         "website": "https://app-horde.pages.dev",
         "tintColor": "#E02B2B",
         "featuredApps": list(dict.fromkeys(featured)),
