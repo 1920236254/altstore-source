@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:50:24+00:00",
+  "generatedAt": "2027-01-02T00:50:58+00:00",
   "chunkSize": 50,
   "totalApps": 26151,
   "totalChunks": 535,
@@ -764,7 +764,7 @@
     },
     {
       "key": "horde",
-      "label": "APP_HORDE COMPACT",
+      "label": "APP_HORDE",
       "iconURL": "https://crtghoul.github.io/app-horde/og.jpg",
       "totalApps": 15746,
       "totalChunks": 321,
