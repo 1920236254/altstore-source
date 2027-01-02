@@ -3156,12 +3156,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "魔法守护神",
-  "version": "1.0.0272",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "骰战怪物",
   "version": "2.12.2",
   "type": "2",
@@ -4042,6 +4036,12 @@
   "version": "1.6",
   "type": "4",
   "reason": "no-candidate"
+ },
+ {
+  "name": "清奇日记",
+  "version": "3.4.6",
+  "type": "1",
+  "reason": "all-links-failed"
  },
  {
   "name": "淤泥SILT",
@@ -5022,6 +5022,12 @@
   "reason": "no-candidate"
  },
  {
+  "name": "奥特曼拼图",
+  "version": "1.25.122",
+  "type": "2",
+  "reason": "all-links-failed"
+ },
+ {
   "name": "套壳模版",
   "version": "1.0",
   "type": "5",
@@ -5376,6 +5382,12 @@
   "reason": "no-candidate"
  },
  {
+  "name": "像素蛋糕",
+  "version": "3.6.10",
+  "type": "1",
+  "reason": "all-links-failed"
+ },
+ {
   "name": "倪海厦中医大全",
   "version": "3.1",
   "type": "1",
@@ -5472,18 +5484,6 @@
   "reason": "no-candidate"
  },
  {
-  "name": "专注伙伴",
-  "version": "1.3.3",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
-  "name": "不朽崛起",
-  "version": "2.7.5",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "不服来通关",
   "version": "2.3",
   "type": "2",
@@ -5494,6 +5494,12 @@
   "version": "1.4.142",
   "type": "2",
   "reason": "no-candidate"
+ },
+ {
+  "name": "三国志 All-Star",
+  "version": "0.47",
+  "type": "2",
+  "reason": "all-links-failed"
  },
  {
   "name": "万能指令-快捷指令库捷径大全",
@@ -6328,6 +6334,12 @@
   "version": "1.8",
   "type": "2",
   "reason": "no-candidate"
+ },
+ {
+  "name": "Subnautica",
+  "version": "1.21.82617",
+  "type": "2",
+  "reason": "all-links-failed"
  },
  {
   "name": "Stranger",
@@ -7200,21 +7212,15 @@
   "reason": "no-candidate"
  },
  {
-  "name": "Pal Go塔防",
-  "version": "0.4.64",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "PackMon Idle:Trainer Simulator",
   "version": "1.7.1",
   "type": "2",
   "reason": "all-links-failed"
  },
  {
-  "name": "PVZ融合",
-  "version": "2.0.4",
-  "type": "2",
+  "name": "PU口袋校园",
+  "version": "7.1.26",
+  "type": "1",
   "reason": "all-links-failed"
  },
  {
@@ -7896,6 +7902,12 @@
   "reason": "no-candidate"
  },
  {
+  "name": "Kada Cam",
+  "version": "2.0.2",
+  "type": "1",
+  "reason": "all-links-failed"
+ },
+ {
   "name": "KR Battles ✨",
   "version": "1.19.0",
   "type": "2",
@@ -8136,6 +8148,12 @@
   "reason": "all-links-failed"
  },
  {
+  "name": "Home Pin 2 - iOSGods.com",
+  "version": "13.9",
+  "type": "2",
+  "reason": "all-links-failed"
+ },
+ {
   "name": "Hoa ✨",
   "version": "3.0.5",
   "type": "2",
@@ -8364,6 +8382,12 @@
   "reason": "all-links-failed"
  },
  {
+  "name": "Grand Mountain+",
+  "version": "1.226",
+  "type": "2",
+  "reason": "all-links-failed"
+ },
+ {
   "name": "Graduate",
   "version": "2.31",
   "type": "2",
@@ -8580,6 +8604,12 @@
   "reason": "no-candidate"
  },
  {
+  "name": "Focus On Today",
+  "version": "1.6.0",
+  "type": "1",
+  "reason": "all-links-failed"
+ },
+ {
   "name": "Flop House",
   "version": "5.4.0",
   "type": "2",
@@ -8654,6 +8684,12 @@
  {
   "name": "Fairyland - Merge & Match",
   "version": "1.7.8",
+  "type": "2",
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "FS 23",
+  "version": "1.7.0",
   "type": "2",
   "reason": "all-links-failed"
  },
@@ -9714,12 +9750,6 @@
   "reason": "all-links-failed"
  },
  {
-  "name": "Arena of Valor 先行服",
-  "version": "1.57.51317275",
-  "type": "2",
-  "reason": "all-links-failed"
- },
- {
   "name": "Archero国际服",
   "version": "8.5.0",
   "type": "2",
@@ -9735,6 +9765,12 @@
   "name": "Arcane Arena: Tower Defense TD",
   "version": "1.009",
   "type": "2",
+  "reason": "all-links-failed"
+ },
+ {
+  "name": "AppsManager",
+  "version": "1.8.4",
+  "type": "4",
   "reason": "all-links-failed"
  },
  {
