@@ -1,0 +1,64 @@
+name: Update Ioszz Source
+
+on:
+  # 每 3 天 14:07 UTC（22:07 北京时间）自动重建月色「解锁版」源：每月 2/5/8/… 号各跑一次
+  schedule:
+    - cron: "7 14 */3 * *"
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - scripts/build_ioszz_unlocked.py
+      - scripts/build_shihou_usable.py
+      - scripts/shihou_picks_v2.json
+      - .github/workflows/update-ioszz-source.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-ioszz-source
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      IOSZZ_OUT: ioszz
+      IOSZZ_SITE: "https://app.ioszz.cn/appstore?format=json"
+      IOSZZ_CHECK: "1"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build ioszz unlocked AltStore source
+        run: python scripts/build_ioszz_unlocked.py
+
+      - name: Commit ioszz unlocked sources
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --soft origin/main
+            git add ioszz/apps.json ioszz/source.json ioszz/locked-apps.json
+            if git diff --cached --quiet; then
+              echo "No changes to commit."
+              exit 0
+            fi
+            git commit -m "chore: rebuild ioszz unlocked source [skip ci]"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "push rejected, retrying..."
+            sleep 5
+          done
+          echo "failed to push after 3 attempts"
+          exit 1
